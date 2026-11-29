@@ -1,24 +1,13 @@
 {
- "generated": "2026-11-28",
- "hits": 175,
- "makers": 64,
+ "generated": "2026-11-29",
+ "hits": 170,
+ "makers": 65,
  "themes": [
   {
-   "label": "taart en pie",
-   "makers": 16,
-   "posts": 31,
-   "likes": 1298627,
-   "names": [
-    "The Little Blog of Vegan",
-    "Fitwaffle",
-    "Ryan Nordheimer"
-   ]
-  },
-  {
    "label": "kaas",
-   "makers": 15,
+   "makers": 16,
    "posts": 29,
-   "likes": 1831340,
+   "likes": 1856519,
    "names": [
     "Kookmutsjes",
     "The Little Blog of Vegan",
@@ -26,21 +15,21 @@
    ]
   },
   {
-   "label": "chili en pittig",
-   "makers": 14,
-   "posts": 23,
-   "likes": 931722,
+   "label": "taart en pie",
+   "makers": 16,
+   "posts": 30,
+   "likes": 1310743,
    "names": [
-    "The Banana Diaries",
-    "Tiffy Cooks",
-    "Ryan Nordheimer"
+    "The Little Blog of Vegan",
+    "Ryan Nordheimer",
+    "Fitwaffle"
    ]
   },
   {
    "label": "cake",
-   "makers": 13,
-   "posts": 20,
-   "likes": 734308,
+   "makers": 15,
+   "posts": 21,
+   "likes": 813368,
    "names": [
     "The Little Blog of Vegan",
     "Lauren Dozier",
@@ -49,9 +38,9 @@
   },
   {
    "label": "chocolade",
-   "makers": 13,
-   "posts": 16,
-   "likes": 608930,
+   "makers": 15,
+   "posts": 18,
+   "likes": 628131,
    "names": [
     "The Little Blog of Vegan",
     "Butternut Bakery",
@@ -60,20 +49,42 @@
   },
   {
    "label": "koekjes",
-   "makers": 12,
-   "posts": 17,
-   "likes": 1046586,
+   "makers": 14,
+   "posts": 18,
+   "likes": 1074922,
+   "names": [
+    "The Little Blog of Vegan",
+    "The Banana Diaries",
+    "Fitwaffle"
+   ]
+  },
+  {
+   "label": "chili en pittig",
+   "makers": 14,
+   "posts": 22,
+   "likes": 941539,
    "names": [
     "The Banana Diaries",
-    "The Little Blog of Vegan",
-    "Fitwaffle"
+    "Tiffy Cooks",
+    "Ryan Nordheimer"
+   ]
+  },
+  {
+   "label": "wraps en broodjes",
+   "makers": 12,
+   "posts": 23,
+   "likes": 998597,
+   "names": [
+    "Kookmutsjes",
+    "Bon Appétit",
+    "Rachel Ama"
    ]
   },
   {
    "label": "ei",
    "makers": 12,
-   "posts": 20,
-   "likes": 708540,
+   "posts": 19,
+   "likes": 712890,
    "names": [
     "The Little Blog of Vegan",
     "The Banana Diaries",
@@ -82,9 +93,9 @@
   },
   {
    "label": "saus en dip",
-   "makers": 12,
-   "posts": 25,
-   "likes": 627922,
+   "makers": 11,
+   "posts": 22,
+   "likes": 632685,
    "names": [
     "The Little Blog of Vegan",
     "Ryan Nordheimer",
@@ -92,21 +103,10 @@
    ]
   },
   {
-   "label": "wraps en broodjes",
-   "makers": 10,
-   "posts": 21,
-   "likes": 957314,
-   "names": [
-    "Kookmutsjes",
-    "Bon Appétit",
-    "Feedfeed"
-   ]
-  },
-  {
    "label": "ontbijt",
-   "makers": 10,
+   "makers": 11,
    "posts": 17,
-   "likes": 449811,
+   "likes": 460348,
    "names": [
     "The Little Blog of Vegan",
     "Ryan Nordheimer",
@@ -114,25 +114,25 @@
    ]
   },
   {
+   "label": "aardappel",
+   "makers": 9,
+   "posts": 13,
+   "likes": 1123539,
+   "names": [
+    "Kookmutsjes",
+    "Ryan Nordheimer",
+    "Food & Wine"
+   ]
+  },
+  {
    "label": "appel",
    "makers": 9,
    "posts": 10,
-   "likes": 1100918,
+   "likes": 1115279,
    "names": [
     "Kookmutsjes",
     "Ryan Nordheimer",
     "Redcurrant Bakery"
-   ]
-  },
-  {
-   "label": "pompoen",
-   "makers": 9,
-   "posts": 15,
-   "likes": 318488,
-   "names": [
-    "Ryan Nordheimer",
-    "America's Test Kitchen",
-    "Baker by Nature"
    ]
   }
  ]
