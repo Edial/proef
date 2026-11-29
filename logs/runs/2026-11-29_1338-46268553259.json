@@ -1,0 +1,19 @@
+{
+ "workflow": "Instagram dagelijks",
+ "uitkomst": "success",
+ "aanleiding": "schedule",
+ "start": "2026-11-29T13:38:46+00:00",
+ "eind": "2026-11-29T14:40:39+00:00",
+ "duur_s": 3713,
+ "gepland": "2026-11-29T04:30:00+00:00",
+ "te_laat_min": 549,
+ "run": "https://github.com/Edial/proef/actions/runs/46268553259",
+ "run_id": 46268553259,
+ "details": {
+  "instagram_accounts": "185/185",
+  "berichten_nieuw": 113,
+  "trending": 170,
+  "groeit": 9,
+  "top": "Kookmutsjes: • POTATO POCKETS WITH BEEF •; Kookmutsjes: • BUTTER CHICKEN POTATO BREAD •; The Little Blog of Vegan: Comment ‘cheesecake’ and I’ll send you t"
+ }
+}

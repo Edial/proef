@@ -4,10 +4,11 @@ Alles wat automatisch draait, per week, nieuwste eerst. Wordt na elke run bijgew
 
 ## Week 48 · zaterdag 28 november 2026
 
-**Samenvatting:** Nº 06 (2026-48): live om 07:26, in trek 5 van 5 (Instagram 4) · nieuwsbrief: verstuurd naar de lijst (za 07:27) · 7 van 7 geplande runs te laat (max 10 u 36)
+**Samenvatting:** Nº 06 (2026-48): live om 07:26, in trek 5 van 5 (Instagram 4) · nieuwsbrief: verstuurd naar de lijst (za 07:27) · 8 van 8 geplande runs te laat (max 10 u 36)
 
 | Wanneer | Wat | Te laat | Duur | Uitkomst | Details |
 |---|---|---|---|---|---|
+| zo 29-11 14:38 | [Instagram dagelijks](https://github.com/Edial/proef/actions/runs/46268553259) | 9 u 09 | 1 u 01 | ✓ gelukt | Instagram-accounts: 185/185 · nieuwe berichten: 113 · trending op Instagram: 170 · waarvan groeit: 9 · top: Kookmutsjes: • POTATO POCKETS WITH BEEF •; Kookmutsjes: • BUTTER CHICKEN POTATO BREAD •; The Little Blog of Vegan: Comment ‘cheesecake’ and I’ll send you t |
 | za 28-11 14:23 | [Instagram dagelijks](https://github.com/Edial/proef/actions/runs/46149416619) | 8 u 54 | 44 min | ✓ gelukt | Instagram-accounts: 133/185 · nieuwe berichten: 25 · trending op Instagram: 175 · waarvan groeit: 12 · top: Kookmutsjes: • POTATO POCKETS WITH BEEF •; Kookmutsjes: • BUTTER CHICKEN POTATO BREAD •; The Little Blog of Vegan: Comment ‘cheesecake’ and I’ll send you t |
 | za 28-11 07:26 | [Nieuwsbrief](https://github.com/Edial/proef/actions/runs/46116636027) |  | 50 s | ✓ gelukt | nieuwsbrief: verstuurd naar de lijst · onderwerp: 🥢 Butter chicken in een aardappelbroodje, soep met sterretjes |
 | za 28-11 07:10 | [Trends en foto's meten](https://github.com/Edial/proef/actions/runs/46115361387) |  | 16 min | ✓ gelukt | Nº 06 (2026-48) · in trek: 5 van 5 · Google: 4 · Instagram: 4 · labels: Stabiel+IG, Seizoen+IG, Seizoen+IG, Seizoen, Seizoen+IG · trendregel: ok · live: ja · concept binnen: 07:10 |
