@@ -252,17 +252,9 @@ img { display: block; max-width: 100%; }
 .top { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding-block: 22px 18px; margin-bottom: 20px; border-bottom: 1px solid var(--ink); }
 .wordmark { display: block; height: 1em; width: auto; aspect-ratio: 307 / 104; }
 .top .brand { display: block; font-size: 38px; color: var(--ink); text-decoration: none; }
-/* woordmerk: speelse kleurenhover; het verloop is de fill, dus de kleur blijft binnen de letters */
-.brand:hover .wordmark g, .brand:focus-visible .wordmark g, .logo:hover .wordmark g { fill: url(#proef-kleur); }
-@media (prefers-reduced-motion: no-preference) {
-  .brand:hover .wordmark, .brand:focus-visible .wordmark, .logo:hover .wordmark { animation: proef-kleur 1.6s linear infinite; }
-  .wordmark path { transform-box: fill-box; transform-origin: 50% 100%; }
-  .brand:hover .wordmark path, .brand:focus-visible .wordmark path, .logo:hover .wordmark path { animation: proef-hop .9s ease-in-out infinite; }
-  .wordmark path:nth-child(2) { animation-delay: .1s; } .wordmark path:nth-child(3) { animation-delay: .2s; }
-  .wordmark path:nth-child(4) { animation-delay: .3s; } .wordmark path:nth-child(5) { animation-delay: .4s; }
-}
-@keyframes proef-kleur { to { filter: hue-rotate(360deg); } }
-@keyframes proef-hop { 0%, 60%, 100% { transform: none; } 30% { transform: translateY(-6%) rotate(-3deg); } }
+/* woordmerk: kleuren onder de cursor; het verloop is de fill, dus de kleur blijft binnen de letters en het logo zelf staat stil */
+.brand:hover .wordmark g, .brand:focus-visible .wordmark g, .logo:hover .wordmark g, .wordmark.kleur g { fill: url(#proef-kleur); }
+.mast .logo .wordmark { touch-action: pan-y; } /* mobiel: horizontaal vegen over het grote logo kleurt mee, verticaal scrollen blijft werken */
 .top nav { display: flex; align-items: center; gap: 30px; }
 .top nav a { position: relative; font-family: var(--sans); font-size: 15.5px; font-weight: 500; text-decoration: none; color: var(--ink); white-space: nowrap; padding-block: 6px; }
 .top nav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--hanko); transform: scaleX(0); transform-origin: left; transition: transform .2s ease; }
@@ -733,14 +725,14 @@ footer { margin-top: 96px; }
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <!-- kleurverloop voor de hover op het woordmerk; blijft binnen de letters omdat het als fill dient -->
-    <linearGradient id="proef-kleur" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="307" y2="104">
-      <stop offset="0" stop-color="#FF3D7F"/>
+    <radialGradient id="proef-kleur" gradientUnits="userSpaceOnUse" cx="153" cy="52" r="110" spreadMethod="reflect">
+      <stop offset="0" stop-color="#FFE14D"/>
       <stop offset=".2" stop-color="#FF9F1C"/>
-      <stop offset=".4" stop-color="#FFE14D"/>
-      <stop offset=".6" stop-color="#2EE59D"/>
+      <stop offset=".4" stop-color="#FF3D7F"/>
+      <stop offset=".6" stop-color="#8B5CFF"/>
       <stop offset=".8" stop-color="#22B8FF"/>
-      <stop offset="1" stop-color="#8B5CFF"/>
-    </linearGradient>
+      <stop offset="1" stop-color="#2EE59D"/>
+    </radialGradient>
   </defs>
   <symbol id="proef-logo" viewBox="0 0 307 104">
     <g fill="currentColor">
@@ -2096,6 +2088,27 @@ footer { margin-top: 96px; }
   }
 
   $("top-logo").innerHTML = $("proef-logo").innerHTML;
+  // woordmerk: het midden van het kleurverloop volgt de cursor (of je vinger) over de letters
+  (() => {
+    const grad = $("proef-kleur");
+    const aim = (e) => {
+      const svg = e.target.closest && e.target.closest(".wordmark");
+      if (!svg) return null;
+      const r = svg.getBoundingClientRect();
+      grad.setAttribute("cx", ((e.clientX - r.left) / r.width * 307).toFixed(1));
+      grad.setAttribute("cy", ((e.clientY - r.top) / r.height * 104).toFixed(1));
+      return svg;
+    };
+    document.addEventListener("pointermove", aim, { passive: true });
+    document.addEventListener("pointerdown", (e) => {
+      const svg = aim(e);
+      if (svg && e.pointerType !== "mouse") {
+        svg.classList.add("kleur");
+        const off = () => { setTimeout(() => svg.classList.remove("kleur"), 600); removeEventListener("pointerup", off); removeEventListener("pointercancel", off); };
+        addEventListener("pointerup", off); addEventListener("pointercancel", off);
+      }
+    }, { passive: true });
+  })();
 
   async function load() {
     try {
