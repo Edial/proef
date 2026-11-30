@@ -220,8 +220,9 @@ img { display: block; max-width: 100%; }
 /* origineel: een onbewerkte kopie (zonder tint, zonder ophelderen en zonder demping) die erover heen infadet */
 .duo .orig { position: absolute; inset: 0; z-index: 1; opacity: 0; transition: opacity .5s ease; }
 @media (hover: hover) {
-  .duo:hover .orig { opacity: 1; }
-  .duo:hover::before, .duo:hover::after { opacity: 0; }
+  /* ook als je over de tekst van dezelfde kaart of link gaat, niet alleen over de foto */
+  .duo:hover .orig, a:hover .duo .orig, a:focus-visible .duo .orig { opacity: 1; }
+  .duo:hover::before, .duo:hover::after, a:hover .duo::before, a:hover .duo::after, a:focus-visible .duo::before, a:focus-visible .duo::after { opacity: 0; }
 }
 .duo.color .orig, .duo.scrolled .orig, .duo.mid .orig { opacity: 1; }
 .duo.color::before, .duo.color::after, .duo.scrolled::before, .duo.scrolled::after, .duo.mid::before, .duo.mid::after { opacity: 0; }
@@ -265,11 +266,11 @@ img { display: block; max-width: 100%; }
 .mast .logo { margin: 0; font-size: 64px; line-height: 1; }
 .mast .tagline { margin-top: 14px; font-size: 18px; line-height: 1.35; max-width: 24ch; text-wrap: balance; }
 .mast .sub { margin-top: 12px; color: rgba(248,245,238,.9); }
-.mast .kou-wrap { display: flex; align-items: flex-end; gap: 18px; margin-top: auto; padding-top: 28px; }
+.mast .kou-wrap { margin-top: auto; padding-top: 28px; }
 .kou { writing-mode: vertical-rl; text-orientation: upright; line-height: 1; letter-spacing: .04em; }
-.mast .kou.big { font-size: 76px; }
-.mast .kou-nl { margin: 0; font-style: italic; font-size: 15px; line-height: 1.4; color: rgba(248,245,238,.9); max-width: 14ch; }
-.mast .kou-nl .mono { display: block; margin-bottom: 6px; font-style: normal; font-size: 10.5px; color: rgba(248,245,238,.9); }
+.mast .kou-nl { margin: 0; font-style: italic; font-size: 15px; line-height: 1.4; color: rgba(248,245,238,.9); max-width: 32ch; }
+.mast .kou-nl .mono { display: block; margin-bottom: 6px; font-style: normal; font-size: 10.5px; color: rgba(248,245,238,.7); }
+.mast .kou-nl .cjk { font-weight: 700; font-size: 11px; letter-spacing: .1em; }
 .mast .bottom { display: flex; justify-content: space-between; align-items: end; gap: 16px; margin-top: 22px; }
 .mast .intro { font-style: italic; font-size: 15px; line-height: 1.5; color: rgba(248,245,238,.9); max-width: 32ch; }
 
@@ -325,7 +326,7 @@ kbd { font-family: var(--mono); font-style: normal; font-size: 11px; border: 1px
 /* archief: per editie één groot vlak in de omslagkleur */
 .issue { display: flex; flex-direction: column; justify-content: space-between; aspect-ratio: 1; padding: 14px 16px; background: var(--cover); color: var(--cover-ink, var(--cream)); text-decoration: none; transition: transform .2s ease; }
 .issue:hover { transform: translateY(-3px); }
-.issue .kou.small { font-size: 30px; align-self: flex-start; }
+.issue .kou.small { writing-mode: horizontal-tb; font-size: 13px; font-weight: 700; letter-spacing: .12em; opacity: .7; }
 .issue .when { opacity: .9; }
 .empty { color: var(--muted); padding: 16px; font-style: italic; }
 
@@ -633,7 +634,7 @@ footer { margin-top: 96px; }
 
 @media (max-width: 1000px) {
   .mast, .lead { grid-column: span 12; }
-  .mast { min-height: 0; } .mast .kou.big { font-size: 60px; }
+  .mast { min-height: 0; }
   .tile { grid-column: span 6 !important; }
   .spread, .archive { grid-template-columns: minmax(0, 1fr); }
   .spread .left { position: static; }
@@ -672,7 +673,6 @@ footer { margin-top: 96px; }
   .pager strong { font-size: 17px; }
   .pager a { padding: 14px 16px; }
   .shelf { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .issue .kou.small { font-size: 24px; }
   #search { margin-top: 12px; max-height: calc(100vh - 24px); }
   .s-top input { font-size: 19px; }
   .s-hint { display: none; }
@@ -1199,8 +1199,9 @@ footer { margin-top: 96px; }
         wordmark("h1", "logo"),
         h("p", { class: "tagline", text: "Vijf trending recepten van het seizoen. De kinderen eten mee." }),
         h("p", { class: "sub mono", text: `Nº ${pad(ed.number)} · Week ${ed.week} · ${sName} ${ed.year}` }),
-        h("div", { class: "kou-wrap" }, kouEl(ed, "big"),
-          h("p", { class: "kou-nl" }, h("span", { class: "mono", text: `${kouFor(ed.date).sekki} · microseizoen` }), kouFor(ed.date).nl + ". ", h("a", { href: "#microseizoenen", text: "Wat is dit?" }))),
+        // microseizoen: klein en rustig onder de tekst, niet als groot beeldmerk (het Japanse teken is een bijschrift, geen hoofdzaak)
+        (() => { const k = kouFor(ed.date); return h("div", { class: "kou-wrap" },
+          h("p", { class: "kou-nl" }, h("span", { class: "mono" }, "Microseizoen · ", h("span", { class: "cjk", lang: "ja", title: `${k.kanji} · ${k.romaji}`, text: k.kanji })), k.nl + ". ", h("a", { href: "#microseizoenen", text: "Wat is dit?" }))); })(),
         h("div", { class: "bottom" },
           h("p", { class: "intro", text: ed.intro || "" }),
           h("span", { class: "hanko", title: sName, "aria-hidden": "true", text: sGlyph }))),
