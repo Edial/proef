@@ -432,6 +432,7 @@ kbd { font-family: var(--mono); font-style: normal; font-size: 11px; border: 1px
 /* ---------- Fermentatie: één rustige kolom ---------- */
 .fm { max-width: 760px; margin: 0 auto; }
 .fm-sheet { padding: 40px 48px 44px; }
+.fm-band { height: 56px; margin: -40px -48px 32px; }
 .fm-head h1 { margin: 8px 0 0; font-size: 44px; line-height: 1.02; letter-spacing: -0.025em; }
 .fm-head .native { margin-top: 6px; }
 .fm-head .lede { margin: 12px 0 0; max-width: 56ch; font-style: italic; color: var(--muted); font-size: 17px; line-height: 1.5; }
@@ -666,6 +667,7 @@ footer { margin-top: 96px; }
   .ferm-teaser p:not(.kicker) { font-size: 16px; }
   .ferm-teaser .cjk, .ferm-teaser .go { display: none; }
   .sheet, .fm-sheet { padding: 24px 18px; }
+  .fm-band { height: 40px; margin: -24px -18px 22px; }
   .archive .side { padding: 22px 18px; }
   #archive-list { padding: 6px 18px; }
   .sheet header .no { font-size: 46px; } .sheet h1 { font-size: 28px; }
@@ -1643,6 +1645,7 @@ footer { margin-top: 96px; }
     $("detail-view").replaceChildren(h("article", { class: "fm" },
       h("a", { class: "back mono", href: "#editie-" + ed.id, text: `← Nº ${pad(ed.number)} · week ${ed.week}` }),
       h("div", { class: "card fm-sheet" },
+        h("div", { class: "seigaiha fm-band", "aria-hidden": "true" }),
         h("header", { class: "fm-head" },
           h("p", { class: "kicker", text: `Fermentatie van de week · Nº ${pad(f.number || ed.number)}` }),
           h("h1", { text: f.title }),
