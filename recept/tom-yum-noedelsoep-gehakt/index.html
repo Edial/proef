@@ -180,9 +180,7 @@ img { display: block; max-width: 100%; }
 .mast .kou-nl a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .2em; }
 /* fermentatie: past erbij, kaarten, overzicht */
 .pair { margin-top: 22px; }
-.pair .label, .ferm-side .pairs .label { display: block; margin-bottom: 8px; color: var(--muted); font-size: 10.5px; }
-.ferm-side .pairs { margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--rule); }
-.ferm-side .pairs .used { margin-top: 6px; }
+.pair .label { display: block; margin-bottom: 8px; color: var(--muted); font-size: 10.5px; }
 .ferm-card { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 14px; align-items: center; padding: 14px 16px; text-decoration: none; color: var(--ink); border: 1px solid var(--rule); }
 .ferm-card .cjk { display: grid; place-items: center; width: 64px; height: 64px; background: var(--navy); color: var(--cream); font-size: 34px; }
 .ferm-card .txt { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
@@ -417,36 +415,34 @@ kbd { font-family: var(--mono); font-style: normal; font-size: 11px; border: 1px
 .pager .next { text-align: right; }
 .pager strong { font-weight: 400; font-size: 21px; letter-spacing: -0.01em; }
 
-/* ---------- Fermentatie ---------- */
-.ferm { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--gap); align-items: start; }
-.ferm-side { position: sticky; top: 16px; display: flex; flex-direction: column; }
-.ferm-side .seigaiha { height: 72px; }
-.ferm-side .in { padding: 26px 26px 28px; }
-.ferm-side .big { font-size: 132px; margin: 6px 0 22px -4px; }
-.ferm-side h1 { margin: 6px 0 2px; font-size: 44px; line-height: 1; letter-spacing: -0.025em; }
-.ferm-side .lede { font-style: italic; color: var(--muted); font-size: 16px; margin-top: 14px; }
-.facts { list-style: none; margin: 22px 0 0; padding: 0; border-top: 1px solid var(--rule); }
-.facts li { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--rule); font-family: var(--mono); font-size: 12px; text-align: right; }
-.facts li span:first-child { color: var(--muted); text-transform: uppercase; letter-spacing: .08em; font-size: 11px; text-align: left; }
-.ferm-side .used { display: block; margin-top: 18px; font-size: 15px; text-decoration: none; }
-.ferm-side .used:hover { text-decoration: underline; }
-.ferm-side .used .no { margin-right: 6px; }
-.ferm-main { padding: 34px 36px 36px; min-width: 0; }
-.ferm-main section + section { margin-top: 40px; }
-.prose { columns: 2; column-gap: 32px; font-size: 16px; }
-.prose p { margin: 0 0 12px; break-inside: avoid; }
-.timeline { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); position: relative; }
-.timeline::before { content: ""; position: absolute; left: 0; right: 0; top: 5px; height: 1px; background: var(--ink); }
-.timeline li { position: relative; padding: 24px 14px 0 0; }
-.timeline li::before { content: ""; position: absolute; top: 0; left: 0; width: 11px; height: 11px; border-radius: 50%; background: var(--sheet); border: 1px solid var(--ink); }
-.timeline li.now::before { background: var(--hanko); border-color: var(--hanko); }
-.timeline .when { display: block; }
-.timeline b { display: block; font-weight: 500; font-size: 16px; margin: 2px 0; line-height: 1.3; }
-.timeline .txt { display: block; color: var(--muted); font-size: 13.5px; line-height: 1.4; }
-.checks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; border-top: 1px solid var(--ink); padding-top: 16px; }
-.checks div { font-size: 14.5px; line-height: 1.5; }
-.checks .mono { display: block; margin-bottom: 4px; }
-.checks .ok { color: var(--ok); } .checks .bad { color: var(--hanko-text); } .checks .kid { color: var(--muted); }
+/* ---------- Fermentatie: één rustige kolom ---------- */
+.fm { max-width: 760px; margin: 0 auto; }
+.fm-sheet { padding: 40px 48px 44px; }
+.fm-head h1 { margin: 8px 0 0; font-size: 44px; line-height: 1.02; letter-spacing: -0.025em; }
+.fm-head .native { margin-top: 6px; }
+.fm-head .lede { margin: 12px 0 0; max-width: 56ch; font-style: italic; color: var(--muted); font-size: 17px; line-height: 1.5; }
+.fm-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 24px; margin: 26px 0 0; padding: 16px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.fm-facts dt { font-family: var(--mono); font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.fm-facts dd { margin: 2px 0 0; font-size: 14.5px; line-height: 1.35; }
+.fm-sheet > section { margin-top: 36px; }
+.fm .sizer { border: 0; }
+.fm-checks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; font-size: 15px; line-height: 1.5; }
+.fm-checks .mono { display: block; margin-bottom: 4px; }
+.fm-checks .ok { color: var(--ok); } .fm-checks .bad { color: var(--hanko-text); }
+.fm-pairs { font-size: 15px; } .fm-pairs .mono { color: var(--muted); margin-right: 8px; }
+.fm-pairs a { color: var(--ink); text-decoration-thickness: 1px; text-underline-offset: .2em; }
+.fm-more { margin-top: 36px; border-top: 1px solid var(--rule); }
+.fm-more details { border-bottom: 1px solid var(--rule); }
+.fm-more summary { cursor: pointer; padding: 14px 0; font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); list-style: none; display: flex; justify-content: space-between; }
+.fm-more summary::-webkit-details-marker { display: none; }
+.fm-more summary::after { content: "+"; } .fm-more details[open] summary::after { content: "−"; }
+.fm-more summary:hover { color: var(--ink); }
+.fm-more .body { padding: 0 0 18px; font-size: 15.5px; line-height: 1.55; }
+.fm-more .body p { margin: 0 0 10px; }
+.fm-more ol { margin: 0; padding: 0; list-style: none; }
+.fm-more ol li { padding: 6px 0; } .fm-more ol .mono { color: var(--muted); margin-right: 8px; font-size: 11px; }
+.fm-nav { display: flex; justify-content: space-between; gap: 16px; margin-top: 22px; font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; }
+.fm-nav a { color: var(--muted); text-decoration: none; } .fm-nav a:hover { color: var(--ink); }
 /* hoeveelheid kiezen: groente + water samen, zout rekent mee */
 .sizer { margin: 0 0 22px; padding: 16px 18px 14px; border: 1px solid var(--ink); background: var(--board); }
 .sizer .label { color: var(--ink); }
@@ -616,9 +612,6 @@ html.pop-open, html.pop-open body { overflow: hidden; }
   /* getallen tikken mee bij meer of minder personen */
   .q.tick { animation: tick .32s ease; }
 }
-/* golven: het patroon schuift mee (--ws bij scrollen, --wp met de muis); de overgang maakt het traag, als water */
-.seigaiha { background-position: calc(50% + var(--ws, 0px) + var(--wp, 0px)) 0; transition: background-position 1.1s cubic-bezier(.2, .7, .2, 1); }
-@media (prefers-reduced-motion: reduce) { .seigaiha { transition: none; } }
 /* ingrediënten: een klein cirkeltje laat zien dat je kunt afvinken */
 .ingr li.chk { grid-template-columns: 9ch minmax(0, 1fr) 12px; }
 .ingr li.chk::after { content: ""; align-self: center; box-sizing: border-box; width: 11px; height: 11px; border: 1px solid var(--rule); border-radius: 50%; display: grid; place-items: center; font-size: 8px; line-height: 1; color: var(--sheet); transition: border-color .2s ease, background-color .2s ease; }
@@ -637,8 +630,8 @@ footer { margin-top: 96px; }
   .mast, .lead { grid-column: span 12; }
   .mast { min-height: 0; } .mast .kou.big { font-size: 60px; }
   .tile { grid-column: span 6 !important; }
-  .spread, .ferm, .archive { grid-template-columns: minmax(0, 1fr); }
-  .spread .left, .ferm-side { position: static; }
+  .spread, .archive { grid-template-columns: minmax(0, 1fr); }
+  .spread .left { position: static; }
   .spread .left .duo { aspect-ratio: 1; }
   .related-grid { grid-template-columns: minmax(0, 1fr); }
 }
@@ -658,11 +651,11 @@ footer { margin-top: 96px; }
   .ferm-teaser h2 { font-size: 28px; }
   .ferm-teaser p:not(.kicker) { font-size: 16px; }
   .ferm-teaser .cjk, .ferm-teaser .go { display: none; }
-  .sheet, .ferm-main { padding: 24px 18px; }
-  .ferm-side .in, .archive .side { padding: 22px 18px; }
+  .sheet, .fm-sheet { padding: 24px 18px; }
+  .archive .side { padding: 22px 18px; }
   #archive-list { padding: 6px 18px; }
   .sheet header .no { font-size: 46px; } .sheet h1 { font-size: 28px; }
-  .ferm-side .big { font-size: 96px; } .ferm-side h1 { font-size: 34px; }
+  .fm-head h1 { font-size: 32px; } .fm-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } .fm-checks { grid-template-columns: minmax(0, 1fr); }
   .cols, .checks { grid-template-columns: minmax(0, 1fr); gap: 24px; }
   .ours-list li { grid-template-columns: minmax(0, 1fr); gap: 4px; }
   .glance { grid-template-columns: minmax(0, 1fr); gap: 14px; }
@@ -670,10 +663,6 @@ footer { margin-top: 96px; }
   .buzz > li { grid-template-columns: 34px minmax(0, 1fr); }
   .buzz .side { grid-column: 2; max-width: 220px; }
   .buzz strong { font-size: 22px; }
-  .prose { columns: 1; }
-  .timeline { grid-template-columns: minmax(0, 1fr); }
-  .timeline::before { top: 0; bottom: 0; left: 5px; right: auto; width: 1px; height: auto; }
-  .timeline li { padding: 0 0 18px 26px; }
   .pager strong { font-size: 17px; }
   .pager a { padding: 14px 16px; }
   .shelf { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -1646,44 +1635,34 @@ footer { margin-top: 96px; }
     const ings = sz.ings;
     const copyBtn = h("button", { type: "button", class: "copy", text: "Kopieer lijst" });
     copyBtn.addEventListener("click", () => copyText([`${f.title} (${nf.format(sz.total())} g groente + water)`, ...(f.ingredients || []).map((i) => "- " + (fmtQty(i, sz.factor()) ? fmtQty(i, sz.factor()) + " " : "") + i.item)].join("\n")));
-    $("detail-view").replaceChildren(h("article", null,
+    const more = (title, ...body) => h("details", null, h("summary", { text: title }), h("div", { class: "body" }, ...body));
+    $("detail-view").replaceChildren(h("article", { class: "fm" },
       h("a", { class: "back mono", href: "#editie-" + ed.id, text: `← Nº ${pad(ed.number)} · week ${ed.week}` }),
-      h("div", { class: "ferm" },
-        h("aside", { class: "card ferm-side" },
-          h("div", { class: "seigaiha", "aria-hidden": "true" }),
-          h("div", { class: "in" },
-            h("p", { class: "kicker", text: `Fermentatie van de week · Nº ${pad(f.number || ed.number)}` }),
-            h("div", { class: "big cjk", "aria-hidden": "true", text: f.glyph || "酵" }),
-            native(f),
-            h("h1", { text: f.title }),
-            h("p", { class: "lede", text: f.lede || "" }),
-            (f.facts || []).length ? h("ul", { class: "facts" }, f.facts.map((x) => h("li", null, h("span", { text: x.label }), h("span", { text: x.value })))) : null,
-            pairs.length ? h("div", { class: "pairs" },
-              h("span", { class: "mono label", text: "Dit past er goed bij" }),
-              pairs.slice(0, 4).map((r) => h("a", { class: "used", href: recipeHref(r.slug) }, h("span", { class: "no", text: r._edition === ed ? recipeNo(r) : "Nº " + pad(r._edition.number) }), r.title + " →"))) : null)),
-        h("div", { class: "card ferm-main" },
-          (f.science || []).length ? h("section", null, h("h2", { class: "mono colhead", text: "Wat er gebeurt" }), h("div", { class: "prose" }, f.science.map((p) => h("p", { text: p })))) : null,
-          (f.timeline || []).length ? h("section", null, h("h2", { class: "mono colhead", text: "In de pot" }),
-            h("ol", { class: "timeline" }, f.timeline.map((t) => h("li", { class: t.now ? "now" : null }, h("span", { class: "when mono colhead", text: t.when }), h("b", { text: t.title }), h("span", { class: "txt", text: t.text }))))) : null,
-          h("section", { class: "cols" },
-            h("div", null, sz.box, h("div", { class: "head-row" }, h("h2", { class: "mono colhead", text: "Ingrediënten" }), copyBtn), ings.box),
-            h("div", null, h("h2", { class: "mono colhead", text: "Zo doe je het" }), sz.steps)),
-          h("section", { class: "checks" },
-            f.ok ? h("div", null, h("span", { class: "mono ok", text: "Goed teken" }), f.ok) : null,
-            f.bad ? h("div", null, h("span", { class: "mono bad", text: "Weggooien als" }), f.bad) : null,
-            f.kids ? h("div", null, h("span", { class: "mono kid", text: "Met kinderen" }), f.kids) : null),
-          (f.sources || []).length ? h("section", { class: "why", style: "margin-top:28px" },
-            h("span", { class: "label", text: "Veilig fermenteren · bronnen" }),
+      h("div", { class: "card fm-sheet" },
+        h("header", { class: "fm-head" },
+          h("p", { class: "kicker", text: `Fermentatie van de week · Nº ${pad(f.number || ed.number)}` }),
+          h("h1", { text: f.title }),
+          native(f),
+          f.lede ? h("p", { class: "lede", text: f.lede }) : null,
+          (f.facts || []).length ? h("dl", { class: "fm-facts" }, f.facts.map((x) => h("div", null, h("dt", { text: x.label }), h("dd", { text: x.value })))) : null),
+        h("section", null, sz.box, h("div", { class: "head-row" }, h("h2", { class: "mono colhead", text: "Ingrediënten" }), copyBtn), ings.box),
+        h("section", null, h("h2", { class: "mono colhead", text: "Zo doe je het" }), sz.steps),
+        f.ok || f.bad ? h("section", { class: "fm-checks" },
+          f.ok ? h("div", null, h("span", { class: "mono ok", text: "Goed teken" }), f.ok) : null,
+          f.bad ? h("div", null, h("span", { class: "mono bad", text: "Weggooien als" }), f.bad) : null) : null,
+        pairs.length ? h("section", { class: "fm-pairs" }, h("span", { class: "mono", text: "Lekker bij" }),
+          ...pairs.slice(0, 3).flatMap((r, i) => [i ? " · " : "", h("a", { href: recipeHref(r.slug), text: r.title })])) : null,
+        h("div", { class: "fm-more" },
+          (f.science || []).length ? more("Wat er gebeurt", ...f.science.map((p) => h("p", { text: p }))) : null,
+          (f.timeline || []).length ? more("In de pot, dag voor dag", h("ol", null, f.timeline.map((t) => h("li", null, h("span", { class: "mono", text: t.when }), h("b", { text: t.title + ". " }), t.text)))) : null,
+          f.kids ? more("Met kinderen", h("p", { text: f.kids })) : null,
+          (f.sources || []).length ? more("Bronnen",
             h("p", { text: "Gecontroleerd tegen de richtlijnen van universiteiten en het National Center for Home Food Preservation. Twijfel je? Gooi het weg." }),
             h("ul", { class: "links" }, f.sources.map((l) => h("li", null, h("a", { href: l.url, target: "_blank", rel: "noopener", text: l.label + " ↗" }))))) : null)),
-      h("nav", { class: "pager", "aria-label": "Andere fermentaties" },
-        older ? h("a", { class: "card", href: "#fermentatie-" + older.ed.id }, h("span", { class: "label", text: "← Vorige fermentatie" }), h("strong", { text: older.f.title })) : h("span"),
-        newer ? h("a", { class: "card next", href: "#fermentatie-" + newer.ed.id }, h("span", { class: "label", text: "Volgende fermentatie →" }), h("strong", { text: newer.f.title }))
-          : h("a", { class: "card next", href: "#editie-" + ed.id }, h("span", { class: "label", text: "Editie →" }), h("strong", { text: `Nº ${pad(ed.number)} · week ${ed.week}` }))),
-      h("section", { class: "more-ferm", "aria-labelledby": "mf-t" },
-        h("div", { class: "head-row" }, h("h2", { id: "mf-t", text: "Meer fermentaties" }), h("a", { class: "mono", href: "#fermentaties", style: "color:var(--muted);text-decoration:none", text: `Alle fermentaties (${ferms.length}) →` })),
-        ferms.length > 1 ? h("div", { class: "ferm-grid" }, ferms.filter((x) => x.ed !== ed).slice(0, 4).map((x) => fermCard(x)))
-          : h("p", { class: "dek", text: "Dit is de eerste fermentatie van Proef. Elke zaterdag komt er een bij." }))
+      h("nav", { class: "fm-nav", "aria-label": "Andere fermentaties" },
+        older ? h("a", { href: "#fermentatie-" + older.ed.id, text: "← " + older.f.title }) : h("span"),
+        h("a", { href: "#fermentaties", text: `Alle fermentaties (${ferms.length})` }),
+        newer ? h("a", { href: "#fermentatie-" + newer.ed.id, text: newer.f.title + " →" }) : h("span"))
     ));
     document.title = f.title + " · Fermentatie · Proef";
     $("home").hidden = true; $("detail-view").hidden = false;
@@ -1924,33 +1903,6 @@ footer { margin-top: 96px; }
     if ($("search").open || $("signup-pop").open) return;
     document.documentElement.classList.remove("pop-open");
     document.documentElement.style.paddingRight = "";
-  }
-  // golven: het patroon zelf stroomt rustig mee als je scrolt, en schuift een fractie mee met de muis
-  if (!calm.matches) {
-    let ticking = false;
-    const flow = () => {
-      ticking = false;
-      for (const w of document.querySelectorAll(".seigaiha")) {
-        const r = w.getBoundingClientRect();
-        if (!r.width || r.bottom < 0 || r.top > innerHeight) continue;
-        const p = (r.top + r.height / 2) / innerHeight;  // 0 = bovenaan het scherm, 1 = onderaan
-        w.style.setProperty("--ws", ((p - 0.5) * -48).toFixed(1) + "px");
-      }
-    };
-    const kick = () => { if (!ticking) { ticking = true; requestAnimationFrame(flow); } };
-    addEventListener("scroll", kick, { passive: true });
-    addEventListener("resize", kick);
-    new MutationObserver(kick).observe(document.body, { childList: true, subtree: true });
-    document.addEventListener("pointermove", (e) => {
-      const w = e.pointerType === "mouse" && e.target.closest ? e.target.closest(".seigaiha") : null;
-      if (!w) return;
-      const r = w.getBoundingClientRect();
-      w.style.setProperty("--wp", (((e.clientX - r.left) / r.width - 0.5) * 16).toFixed(1) + "px");
-    });
-    document.addEventListener("pointerout", (e) => {
-      const w = e.target.closest ? e.target.closest(".seigaiha") : null;
-      if (w && !w.contains(e.relatedTarget)) w.style.setProperty("--wp", "0px");
-    });
   }
   // mise en place: afvinken van ingrediënten en stappen, onthouden tot morgen (per recept of fermentatie)
   const today = () => new Date().toISOString().slice(0, 10);
