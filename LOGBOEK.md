@@ -4,10 +4,11 @@ Alles wat automatisch draait, per week, nieuwste eerst. Wordt na elke run bijgew
 
 ## Week 49 · zaterdag 5 december 2026
 
-**Samenvatting:** Nº 06 (2026-48): live om 21:18, in trek 5 van 5 (Instagram 4) · **1 mislukt** · 1 van 1 geplande runs te laat (max 11 u 25)
+**Samenvatting:** Nº 06 (2026-48): live om 21:18, in trek 5 van 5 (Instagram 4) · nieuwsbrief: al eerder verstuurd, niets gedaan (ma 21:19) · **1 mislukt** · 1 van 1 geplande runs te laat (max 11 u 25)
 
 | Wanneer | Wat | Te laat | Duur | Uitkomst | Details |
 |---|---|---|---|---|---|
+| ma 30-11 21:18 | [Nieuwsbrief](https://github.com/Edial/proef/actions/runs/46504742398) |  | 14 s | ✓ gelukt | nieuwsbrief: al eerder verstuurd, niets gedaan |
 | ma 30-11 21:02 | [Controle](https://github.com/Edial/proef/actions/runs/46501734811) |  | 9 s | ✗ mislukt | fout: verouderd of ontbreekt: recept/aardappelbroodjes-butter-chicken/ |
 | ma 30-11 21:00 | [Trends en foto's meten](https://github.com/Edial/proef/actions/runs/46501306666) |  | 18 min | ✓ gelukt | Nº 06 (2026-48) · in trek: 5 van 5 · Google: 3 · Instagram: 4 · labels: Stabiel+IG, Seizoen+IG, Stabiel+IG, Seizoen, Seizoen+IG · trendregel: al live (opnieuw gemeten) · live: ja · concept binnen: 21:00 |
 | ma 30-11 16:55 | [Instagram dagelijks](https://github.com/Edial/proef/actions/runs/46455832591) | 11 u 25 | 28 min | ✓ gelukt | Instagram-accounts: 81/185 · nieuwe berichten: 38 · trending op Instagram: 166 · waarvan groeit: 8 · top: Kookmutsjes: • POTATO POCKETS WITH BEEF •; Kookmutsjes: • BUTTER CHICKEN POTATO BREAD •; The Little Blog of Vegan: Comment ‘cheesecake’ and I’ll send you t |
