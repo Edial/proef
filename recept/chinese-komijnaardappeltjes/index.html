@@ -270,7 +270,7 @@ img { display: block; max-width: 100%; }
 .kou { writing-mode: vertical-rl; text-orientation: upright; line-height: 1; letter-spacing: .04em; }
 .mast .kou-nl { margin: 0; font-style: italic; font-size: 15px; line-height: 1.4; color: rgba(248,245,238,.9); max-width: 32ch; }
 .mast .kou-nl .mono { display: block; margin-bottom: 6px; font-style: normal; font-size: 10.5px; color: rgba(248,245,238,.7); }
-.mast .kou-nl .cjk { font-weight: 700; font-size: 11px; letter-spacing: .1em; }
+.mast .kou-line { display: block; margin-bottom: 12px; font-weight: 700; font-size: 32px; letter-spacing: .12em; color: var(--cream); }
 .mast .bottom { display: flex; justify-content: space-between; align-items: end; gap: 16px; margin-top: 22px; }
 .mast .intro { font-style: italic; font-size: 15px; line-height: 1.5; color: rgba(248,245,238,.9); max-width: 32ch; }
 
@@ -326,7 +326,7 @@ kbd { font-family: var(--mono); font-style: normal; font-size: 11px; border: 1px
 /* archief: per editie één groot vlak in de omslagkleur */
 .issue { display: flex; flex-direction: column; justify-content: space-between; aspect-ratio: 1; padding: 14px 16px; background: var(--cover); color: var(--cover-ink, var(--cream)); text-decoration: none; transition: transform .2s ease; }
 .issue:hover { transform: translateY(-3px); }
-.issue .kou.small { writing-mode: horizontal-tb; font-size: 13px; font-weight: 700; letter-spacing: .12em; opacity: .7; }
+.issue .kou.small { writing-mode: horizontal-tb; font-size: 22px; font-weight: 700; letter-spacing: .1em; opacity: .9; }
 .issue .when { opacity: .9; }
 .empty { color: var(--muted); padding: 16px; font-style: italic; }
 
@@ -1201,7 +1201,8 @@ footer { margin-top: 96px; }
         h("p", { class: "sub mono", text: `Nº ${pad(ed.number)} · Week ${ed.week} · ${sName} ${ed.year}` }),
         // microseizoen: klein en rustig onder de tekst, niet als groot beeldmerk (het Japanse teken is een bijschrift, geen hoofdzaak)
         (() => { const k = kouFor(ed.date); return h("div", { class: "kou-wrap" },
-          h("p", { class: "kou-nl" }, h("span", { class: "mono" }, "Microseizoen · ", h("span", { class: "cjk", lang: "ja", title: `${k.kanji} · ${k.romaji}`, text: k.kanji })), k.nl + ". ", h("a", { href: "#microseizoenen", text: "Wat is dit?" }))); })(),
+          h("span", { class: "kou-line cjk", lang: "ja", title: `${k.kanji} · ${k.romaji}`, text: k.kanji }),
+          h("p", { class: "kou-nl" }, h("span", { class: "mono", text: `Microseizoen · ${k.romaji}` }), k.nl + ". ", h("a", { href: "#microseizoenen", text: "Wat is dit?" }))); })(),
         h("div", { class: "bottom" },
           h("p", { class: "intro", text: ed.intro || "" }),
           h("span", { class: "hanko", title: sName, "aria-hidden": "true", text: sGlyph }))),
