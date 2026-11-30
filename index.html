@@ -340,7 +340,9 @@ kbd { font-family: var(--mono); font-style: normal; font-size: 11px; border: 1px
 /* archief: per editie één groot vlak in de omslagkleur */
 .issue { display: flex; flex-direction: column; justify-content: space-between; aspect-ratio: 1; padding: 14px 16px; background: var(--cover); color: var(--cover-ink, var(--cream)); text-decoration: none; transition: transform .2s ease; }
 .issue:hover { transform: translateY(-3px); }
+.issue .kou-block { display: flex; flex-direction: column; gap: 6px; }
 .issue .kou.small { writing-mode: horizontal-tb; font-size: 22px; font-weight: 700; letter-spacing: .1em; opacity: .9; }
+.issue .kou-block .nl { font-family: var(--serif); font-style: italic; font-size: 15px; line-height: 1.25; text-wrap: balance; }
 .issue .when { opacity: .9; }
 .empty { color: var(--muted); padding: 16px; font-style: italic; }
 
@@ -1693,7 +1695,10 @@ footer { margin-top: 96px; }
     },
       // naam van de link = de zichtbare tekst (WCAG 2.5.3); het Japanse teken is versiering
       h("span", { class: "mono", text: "Nº " + pad(ed.number) + " " }),
-      (() => { const k = kouEl(ed, "small"); k.setAttribute("aria-hidden", "true"); return k; })(),
+      // Japans teken met de Nederlandse betekenis eronder: zo blijft een editie herkenbaar en terug te vinden
+      h("span", { class: "kou-block" },
+        (() => { const k = kouEl(ed, "small"); k.setAttribute("aria-hidden", "true"); return k; })(),
+        h("span", { class: "nl", text: kouFor(ed.date).nl })),
       h("span", { class: "mono when", text: `Week ${ed.week} · ${fmtDate(ed.date)}` }))));
   }
 
