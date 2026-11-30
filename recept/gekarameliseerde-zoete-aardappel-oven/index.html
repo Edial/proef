@@ -264,7 +264,7 @@ img { display: block; max-width: 100%; }
 .notice { font-family: var(--sans); font-size: 14px; color: var(--muted); margin-bottom: 12px; }
 
 /* ---------- Home ---------- */
-.home { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--gap); }
+.home { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-auto-flow: row dense; gap: var(--gap); }
 /* omslagkleur per editie */
 .c-navy { --cover: var(--navy); } .c-ink { --cover: var(--ink-cover); } .c-kaki { --cover: #9C4A2A; } .c-moss { --cover: #3D5A47; }
 .mast { grid-column: span 4; background: var(--cover, var(--navy)); color: var(--cream); padding: 28px 26px 24px; display: flex; flex-direction: column; min-height: 540px; }
@@ -307,11 +307,22 @@ img { display: block; max-width: 100%; }
 .tile.t-persimmon .trend { border-top-color: rgba(31,29,26,.3); }
 
 .ferm-teaser { grid-column: span 12; display: grid; grid-template-columns: minmax(160px, 3fr) auto minmax(0, 7fr) auto; gap: 40px; align-items: center; text-decoration: none; padding-right: 36px; }
-.ferm-teaser .seigaiha { align-self: stretch; min-height: 160px; }
-.ferm-teaser .cjk { font-size: 88px; }
-.ferm-teaser h2 { margin-top: 6px; font-size: 34px; line-height: 1.05; letter-spacing: -0.02em; }
+.ferm-teaser .seigaiha { align-self: stretch; min-height: 220px; }
+.ferm-teaser .cjk { font-size: 120px; }
+.ferm-teaser h2 { margin-top: 6px; font-size: 40px; line-height: 1.05; letter-spacing: -0.02em; }
 .ferm-teaser p:not(.kicker) { margin-top: 10px; font-style: italic; color: var(--muted); font-size: 18px; max-width: 46ch; }
 .ferm-teaser .go { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
+/* Japans raster, gespiegeld: boven 4 | 8 (omslag, hoofdrecept), onder 8 | 4 (vier recepten, fermentatie als staande kolom) */
+@media (min-width: 1001px) {
+  .ferm-col { grid-column: 9 / -1; grid-row: span 10; display: flex; flex-direction: column; align-items: stretch; gap: 0; padding: 0; }
+  .ferm-col .cjk, .ferm-col .go { align-self: flex-start; }
+  .ferm-col .seigaiha { flex: 1 1 0; min-height: 200px; }
+  .ferm-col .cjk { margin: 26px 26px 0; font-size: 72px; line-height: 1; writing-mode: vertical-rl; }
+  .ferm-col > div:not(.seigaiha) { padding: 18px 26px 0; }
+  .ferm-col h2 { font-size: 30px; }
+  .ferm-col p:not(.kicker) { font-size: 16px; }
+  .ferm-col .go { padding: 18px 26px 24px; }
+}
 
 /* Editiebalk: welke editie, en bladeren */
 .issuebar { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; color: var(--muted); }
@@ -1217,18 +1228,18 @@ footer { margin-top: 96px; }
           h("span", { class: "no", text: "01" }),
           h("div", null, native(lead), h("h2", { text: lead.title }), h("p", { class: "dek", text: lead.dek || "" }),
             metaline(servingsText(lead, lead.servings), lead.minutes + " min", lead.category), trend(lead)))) : null,
-      ed.ferment ? h("a", { class: "card ferm-teaser", href: "#fermentatie-" + ed.id },
-        h("div", { class: "seigaiha", "aria-hidden": "true" }),
-        h("span", { class: "cjk", "aria-hidden": "true", text: ed.ferment.glyph || "酵" }),
-        h("div", null, h("p", { class: "kicker", text: "Fermentatie van de week" }), h("h2", { text: ed.ferment.title }), h("p", { text: ed.ferment.teaser || "" })),
-        h("span", { class: "go", "aria-hidden": "true", text: "Lees →" })) : null,
-      ...rest.map((r, i) => h("a", { class: "tile " + tintClass(r), href: recipeHref(r.slug), id: "f-" + r.slug, style: `grid-column: span ${spans[i]}` },
+      ...rest.map((r, i) => h("a", { class: "tile " + tintClass(r), href: recipeHref(r.slug), id: "f-" + r.slug, style: ed.ferment ? `grid-column: ${i % 2 ? 5 : 1} / span 4` : `grid-column: span ${spans[i]}` },
         // geen tussenlaag: de regels zijn directe kinderen van de tegel, zodat subgrid ook in Safari werkt
         photo(r, { badge: true }),
         h("span", { class: "no", text: pad(i + 2) }),
         h("h2", { text: r.title }),
         metaline(servingsText(r, r.servings), r.minutes + " min"),
         trend(r) || h("span", { class: "trend-empty" }))),
+      ed.ferment ? h("a", { class: "card ferm-teaser ferm-col", href: "#fermentatie-" + ed.id },
+        h("div", { class: "seigaiha", "aria-hidden": "true" }),
+        h("span", { class: "cjk", "aria-hidden": "true", text: ed.ferment.glyph || "酵" }),
+        h("div", null, h("p", { class: "kicker", text: "Fermentatie van de week" }), h("h2", { text: ed.ferment.title }), h("p", { text: ed.ferment.teaser || "" })),
+        h("span", { class: "go", "aria-hidden": "true", text: "Lees →" })) : null,
     ].filter(Boolean));
     if (target === "archief") $("archief").scrollIntoView();
     else if (state.lastSlug && $("f-" + state.lastSlug)) $("f-" + state.lastSlug).scrollIntoView({ block: "center" });
