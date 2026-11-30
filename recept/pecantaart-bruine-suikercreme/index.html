@@ -256,10 +256,16 @@ img { display: block; max-width: 100%; }
 .top nav a { position: relative; font-family: var(--sans); font-size: 15.5px; font-weight: 500; text-decoration: none; color: var(--ink); white-space: nowrap; padding-block: 6px; }
 .top nav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--hanko); transform: scaleX(0); transform-origin: left; transition: transform .2s ease; }
 .top nav a:hover::after, .top nav a[aria-current="page"]::after { transform: scaleX(1); }
+/* zoeken: rechts in dezelfde regel als het menu, rustig gescheiden door een dun streepje */
+.top nav .nav-search { display: inline-flex; align-items: center; gap: 8px; padding-left: 26px; border-left: 1px solid rgba(31,29,26,.25); color: var(--muted); font-weight: 400; }
+.top nav .nav-search:hover { color: var(--ink); }
+.top nav .nav-search::after { left: 26px; }
+.nav-search svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
+@media (hover: none) { .nav-search kbd { display: none; } }
 .notice { font-family: var(--sans); font-size: 14px; color: var(--muted); margin-bottom: 12px; }
 
 /* ---------- Home ---------- */
-.home { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--gap); }
+.home { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-auto-flow: row dense; gap: var(--gap); }
 /* omslagkleur per editie */
 .c-navy { --cover: var(--navy); } .c-ink { --cover: var(--ink-cover); } .c-kaki { --cover: #9C4A2A; } .c-moss { --cover: #3D5A47; }
 .mast { grid-column: span 4; background: var(--cover, var(--navy)); color: var(--cream); padding: 28px 26px 24px; display: flex; flex-direction: column; min-height: 540px; }
@@ -285,10 +291,10 @@ img { display: block; max-width: 100%; }
 
 /* tegels naast elkaar delen hun rijen (subgrid): foto, nummer, titel, gegevens en trend staan altijd op dezelfde hoogte */
 .tile { grid-column: span 3; grid-row: span 5; display: grid; grid-template-rows: subgrid; row-gap: 0; text-decoration: none; background: var(--bg); color: var(--dark); min-width: 0; }
-.tile .duo { aspect-ratio: 4 / 3; }
-.tile > :not(.duo) { margin-inline: 18px; }
+.tile .duo { aspect-ratio: 16 / 9; }
+.tile > :not(.duo) { margin-inline: 24px; }
 .tile .no { padding-top: 16px; font-size: 15px; color: var(--dark); }
-.tile h2 { margin-top: 4px; font-size: 21px; line-height: 1.12; letter-spacing: -0.01em; }
+.tile h2 { margin-top: 4px; font-size: 26px; line-height: 1.12; letter-spacing: -0.01em; }
 .tile .metaline { margin-top: 10px; margin-bottom: 16px; align-self: start; color: rgba(31,29,26,.72); }
 .tile .trend { margin-bottom: 18px; padding-top: 10px; border-top-color: rgba(31,29,26,.25); }
 .tile .trend b { color: var(--dark); }
@@ -302,11 +308,29 @@ img { display: block; max-width: 100%; }
 .tile.t-persimmon .trend { border-top-color: rgba(31,29,26,.3); }
 
 .ferm-teaser { grid-column: span 12; display: grid; grid-template-columns: minmax(160px, 3fr) auto minmax(0, 7fr) auto; gap: 40px; align-items: center; text-decoration: none; padding-right: 36px; }
-.ferm-teaser .seigaiha { align-self: stretch; min-height: 220px; }
+.ferm-teaser .vessel { align-self: stretch; min-height: 220px; }
+/* homepage: per ferment een rustige lijntekening van het vat waarin het gist (geen golven) */
+.ferm-teaser .vessel { background: #EFE9DF center 70% / 78% auto no-repeat; }
+.vessel.v-onggi { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 200'%3E%3Cg stroke='%232E4A6B' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' fill='%23EFE9DF'%3E%3Cpath d='M56 112c-14 5-18 22-15 38 2 14 10 26 17 32h40'/%3E%3Cpath d='M56 112v-5h26v5'/%3E%3Cpath fill='none' d='M52 107q17-10 34 0'/%3E%3Cpath d='M112 70c-26 8-34 34-30 62 3 24 18 42 30 50h76c12-8 27-26 30-50 4-28-4-54-30-62z'/%3E%3Cpath d='M114 70v-8h72v8'/%3E%3Cpath fill='none' d='M106 62q44-22 88 0'/%3E%3Cpath fill='none' d='M146 52q4-6 8 0'/%3E%3Cpath fill='none' d='M92 112c10-6 18 6 28 0s18 6 28 0 18 6 28 0 18 6 28 0'/%3E%3Cpath fill='none' d='M50 182h140'/%3E%3C/g%3E%3C/svg%3E"); }
+.vessel.v-pot { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 200'%3E%3Cg stroke='%232E4A6B' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' fill='%23EFE9DF'%3E%3Cg transform='translate%28120 182%29 scale%281.3%29 translate%28-120 -182%29' stroke-width='1.23'%3E%3Cpath d='M82 74c-4 36-4 74 2 108h72c6-34 6-72 2-108z'/%3E%3Cpath fill='none' d='M78 74h84'/%3E%3Cpath fill='none' d='M80 66h80v8'/%3E%3Cpath fill='none' d='M80 66v8'/%3E%3Cpath fill='none' d='M92 66q28-18 56 0'/%3E%3Cpath fill='none' d='M116 52q4-5 8 0'/%3E%3Cpath fill='none' d='M81 96c-8 0-10 12-2 14'/%3E%3Cpath fill='none' d='M159 96c8 0 10 12 2 14'/%3E%3Cpath fill='none' d='M84 128h72'/%3E%3Cpath fill='none' d='M85 134h70'/%3E%3C/g%3E%3Cpath fill='none' d='M50 182h140'/%3E%3C/g%3E%3C/svg%3E"); }
+.vessel.v-weck { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 200'%3E%3Cg stroke='%232E4A6B' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' fill='%23EFE9DF'%3E%3Cg transform='translate%28120 182%29 scale%281.45%29 translate%28-120 -182%29' stroke-width='1.1'%3E%3Cpath d='M88 96c0-10 6-16 16-16h32c10 0 16 6 16 16v76c0 6-4 10-10 10h-44c-6 0-10-4-10-10z'/%3E%3Cpath d='M96 70h48v10h-48z'/%3E%3Cpath fill='none' d='M104 80v10M136 80v10'/%3E%3Cpath fill='none' d='M90 104c8-4 14 4 22 0s14 4 22 0 14 4 16 2'/%3E%3Ccircle fill='none' cx='108' cy='130' r='9'/%3E%3Ccircle fill='none' cx='130' cy='124' r='8'/%3E%3Ccircle fill='none' cx='122' cy='150' r='10'/%3E%3Ccircle fill='none' cx='104' cy='160' r='7'/%3E%3Cpath fill='none' d='M140 148q6 8 0 20'/%3E%3C/g%3E%3Cpath fill='none' d='M50 182h140'/%3E%3C/g%3E%3C/svg%3E"); }
+.vessel.v-fles { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 200'%3E%3Cg stroke='%232E4A6B' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' fill='%23EFE9DF'%3E%3Cg transform='translate%28120 182%29 scale%281.35%29 translate%28-120 -182%29' stroke-width='1.19'%3E%3Cpath d='M112 182h24c6 0 10-4 10-10v-66c0-14-12-20-12-32v-16h-20v16c0 12-12 18-12 32v66c0 6 4 10 10 10z'/%3E%3Cpath d='M112 47h24v11h-24z'/%3E%3Cpath fill='none' d='M116 51v3M120 51v3M124 51v3M128 51v3M132 51v3'/%3E%3Cpath fill='none' d='M106 122h36v34h-36z'/%3E%3Cpath fill='none' d='M112 134h24M116 144h16'/%3E%3C/g%3E%3Cpath fill='none' d='M50 182h140'/%3E%3C/g%3E%3C/svg%3E"); }
+.vessel.v-potje { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 200'%3E%3Cg stroke='%232E4A6B' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' fill='%23EFE9DF'%3E%3Cg transform='translate%28120 182%29 scale%281.6%29 translate%28-120 -182%29' stroke-width='1.0'%3E%3Cpath d='M88 116c-4 28 2 52 14 66h36c12-14 18-38 14-66z'/%3E%3Cpath d='M82 116q38-34 76 0l-6 8q-32-12-64 0z'/%3E%3Cpath fill='none' d='M86 120c22-6 46-6 68 0'/%3E%3Cpath fill='none' d='M104 148q16 6 32 0'/%3E%3C/g%3E%3Cpath fill='none' d='M50 182h140'/%3E%3C/g%3E%3C/svg%3E"); }
 .ferm-teaser .cjk { font-size: 120px; }
 .ferm-teaser h2 { margin-top: 6px; font-size: 40px; line-height: 1.05; letter-spacing: -0.02em; }
 .ferm-teaser p:not(.kicker) { margin-top: 10px; font-style: italic; color: var(--muted); font-size: 18px; max-width: 46ch; }
 .ferm-teaser .go { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
+/* Japans raster, gespiegeld: boven 4 | 8 (omslag, hoofdrecept), onder 8 | 4 (vier recepten, fermentatie als staande kolom) */
+@media (min-width: 1001px) {
+  .ferm-col { grid-column: 9 / -1; grid-row: span 10; display: flex; flex-direction: column; align-items: stretch; gap: 0; padding: 0; }
+  .ferm-col .cjk, .ferm-col .go { align-self: flex-start; }
+  .ferm-col .vessel { flex: 1 1 0; min-height: 200px; }
+  .ferm-col .cjk { margin: 26px 26px 0; font-size: 72px; line-height: 1; writing-mode: vertical-rl; }
+  .ferm-col > div:not(.vessel) { padding: 18px 26px 0; }
+  .ferm-col h2 { font-size: 30px; }
+  .ferm-col p:not(.kicker) { font-size: 16px; }
+  .ferm-col .go { padding: 18px 26px 24px; }
+}
 
 /* Editiebalk: welke editie, en bladeren */
 .issuebar { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; color: var(--muted); }
@@ -632,7 +656,6 @@ footer { margin-top: 96px; }
 .foot-links a { color: var(--ink); text-decoration: none; }
 .foot-links a:hover { text-decoration: underline; }
 .foot-links span a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
-.foot-search { display: inline-flex; align-items: center; gap: 6px; }
 
 @media (max-width: 1000px) {
   .mast, .lead { grid-column: span 12; }
@@ -649,13 +672,14 @@ footer { margin-top: 96px; }
   .top nav { width: 100%; gap: 22px; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
   .top nav::-webkit-scrollbar { display: none; }
   .top nav a { font-size: 15px; }
+  .top nav .nav-search { margin-left: auto; padding-left: 0; border-left: 0; } .top nav .nav-search::after { left: 0; }
   .tile { grid-column: span 12 !important; grid-row: auto; display: flex; flex-direction: column; }
   .mast .logo { font-size: 52px; }
   .lead .duo { min-height: 230px; }
   .lead .body { grid-template-columns: minmax(0, 1fr); padding: 20px; } .lead .no { font-size: 40px; }
   .lead h2 { font-size: 28px; }
   .ferm-teaser { grid-template-columns: 72px minmax(0, 1fr); gap: 18px; padding-right: 18px; }
-  .ferm-teaser .seigaiha { min-height: 150px; }
+  .ferm-teaser .vessel { min-height: 150px; }
   .ferm-teaser h2 { font-size: 28px; }
   .ferm-teaser p:not(.kicker) { font-size: 16px; }
   .ferm-teaser .cjk, .ferm-teaser .go { display: none; }
@@ -714,6 +738,7 @@ footer { margin-top: 96px; }
       <a href="#deze-week">Deze week</a>
       <a href="#fermentatie">Fermentatie</a>
       <a href="#trends">Trends</a>
+      <a href="#zoek" class="nav-search" aria-keyshortcuts="/" aria-label="Zoeken"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="m11 11 3.5 3.5"/></svg><span>Zoek</span><kbd>/</kbd></a>
     </nav>
   </header>
 
@@ -766,7 +791,7 @@ footer { margin-top: 96px; }
   <footer>
     <div class="foot mono">
       <span>© 2026 Proef</span>
-      <span class="foot-links"><a href="#zoek" class="foot-search" aria-keyshortcuts="/">Zoek <kbd>/</kbd></a><a href="#archief">Archief</a><a href="#privacy">Privacy</a><span>Trenddata van Google Trends, Pinterest en TikTok · <a href="#zo-meten-we">Hoe meten we dit?</a></span></span>
+      <span class="foot-links"><a href="#archief">Archief</a><a href="#privacy">Privacy</a><span>Trenddata van Google Trends, Pinterest en TikTok · <a href="#zo-meten-we">Hoe meten we dit?</a></span></span>
     </div>
   </footer>
 </div>
@@ -1175,10 +1200,20 @@ footer { margin-top: 96px; }
 
   /* ---------- Home ---------- */
   function tileSpans(n) {
-    // verdeel de kaarten over rijen van max. 4, zo gelijk mogelijk
-    const rows = Math.ceil(n / 4), spans = [];
+    // verdeel de kaarten over rijen van max. 2 (2x2 bij vier recepten), zo gelijk mogelijk
+    const rows = Math.ceil(n / 2), spans = [];
     for (let i = 0, left = n; i < rows; i++) { const c = Math.ceil(left / (rows - i)); for (let k = 0; k < c; k++) spans.push(12 / c); left -= c; }
     return spans;
+  }
+
+  // welk vat bij welk ferment (bibliotheek in data/ferments.json); onbekend: weckpot
+  function fermVessel(title) {
+    const t = (title || "").toLowerCase();
+    if (/kimchi/.test(t)) return "onggi";
+    if (/zuurkool/.test(t)) return "pot";
+    if (/saus|tepache/.test(t)) return "fles";
+    if (/koji|miso/.test(t)) return "potje";
+    return "weck";
   }
 
   function showHome(ed, target) {
@@ -1214,15 +1249,15 @@ footer { margin-top: 96px; }
           h("span", { class: "no", text: "01" }),
           h("div", null, native(lead), h("h2", { text: lead.title }), h("p", { class: "dek", text: lead.dek || "" }),
             metaline(servingsText(lead, lead.servings), lead.minutes + " min", lead.category), trend(lead)))) : null,
-      ...rest.map((r, i) => h("a", { class: "tile " + tintClass(r), href: recipeHref(r.slug), id: "f-" + r.slug, style: `grid-column: span ${spans[i]}` },
+      ...rest.map((r, i) => h("a", { class: "tile " + tintClass(r), href: recipeHref(r.slug), id: "f-" + r.slug, style: ed.ferment ? `grid-column: ${i % 2 ? 5 : 1} / span 4` : `grid-column: span ${spans[i]}` },
         // geen tussenlaag: de regels zijn directe kinderen van de tegel, zodat subgrid ook in Safari werkt
         photo(r, { badge: true }),
         h("span", { class: "no", text: pad(i + 2) }),
         h("h2", { text: r.title }),
         metaline(servingsText(r, r.servings), r.minutes + " min"),
         trend(r) || h("span", { class: "trend-empty" }))),
-      ed.ferment ? h("a", { class: "card ferm-teaser", href: "#fermentatie-" + ed.id },
-        h("div", { class: "seigaiha", "aria-hidden": "true" }),
+      ed.ferment ? h("a", { class: "card ferm-teaser ferm-col", href: "#fermentatie-" + ed.id },
+        h("div", { class: "vessel v-" + fermVessel(ed.ferment.title), "aria-hidden": "true" }),
         h("span", { class: "cjk", "aria-hidden": "true", text: ed.ferment.glyph || "酵" }),
         h("div", null, h("p", { class: "kicker", text: "Fermentatie van de week" }), h("h2", { text: ed.ferment.title }), h("p", { text: ed.ferment.teaser || "" })),
         h("span", { class: "go", "aria-hidden": "true", text: "Lees →" })) : null,
