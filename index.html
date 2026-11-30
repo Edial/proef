@@ -266,6 +266,9 @@ img { display: block; max-width: 100%; }
 .top { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding-block: 22px 18px; margin-bottom: 20px; border-bottom: 1px solid var(--ink); }
 .wordmark { display: block; height: 1em; width: auto; aspect-ratio: 307 / 104; }
 .top .brand { display: block; font-size: 38px; color: var(--ink); text-decoration: none; }
+/* woordmerk: kleuren onder de cursor; het verloop is de fill, dus de kleur blijft binnen de letters en het logo zelf staat stil */
+.brand:hover .wordmark g, .brand:focus-visible .wordmark g, .logo:hover .wordmark g, .wordmark.kleur g { fill: url(#proef-kleur); }
+.mast .logo .wordmark { touch-action: pan-y; } /* mobiel: horizontaal vegen over het grote logo kleurt mee, verticaal scrollen blijft werken */
 .top nav { display: flex; align-items: center; gap: 30px; }
 .top nav a { position: relative; font-family: var(--sans); font-size: 15.5px; font-weight: 500; text-decoration: none; color: var(--ink); white-space: nowrap; padding-block: 6px; }
 .top nav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--hanko); transform: scaleX(0); transform-origin: left; transition: transform .2s ease; }
@@ -736,6 +739,17 @@ footer { margin-top: 96px; }
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- kleurverloop voor de hover op het woordmerk; blijft binnen de letters omdat het als fill dient -->
+    <radialGradient id="proef-kleur" gradientUnits="userSpaceOnUse" cx="153" cy="52" r="110" spreadMethod="reflect">
+      <stop offset="0" stop-color="#FFE14D"/>
+      <stop offset=".2" stop-color="#FF9F1C"/>
+      <stop offset=".4" stop-color="#FF3D7F"/>
+      <stop offset=".6" stop-color="#8B5CFF"/>
+      <stop offset=".8" stop-color="#22B8FF"/>
+      <stop offset="1" stop-color="#2EE59D"/>
+    </radialGradient>
+  </defs>
   <symbol id="proef-logo" viewBox="0 0 307 104">
     <g fill="currentColor">
       <path d="M 27.29 66.79 C 27.25 66.91 27.21 67.04 27.17 67.17 L 27.17 92.54 C 27.17 93.55 27.66 94.67 27.88 95.2 C 33.48 97.73 34.42 95.71 38.34 97.96 C 38.37 98.28 38.8 100.5 36.1 100.5 L 30.1 100.5 L 4.7 100.5 C 2.39 100.5 2.22 98.9 2.19 98.84 C 3.45 95.99 5 97.83 11.17 95.26 C 11.44 94.65 12.03 93.35 12.03 92.43 L 12.03 77.24 L 12.03 13.62 C 12.03 6.68 0.41 11.17 2.7 5.75 C 2.73 5.74 3.54 5.38 4.23 5.38 L 9.83 5.38 L 35.63 5.37 L 41.63 5.49 C 41.82 5.49 47.82 6.54 51.05 7.35 C 52.06 7.6 51.72 7.41 53.54 8.02 C 53.62 8.05 55.26 8.63 55.96 8.9 C 56.1 8.95 56.31 9.04 56.7 9.2 C 81.87 19.11 84.28 47.17 70.05 60.45 C 61.17 68.75 47.24 70.44 35.12 68.35 C 31.11 67.66 28.56 66.55 28.41 66.57 C 27.5 66.66 28.17 66.55 27.29 66.79 Z M 27.6 9.11 C 27.59 9.13 27.17 9.67 27.17 10.2 L 27.17 46.99 L 27.17 60.98 C 27.17 61.1 27.22 62.17 28.18 62.9 C 29.19 63.68 51.85 71.1 60.8 53.04 C 61.24 52.14 62.46 48.58 62.73 47.61 C 63.25 45.77 63.29 45.58 63.51 41.89 C 63.59 40.65 63.63 39.98 63.64 39.5 C 63.99 19.79 50.16 8.92 34.94 8.92 L 29.95 8.92 C 28.06 8.92 28.7 8.89 27.6 9.11 Z"/>
@@ -2109,6 +2123,27 @@ footer { margin-top: 96px; }
   }
 
   $("top-logo").innerHTML = $("proef-logo").innerHTML;
+  // woordmerk: het midden van het kleurverloop volgt de cursor (of je vinger) over de letters
+  (() => {
+    const grad = $("proef-kleur");
+    const aim = (e) => {
+      const svg = e.target.closest && e.target.closest(".wordmark");
+      if (!svg) return null;
+      const r = svg.getBoundingClientRect();
+      grad.setAttribute("cx", ((e.clientX - r.left) / r.width * 307).toFixed(1));
+      grad.setAttribute("cy", ((e.clientY - r.top) / r.height * 104).toFixed(1));
+      return svg;
+    };
+    document.addEventListener("pointermove", aim, { passive: true });
+    document.addEventListener("pointerdown", (e) => {
+      const svg = aim(e);
+      if (svg && e.pointerType !== "mouse") {
+        svg.classList.add("kleur");
+        const off = () => { setTimeout(() => svg.classList.remove("kleur"), 600); removeEventListener("pointerup", off); removeEventListener("pointercancel", off); };
+        addEventListener("pointerup", off); addEventListener("pointercancel", off);
+      }
+    }, { passive: true });
+  })();
 
   async function load() {
     try {
