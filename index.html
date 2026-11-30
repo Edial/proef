@@ -269,6 +269,12 @@ img { display: block; max-width: 100%; }
 .top nav a { position: relative; font-family: var(--sans); font-size: 15.5px; font-weight: 500; text-decoration: none; color: var(--ink); white-space: nowrap; padding-block: 6px; }
 .top nav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--hanko); transform: scaleX(0); transform-origin: left; transition: transform .2s ease; }
 .top nav a:hover::after, .top nav a[aria-current="page"]::after { transform: scaleX(1); }
+/* zoeken: rechts in dezelfde regel als het menu, rustig gescheiden door een dun streepje */
+.top nav .nav-search { display: inline-flex; align-items: center; gap: 8px; padding-left: 26px; border-left: 1px solid rgba(31,29,26,.25); color: var(--muted); font-weight: 400; }
+.top nav .nav-search:hover { color: var(--ink); }
+.top nav .nav-search::after { left: 26px; }
+.nav-search svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
+@media (hover: none) { .nav-search kbd { display: none; } }
 .notice { font-family: var(--sans); font-size: 14px; color: var(--muted); margin-bottom: 12px; }
 
 /* ---------- Home ---------- */
@@ -298,10 +304,10 @@ img { display: block; max-width: 100%; }
 
 /* tegels naast elkaar delen hun rijen (subgrid): foto, nummer, titel, gegevens en trend staan altijd op dezelfde hoogte */
 .tile { grid-column: span 3; grid-row: span 5; display: grid; grid-template-rows: subgrid; row-gap: 0; text-decoration: none; background: var(--bg); color: var(--dark); min-width: 0; }
-.tile .duo { aspect-ratio: 4 / 3; }
-.tile > :not(.duo) { margin-inline: 18px; }
+.tile .duo { aspect-ratio: 16 / 9; }
+.tile > :not(.duo) { margin-inline: 24px; }
 .tile .no { padding-top: 16px; font-size: 15px; color: var(--dark); }
-.tile h2 { margin-top: 4px; font-size: 21px; line-height: 1.12; letter-spacing: -0.01em; }
+.tile h2 { margin-top: 4px; font-size: 26px; line-height: 1.12; letter-spacing: -0.01em; }
 .tile .metaline { margin-top: 10px; margin-bottom: 16px; align-self: start; color: rgba(31,29,26,.72); }
 .tile .trend { margin-bottom: 18px; padding-top: 10px; border-top-color: rgba(31,29,26,.25); }
 .tile .trend b { color: var(--dark); }
@@ -315,9 +321,9 @@ img { display: block; max-width: 100%; }
 .tile.t-persimmon .trend { border-top-color: rgba(31,29,26,.3); }
 
 .ferm-teaser { grid-column: span 12; display: grid; grid-template-columns: minmax(160px, 3fr) auto minmax(0, 7fr) auto; gap: 40px; align-items: center; text-decoration: none; padding-right: 36px; }
-.ferm-teaser .seigaiha { align-self: stretch; min-height: 220px; }
-.ferm-teaser .cjk { font-size: 120px; }
-.ferm-teaser h2 { margin-top: 6px; font-size: 40px; line-height: 1.05; letter-spacing: -0.02em; }
+.ferm-teaser .seigaiha { align-self: stretch; min-height: 160px; }
+.ferm-teaser .cjk { font-size: 88px; }
+.ferm-teaser h2 { margin-top: 6px; font-size: 34px; line-height: 1.05; letter-spacing: -0.02em; }
 .ferm-teaser p:not(.kicker) { margin-top: 10px; font-style: italic; color: var(--muted); font-size: 18px; max-width: 46ch; }
 .ferm-teaser .go { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
 
@@ -643,7 +649,6 @@ footer { margin-top: 96px; }
 .foot-links a { color: var(--ink); text-decoration: none; }
 .foot-links a:hover { text-decoration: underline; }
 .foot-links span a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
-.foot-search { display: inline-flex; align-items: center; gap: 6px; }
 
 @media (max-width: 1000px) {
   .mast, .lead { grid-column: span 12; }
@@ -660,6 +665,7 @@ footer { margin-top: 96px; }
   .top nav { width: 100%; gap: 22px; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
   .top nav::-webkit-scrollbar { display: none; }
   .top nav a { font-size: 15px; }
+  .top nav .nav-search { margin-left: auto; padding-left: 0; border-left: 0; } .top nav .nav-search::after { left: 0; }
   .tile { grid-column: span 12 !important; grid-row: auto; display: flex; flex-direction: column; }
   .mast .logo { font-size: 52px; }
   .lead .duo { min-height: 230px; }
@@ -716,6 +722,7 @@ footer { margin-top: 96px; }
       <a href="#deze-week">Deze week</a>
       <a href="#fermentatie">Fermentatie</a>
       <a href="#trends">Trends</a>
+      <a href="#zoek" class="nav-search" aria-keyshortcuts="/" aria-label="Zoeken"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="m11 11 3.5 3.5"/></svg><span>Zoek</span><kbd>/</kbd></a>
     </nav>
   </header>
 
@@ -768,7 +775,7 @@ footer { margin-top: 96px; }
   <footer>
     <div class="foot mono">
       <span>© 2026 Proef</span>
-      <span class="foot-links"><a href="#zoek" class="foot-search" aria-keyshortcuts="/">Zoek <kbd>/</kbd></a><a href="#archief">Archief</a><a href="#privacy">Privacy</a><span>Trenddata van Google Trends, Pinterest en TikTok · <a href="#zo-meten-we">Hoe meten we dit?</a></span></span>
+      <span class="foot-links"><a href="#archief">Archief</a><a href="#privacy">Privacy</a><span>Trenddata van Google Trends, Pinterest en TikTok · <a href="#zo-meten-we">Hoe meten we dit?</a></span></span>
     </div>
   </footer>
 </div>
@@ -1177,8 +1184,8 @@ footer { margin-top: 96px; }
 
   /* ---------- Home ---------- */
   function tileSpans(n) {
-    // verdeel de kaarten over rijen van max. 4, zo gelijk mogelijk
-    const rows = Math.ceil(n / 4), spans = [];
+    // verdeel de kaarten over rijen van max. 2 (2x2 bij vier recepten), zo gelijk mogelijk
+    const rows = Math.ceil(n / 2), spans = [];
     for (let i = 0, left = n; i < rows; i++) { const c = Math.ceil(left / (rows - i)); for (let k = 0; k < c; k++) spans.push(12 / c); left -= c; }
     return spans;
   }
@@ -1214,6 +1221,11 @@ footer { margin-top: 96px; }
           h("span", { class: "no", text: "01" }),
           h("div", null, native(lead), h("h2", { text: lead.title }), h("p", { class: "dek", text: lead.dek || "" }),
             metaline(servingsText(lead, lead.servings), lead.minutes + " min", lead.category), trend(lead)))) : null,
+      ed.ferment ? h("a", { class: "card ferm-teaser", href: "#fermentatie-" + ed.id },
+        h("div", { class: "seigaiha", "aria-hidden": "true" }),
+        h("span", { class: "cjk", "aria-hidden": "true", text: ed.ferment.glyph || "酵" }),
+        h("div", null, h("p", { class: "kicker", text: "Fermentatie van de week" }), h("h2", { text: ed.ferment.title }), h("p", { text: ed.ferment.teaser || "" })),
+        h("span", { class: "go", "aria-hidden": "true", text: "Lees →" })) : null,
       ...rest.map((r, i) => h("a", { class: "tile " + tintClass(r), href: recipeHref(r.slug), id: "f-" + r.slug, style: `grid-column: span ${spans[i]}` },
         // geen tussenlaag: de regels zijn directe kinderen van de tegel, zodat subgrid ook in Safari werkt
         photo(r, { badge: true }),
@@ -1221,11 +1233,6 @@ footer { margin-top: 96px; }
         h("h2", { text: r.title }),
         metaline(servingsText(r, r.servings), r.minutes + " min"),
         trend(r) || h("span", { class: "trend-empty" }))),
-      ed.ferment ? h("a", { class: "card ferm-teaser", href: "#fermentatie-" + ed.id },
-        h("div", { class: "seigaiha", "aria-hidden": "true" }),
-        h("span", { class: "cjk", "aria-hidden": "true", text: ed.ferment.glyph || "酵" }),
-        h("div", null, h("p", { class: "kicker", text: "Fermentatie van de week" }), h("h2", { text: ed.ferment.title }), h("p", { text: ed.ferment.teaser || "" })),
-        h("span", { class: "go", "aria-hidden": "true", text: "Lees →" })) : null,
     ].filter(Boolean));
     if (target === "archief") $("archief").scrollIntoView();
     else if (state.lastSlug && $("f-" + state.lastSlug)) $("f-" + state.lastSlug).scrollIntoView({ block: "center" });
