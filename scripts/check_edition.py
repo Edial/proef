@@ -112,6 +112,13 @@ def check_recipe(r, where, seen):
     if not r.get("tip"):
         warn(where, "geen tip (voor kinderen)")
     check_ingredients(r.get("ingredients"), where)
+    mise = r.get("mise")
+    if mise is None:
+        warn(where, "geen mise (mise en place: wat je klaarzet voor je begint)")
+    elif not (isinstance(mise, list) and 2 <= len(mise) <= 4 and all(isinstance(x, str) and x.strip() for x in mise)):
+        err(where, "mise moet een lijst van 2 tot 4 korte regels zijn")
+    elif any(len(x) > 80 for x in mise):
+        err(where, "mise: houd elke regel korter dan 80 tekens")
     if not r.get("trendTerms"):
         warn(where, "geen trendTerms (zoektermen voor Google Trends); de titel wordt gebruikt")
     elif not (isinstance(r["trendTerms"], list) and all(isinstance(x, str) and x.strip() for x in r["trendTerms"]) and len(r["trendTerms"]) <= 3):

@@ -418,6 +418,10 @@ kbd { font-family: var(--mono); font-style: normal; font-size: 11px; border: 1px
 .steps { list-style: none; margin: 0; padding: 0; counter-reset: s; }
 .steps li { counter-increment: s; display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: 8px; margin-bottom: 12px; font-size: 15.5px; line-height: 1.5; }
 .steps li::before { content: counter(s); color: var(--hanko-text); }
+/* mise en place: wat je klaarzet voor je begint; kort, zonder nummers */
+.mise { margin-bottom: 24px; }
+.mise .steps li { margin-bottom: 6px; font-size: 14.5px; line-height: 1.45; }
+.mise .steps li::before { content: "–"; color: var(--muted); }
 .tip { margin-top: 20px; border-left: 2px solid var(--persimmon); padding: 2px 0 2px 14px; font-style: italic; font-size: 15px; color: var(--muted); }
 .tip .label { display: block; font-style: normal; color: var(--ink); margin-bottom: 2px; }
 .why { margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--rule); font-family: var(--sans); font-size: 14px; line-height: 1.5; color: var(--muted); }
@@ -1308,6 +1312,9 @@ footer { margin-top: 96px; }
               h("div", { class: "head-row" }, h("h2", { class: "mono colhead", id: "ing-t", text: "Ingrediënten" }), copyBtn),
               ings.box),
             h("section", { "aria-labelledby": "steps-t" },
+              (r.mise || []).length ? h("div", { class: "mise", role: "group", "aria-labelledby": "mise-t" },
+                h("h2", { class: "mono colhead", id: "mise-t", text: "Mise en place" }),
+                h("ul", { class: "steps" }, r.mise.map((s) => h("li", { class: "chk" }, h("span", { role: "checkbox", "aria-checked": "false", tabindex: "0", text: s }))))) : null,
               h("h2", { class: "mono colhead", id: "steps-t", text: "Bereiding" }),
               h("ol", { class: "steps" }, (r.steps || []).map((s) => h("li", { class: "chk" }, h("span", { role: "checkbox", "aria-checked": "false", tabindex: "0", text: s })))),
               r.tip ? h("aside", { class: "tip" }, h("span", { class: "label", text: "Tip" }), r.tip) : null,

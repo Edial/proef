@@ -160,6 +160,12 @@
           "item": "zout"
         }
       ],
+      "mise": [
+        "Oven op 200 °C; bakplaat en blender klaar",
+        "Pompoen schillen en in blokjes van 2 cm",
+        "Grote pan water met zout op het vuur",
+        "Spek in reepjes, salie plukken, Parmezaan schaven"
+      ],
       "steps": [
         "Verwarm de oven voor op 200 °C. Hussel de pompoen, de hele knoflookteentjes, de chilivlokken, de olie en een flinke snuf zout door elkaar op een bakplaat. Rooster 30 minuten, tot de pompoen zacht is en aan de onderkant bruin.",
         "Kook intussen de penne in ruim gezouten water volgens de verpakking. Schep voor het afgieten een mok kookwater apart.",
@@ -497,6 +503,12 @@
           "item": "gefermenteerde bloemkool (ferment van de week), uitgelekt",
           "group": "Kom"
         }
+      ],
+      "mise": [
+        "Rijst ruim vooraf koken en laten afkoelen",
+        "Zalm in blokjes van 2 cm, koud houden",
+        "Komkommer in kleine blokjes, lente-ui in ringetjes",
+        "Nori in dunne reepjes, bloemkool laten uitlekken"
       ],
       "steps": [
         "Kook de rijst volgens de verpakking en laat hem afkoelen tot kamertemperatuur.",
@@ -853,6 +865,12 @@
           "group": "Salade"
         }
       ],
+      "mise": [
+        "Entrecotes 20 minuten vooraf uit de koelkast",
+        "Hakmolen klaar; limoenen persen",
+        "Komkommer in grove stukken, tomaatjes halveren",
+        "Basilicum fijnsnijden, munt plukken"
+      ],
       "steps": [
         "Haal de entrecotes 20 minuten voor het bakken uit de koelkast en bestrooi ze met zout en peper.",
         "Maal de sjalotten, de knoflook en de koriander fijn in een hakmolen. Houd de pepertjes apart als er kinderen mee-eten.",
@@ -1117,6 +1135,12 @@
           "unit": "",
           "item": "lente-uitjes, in ringetjes"
         }
+      ],
+      "mise": [
+        "Aardappels in blokjes van 1,5 cm",
+        "Komijn, Sichuanpeper en chilivlokken in één schaaltje",
+        "Knoflook fijnhakken, lente-ui in ringetjes",
+        "Grote antiaanbakpan klaar"
       ],
       "steps": [
         "Zet de aardappelblokjes net onder water, breng aan de kook en kook ongeveer 5 minuten, tot ze net zacht zijn.",
@@ -1431,6 +1455,12 @@
           "item": "poedersuiker",
           "group": "Om in te rollen"
         }
+      ],
+      "mise": [
+        "Eieren op kamertemperatuur laten komen",
+        "Boter smelten en laten afkoelen",
+        "Cacao zeven; droge ingrediënten afwegen",
+        "Twee bakplaten met bakpapier"
       ],
       "steps": [
         "Klop het cacaopoeder, de bloem, het bakpoeder en het zout los in een kom.",
