@@ -56,7 +56,10 @@ def metric(**kw):
 
 
 def edition_metrics(path, gate):
-    """Wat de meting van een editie opleverde: in trek per bron, live of niet, en wanneer de routine pushte."""
+    """Wat de meting van een editie opleverde: in trek per bron, live of niet, en wanneer de routine pushte.
+
+    live is hier alleen ja als de editie al live stond. Een concept wordt pas live na een geslaagde opslag: dat zet
+    de Action daarna met `runlog.py metric live=true` (of live=false als de push mislukte)."""
     import instagram_trend
     ed = json.loads(pathlib.Path(path).read_text())
     hot = {"Nieuw", "Seizoen", "Piek", "Stijgt"}
@@ -68,7 +71,7 @@ def edition_metrics(path, gate):
     # de commit die het bestand toevoegde = de push van de routine (niet de latere commit van de meting)
     pushed = (subprocess.run(["git", "log", "--diff-filter=A", "--format=%cI", "--", path], capture_output=True, text=True, cwd=ROOT).stdout.strip().splitlines() or [""])[-1]
     metric(editie=f"Nº {ed.get('number', 0):02d} ({ed.get('id')})", in_trek=f"{either} van {len(rs)}", google=google,
-           instagram=insta, labels=labels, trendregel=gate, live=gate in ("ok", "toch"), concept_gepusht=pushed or None)
+           instagram=insta, labels=labels, trendregel=gate, live=gate.startswith("al live"), concept_gepusht=pushed or None)
 
 
 # ---------- Action Logboek: een run vastleggen ----------
@@ -201,7 +204,15 @@ def summary(entries):
     meten = [e for e in entries if e["workflow"] == "Trends en foto's meten" and e["details"].get("editie")]
     for e in meten:
         d = e["details"]
-        bits.append(f"{d['editie']}: {'live om ' + nl(e['eind']) if d.get('live') else 'niet live (trendregel)'}"
+        if d.get("live") and e["uitkomst"] == "success":
+            status = "live om " + nl(e["eind"])
+        elif str(d.get("trendregel", "")).startswith("al live"):
+            status = "al live (opnieuw gemeten)" if e["uitkomst"] == "success" else "al live, opnieuw meten mislukt"
+        elif d.get("trendregel") in ("ok", "toch"):
+            status = "niet live (opslaan mislukt)"
+        else:
+            status = "niet live (trendregel)"
+        bits.append(f"{d['editie']}: {status}"
                     f", in trek {d.get('in_trek', '?')} (Instagram {d.get('instagram', 0)})")
     mail = [e for e in entries if e["workflow"] == "Nieuwsbrief" and e["details"].get("nieuwsbrief")]
     for e in mail:
@@ -254,7 +265,8 @@ def main():
     cmd, args = sys.argv[1], sys.argv[2:]
     if cmd == "metric":
         kv = dict(a.split("=", 1) for a in args if "=" in a)
-        metric(**{k: (int(v) if v.isdigit() else v) for k, v in kv.items()})
+        conv = {"true": True, "false": False}
+        metric(**{k: (int(v) if v.isdigit() else conv.get(v.lower(), v)) for k, v in kv.items()})
     elif cmd == "editie":
         gate = args[args.index("--trendregel") + 1] if "--trendregel" in args else "?"
         edition_metrics(args[0], gate)
