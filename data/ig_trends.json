@@ -1,24 +1,13 @@
 {
- "generated": "2026-11-30",
- "hits": 166,
- "makers": 64,
+ "generated": "2026-12-01",
+ "hits": 183,
+ "makers": 67,
  "themes": [
   {
-   "label": "kaas",
-   "makers": 15,
-   "posts": 27,
-   "likes": 1853122,
-   "names": [
-    "Kookmutsjes",
-    "The Little Blog of Vegan",
-    "The Banana Diaries"
-   ]
-  },
-  {
    "label": "taart en pie",
-   "makers": 15,
-   "posts": 27,
-   "likes": 1285238,
+   "makers": 17,
+   "posts": 30,
+   "likes": 1328560,
    "names": [
     "The Little Blog of Vegan",
     "Ryan Nordheimer",
@@ -26,10 +15,32 @@
    ]
   },
   {
-   "label": "chili en pittig",
-   "makers": 14,
+   "label": "kaas",
+   "makers": 16,
+   "posts": 28,
+   "likes": 1870648,
+   "names": [
+    "Kookmutsjes",
+    "The Little Blog of Vegan",
+    "The Banana Diaries"
+   ]
+  },
+  {
+   "label": "cake",
+   "makers": 16,
    "posts": 21,
-   "likes": 942021,
+   "likes": 577218,
+   "names": [
+    "Lauren Dozier",
+    "Nigella Lawson",
+    "Redcurrant Bakery"
+   ]
+  },
+  {
+   "label": "chili en pittig",
+   "makers": 15,
+   "posts": 24,
+   "likes": 963018,
    "names": [
     "The Banana Diaries",
     "Tiffy Cooks",
@@ -37,32 +48,10 @@
    ]
   },
   {
-   "label": "cake",
-   "makers": 13,
-   "posts": 19,
-   "likes": 522777,
-   "names": [
-    "Lauren Dozier",
-    "Redcurrant Bakery",
-    "Nigella Lawson"
-   ]
-  },
-  {
-   "label": "chocolade",
-   "makers": 13,
-   "posts": 16,
-   "likes": 338710,
-   "names": [
-    "Butternut Bakery",
-    "Life, Love and Sugar",
-    "Claire Saffitz"
-   ]
-  },
-  {
    "label": "koekjes",
-   "makers": 12,
-   "posts": 14,
-   "likes": 956035,
+   "makers": 14,
+   "posts": 18,
+   "likes": 1058630,
    "names": [
     "The Banana Diaries",
     "Fitwaffle",
@@ -70,10 +59,32 @@
    ]
   },
   {
+   "label": "saus en dip",
+   "makers": 13,
+   "posts": 24,
+   "likes": 643794,
+   "names": [
+    "The Little Blog of Vegan",
+    "Ryan Nordheimer",
+    "The Scran Line"
+   ]
+  },
+  {
+   "label": "chocolade",
+   "makers": 13,
+   "posts": 16,
+   "likes": 345713,
+   "names": [
+    "Butternut Bakery",
+    "Life, Love and Sugar",
+    "Claire Saffitz"
+   ]
+  },
+  {
    "label": "wraps en broodjes",
-   "makers": 11,
-   "posts": 20,
-   "likes": 934144,
+   "makers": 12,
+   "posts": 21,
+   "likes": 936191,
    "names": [
     "Kookmutsjes",
     "Rachel Ama",
@@ -84,7 +95,7 @@
    "label": "ei",
    "makers": 11,
    "posts": 16,
-   "likes": 690959,
+   "likes": 697188,
    "names": [
     "The Little Blog of Vegan",
     "The Banana Diaries",
@@ -92,21 +103,21 @@
    ]
   },
   {
-   "label": "saus en dip",
-   "makers": 11,
-   "posts": 21,
-   "likes": 629084,
+   "label": "ontbijt",
+   "makers": 10,
+   "posts": 15,
+   "likes": 174031,
    "names": [
-    "The Little Blog of Vegan",
     "Ryan Nordheimer",
-    "The Scran Line"
+    "Baker by Nature",
+    "Feedfeed"
    ]
   },
   {
    "label": "aardappel",
-   "makers": 10,
-   "posts": 14,
-   "likes": 1124888,
+   "makers": 9,
+   "posts": 13,
+   "likes": 1126028,
    "names": [
     "Kookmutsjes",
     "Ryan Nordheimer",
@@ -117,22 +128,11 @@
    "label": "appel",
    "makers": 9,
    "posts": 10,
-   "likes": 1115359,
+   "likes": 1119052,
    "names": [
     "Kookmutsjes",
     "Ryan Nordheimer",
     "Redcurrant Bakery"
-   ]
-  },
-  {
-   "label": "ontbijt",
-   "makers": 9,
-   "posts": 14,
-   "likes": 169427,
-   "names": [
-    "Ryan Nordheimer",
-    "Baker by Nature",
-    "Feedfeed"
    ]
   }
  ]
