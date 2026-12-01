@@ -4,10 +4,11 @@ Alles wat automatisch draait, per week, nieuwste eerst. Wordt na elke run bijgew
 
 ## Week 49 · zaterdag 5 december 2026
 
-**Samenvatting:** Nº 06 (2026-48): live om 21:18, in trek 5 van 5 (Instagram 4) · nieuwsbrief: al eerder verstuurd, niets gedaan (ma 21:19) · **1 mislukt** · 1 van 1 geplande runs te laat (max 11 u 25)
+**Samenvatting:** Nº 06 (2026-48): live om 21:18, in trek 5 van 5 (Instagram 4) · nieuwsbrief: al eerder verstuurd, niets gedaan (ma 21:19) · **1 mislukt** · 2 van 2 geplande runs te laat (max 18 u 27)
 
 | Wanneer | Wat | Te laat | Duur | Uitkomst | Details |
 |---|---|---|---|---|---|
+| di 01-12 23:56 | [Instagram dagelijks](https://github.com/Edial/proef/actions/runs/46764948612) | 18 u 27 | 54 min | ✓ gelukt | Instagram-accounts: 163/185 · nieuwe berichten: 211 · trending op Instagram: 183 · waarvan groeit: 10 · top: Kookmutsjes: • POTATO POCKETS WITH BEEF •; Kookmutsjes: • BUTTER CHICKEN POTATO BREAD •; The Little Blog of Vegan: Comment ‘cheesecake’ and I’ll send you t |
 | ma 30-11 21:18 | [Nieuwsbrief](https://github.com/Edial/proef/actions/runs/46504742398) |  | 14 s | ✓ gelukt | nieuwsbrief: al eerder verstuurd, niets gedaan |
 | ma 30-11 21:02 | [Controle](https://github.com/Edial/proef/actions/runs/46501734811) |  | 9 s | ✗ mislukt | fout: verouderd of ontbreekt: recept/aardappelbroodjes-butter-chicken/ |
 | ma 30-11 21:00 | [Trends en foto's meten](https://github.com/Edial/proef/actions/runs/46501306666) |  | 18 min | ✓ gelukt | Nº 06 (2026-48) · in trek: 5 van 5 · Google: 3 · Instagram: 4 · labels: Stabiel+IG, Seizoen+IG, Stabiel+IG, Seizoen, Seizoen+IG · trendregel: al live (opnieuw gemeten) · live: ja · concept binnen: 21:00 |
