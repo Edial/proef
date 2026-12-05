@@ -1,0 +1,16 @@
+{
+ "workflow": "Nieuwsbrief",
+ "uitkomst": "success",
+ "aanleiding": "workflow_run",
+ "start": "2026-12-05T06:29:04+00:00",
+ "eind": "2026-12-05T06:29:58+00:00",
+ "duur_s": 54,
+ "gepland": null,
+ "te_laat_min": null,
+ "run": "https://github.com/Edial/proef/actions/runs/47489151992",
+ "run_id": 47489151992,
+ "details": {
+  "onderwerp": "🍜 Noedelsoep in 15 minuten en kimchi-macaroni 🔥",
+  "nieuwsbrief": "verstuurd naar de lijst"
+ }
+}
