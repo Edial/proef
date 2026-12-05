@@ -332,6 +332,44 @@ def check_ferment(f, where, recipes, seen):
             err(where, "elke bron heeft een https-link nodig")
 
 
+def check_english(ed, eid):
+    """editions/en/<id>.json (Engelse versie, REDACTIE.md stap 8b): alleen vertaalde teksten, en lijsten even lang als in de editie,
+    want de site legt ze per positie over het origineel."""
+    path = ED / "en" / f"{eid}.json"
+    if not path.exists():
+        return
+    where = f"editions/en/{eid}.json"
+    try:
+        en = json.loads(path.read_text())
+    except json.JSONDecodeError as e:
+        err(where, f"geen geldige JSON: {e}")
+        return
+    if not isinstance(en, dict):
+        err(where, "moet een object zijn")
+        return
+    by_slug = {r.get("slug"): r for r in ed.get("recipes", [])}
+    pairs = [(f"recept {slug}", by_slug.get(slug), tr) for slug, tr in (en.get("recipes") or {}).items()]
+    if en.get("ferment"):
+        pairs.append(("ferment", ed.get("ferment"), en["ferment"]))
+    for slug in by_slug:
+        if slug not in (en.get("recipes") or {}):
+            warn(where, f"recept {slug} is niet vertaald (Engelse lezers zien dan Nederlands)")
+    for name, orig, tr in pairs:
+        if orig is None:
+            err(where, f"{name} staat niet in editions/{eid}.json")
+            continue
+        for key in ("ingredients", "steps", "mise", "facts", "timeline", "science"):
+            if key in tr and len(tr[key]) != len(orig.get(key) or []):
+                err(where, f"{name}: '{key}' heeft {len(tr[key])} regels, de editie {len(orig.get(key) or [])} (zelfde volgorde en aantal nodig)")
+        if "steps" in tr and name == "ferment":
+            for i, (a, b) in enumerate(zip(orig.get("steps") or [], tr["steps"])):
+                if sorted(re.findall(r"\{[a-z]+\}", a)) != sorted(re.findall(r"\{[a-z]+\}", b)):
+                    err(where, f"ferment stap {i + 1}: de {{…}}-plekken moeten gelijk blijven aan het origineel")
+        for k in ("slug", "qty", "unit", "photo", "spark", "igTrend") if name != "ferment" else ("slug", "number"):
+            if k in tr and not (k == "spark" and set(tr[k]) <= {"text"}):
+                err(where, f"{name}: '{k}' hoort niet in de vertaling (alleen teksten)")
+
+
 def main():
     try:
         index = json.loads((ED / "index.json").read_text())
@@ -342,7 +380,7 @@ def main():
     if len(ids) != len(set(ids)):
         err("index.json", "een editie staat er dubbel in")
     # het nieuwste concept (een editie die nog niet in index.json staat) controleren we mee, als nieuwste editie
-    concepts = sorted(p.stem for p in ED.glob("*-*.json") if p.stem not in ids and (not ids or p.stem > max(ids)))
+    concepts = sorted(p.stem for p in ED.glob("*-*.json") if re.fullmatch(r"\d{4}-\d{2}", p.stem) and p.stem not in ids and (not ids or p.stem > max(ids)))
     concept = concepts[-1] if concepts else None
     if MEASURED and MEASURED not in ids + concepts:
         err("--gemeten", f"editions/{MEASURED}.json bestaat niet")
@@ -363,6 +401,7 @@ def main():
             err(where, f"geen geldige JSON: {e}")
             continue
         need(ed, ["id", "number", "year", "week", "date", "intro", "recipes"], where)
+        check_english(ed, eid)
         m = ed.get("mail")
         if m is not None:
             if not isinstance(m.get("subject"), str) or not 10 <= len(m["subject"]) <= 70:

@@ -7,6 +7,15 @@
 <meta name="description" content="Kippendijen met rode currypasta en honing, op een bakplaat met blokjes flespompoen. Tien minuten werk, de oven doet de rest.">
 <title>Rode-currykip met pompoen uit de oven · Proef</title>
 <base href="../../">
+<script>
+  // taal: ?lang=en of ?lang=nl (onthouden), anders eerder gekozen, anders de browser: Nederlands als dat in de voorkeurstalen staat, anders Engels
+  (function () {
+    var q = new URLSearchParams(location.search).get("lang"), l = null;
+    try { if (q === "nl" || q === "en") localStorage.setItem("proef-lang", q); l = localStorage.getItem("proef-lang"); } catch (e) { l = q; }
+    if (l !== "nl" && l !== "en") l = (navigator.languages || [navigator.language || ""]).some(function (x) { return /^nl\b/i.test(x); }) ? "nl" : "en";
+    document.documentElement.lang = l;
+  })();
+</script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="editions/index.json" as="fetch" crossorigin="anonymous">
@@ -262,6 +271,10 @@ img { display: block; max-width: 100%; }
 /* zoeken: rechts in dezelfde regel als het menu, rustig gescheiden door een dun streepje */
 .top nav .nav-search { display: inline-flex; align-items: center; gap: 8px; padding-left: 26px; border-left: 1px solid rgba(31,29,26,.25); color: var(--muted); font-weight: 400; }
 .top nav .nav-search:hover { color: var(--ink); }
+.top nav .nav-lang { font-family: var(--mono); font-size: 12px; letter-spacing: .06em; color: var(--muted); }
+.season .country { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; margin-top: -8px; font-family: var(--mono); font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.season .country select { font: inherit; text-transform: none; letter-spacing: 0; color: var(--ink); background: transparent; border: 1px solid var(--rule); border-radius: 4px; padding: 3px 6px; }
+.season .nodata { grid-column: 1 / -1; margin: 0; font-size: 15px; color: var(--muted); }
 .top nav .nav-search::after { left: 26px; }
 .nav-search svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
 @media (hover: none) { .nav-search kbd { display: none; } }
@@ -759,31 +772,33 @@ footer { margin-top: 96px; }
 
 <div class="wrap">
   <header class="top">
-    <a class="brand" href="#deze-week" aria-label="Proef, deze week"><svg class="wordmark" viewBox="0 0 307 104" aria-hidden="true" id="top-logo"></svg></a>
-    <nav aria-label="Hoofdmenu">
-      <a href="#deze-week">Deze week</a>
-      <a href="#fermentatie">Fermentatie</a>
+    <a class="brand" href="#deze-week" aria-label="Proef, deze week" data-en-aria-label="Proef, this week"><svg class="wordmark" viewBox="0 0 307 104" aria-hidden="true" id="top-logo"></svg></a>
+    <nav aria-label="Hoofdmenu" data-en-aria-label="Main menu">
+      <a href="#deze-week" data-en="This week">Deze week</a>
+      <a href="#fermentatie" data-en="Fermentation">Fermentatie</a>
       <a href="#trends">Trends</a>
-      <a href="#zoek" class="nav-search" aria-keyshortcuts="/" aria-label="Zoeken"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="m11 11 3.5 3.5"/></svg><span>Zoek</span><kbd>/</kbd></a>
+      <a href="#zoek" class="nav-search" aria-keyshortcuts="/" aria-label="Zoeken" data-en-aria-label="Search"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="m11 11 3.5 3.5"/></svg><span data-en="Search">Zoek</span><kbd>/</kbd></a>
+      <a href="?lang=en" class="nav-lang" lang="en" hreflang="en" data-en="NL" data-en-href="?lang=nl" data-en-lang="nl" data-en-hreflang="nl" data-en-aria-label="Nederlands" aria-label="English">EN</a>
     </nav>
   </header>
 
   <main id="home">
-    <p class="notice" id="edition-notice" hidden>Je bekijkt een eerdere editie. <a href="#deze-week">Naar deze week →</a></p>
+    <p class="notice" id="edition-lang" hidden lang="en">This edition is not available in English yet, so you are reading the Dutch original. The site itself is in English. <a href="?lang=nl">Nederlands</a></p>
+    <p class="notice" id="edition-notice" hidden data-en='You are looking at an earlier edition. <a href="#deze-week">Go to this week →</a>'>Je bekijkt een eerdere editie. <a href="#deze-week">Naar deze week →</a></p>
     <div class="issuebar mono" id="issuebar"></div>
     <div class="home" id="features" aria-busy="true">
       <div class="sk sk-mast" aria-hidden="true"></div><div class="sk sk-lead" aria-hidden="true"></div>
       <div class="sk sk-tile" aria-hidden="true"></div><div class="sk sk-tile" aria-hidden="true"></div><div class="sk sk-tile" aria-hidden="true"></div><div class="sk sk-tile" aria-hidden="true"></div>
-      <p class="sr-only" id="status">Recepten laden…</p>
+      <p class="sr-only" id="status" data-en="Loading recipes…">Recepten laden…</p>
     </div>
 
     <section class="archive" id="archief" aria-labelledby="archief-titel">
       <div class="archive-head">
         <div>
-          <p class="kicker">Archief</p>
-          <h2 id="archief-titel">Alle edities</h2>
+          <p class="kicker" data-en="Archive">Archief</p>
+          <h2 id="archief-titel" data-en="All editions">Alle edities</h2>
         </div>
-        <button type="button" class="find" id="find"><span>Zoek op gerecht, ingrediënt of wat je in huis hebt</span><kbd>/</kbd></button>
+        <button type="button" class="find" id="find"><span data-en="Search by dish, ingredient or what you have at home">Zoek op gerecht, ingrediënt of wat je in huis hebt</span><kbd>/</kbd></button>
       </div>
       <div class="shelf" id="shelf"></div>
     </section>
@@ -793,31 +808,31 @@ footer { margin-top: 96px; }
 
   <section class="signup" id="nieuwsbrief" aria-labelledby="signup-t">
     <div>
-      <p class="kicker">Nieuwsbrief</p>
-      <h2 id="signup-t">Elke zaterdag in je mail</h2>
-      <p class="signup-dek">Vijf trending recepten van het seizoen en een fermentatie, zodra de nieuwe editie er is. Afmelden kan onderaan elke mail.</p>
+      <p class="kicker" data-en="Newsletter">Nieuwsbrief</p>
+      <h2 id="signup-t" data-en="Every Saturday in your inbox">Elke zaterdag in je mail</h2>
+      <p class="signup-dek" data-en="Five trending seasonal recipes and a ferment, as soon as the new edition is out. The newsletter is in Dutch for now. Unsubscribe at the bottom of every email.">Vijf trending recepten van het seizoen en een fermentatie, zodra de nieuwe editie er is. Afmelden kan onderaan elke mail.</p>
     </div>
     <!-- Laposta-aanmeldformulier (lijst Proef). Geen API-sleutel nodig: het formulier post naar Laposta. -->
     <form class="signup-form" method="post" action="https://proef.email-provider.eu/subscribe/post/v2/index.php" accept-charset="utf-8">
       <input type="hidden" name="next" value="https://edial.github.io/proef/?aangemeld=1">
       <input type="hidden" name="a" value="7um5neuxfq">
       <input type="hidden" name="l" value="ug5tljseab">
-      <label for="id-GPrZXRiK0H">E-mailadres</label>
+      <label for="id-GPrZXRiK0H" data-en="Email address">E-mailadres</label>
       <div class="signup-row">
-        <input name="GPrZXRiK0H" id="id-GPrZXRiK0H" type="email" autocomplete="email" required placeholder="naam@voorbeeld.nl">
-        <button type="submit">Aanmelden</button>
+        <input name="GPrZXRiK0H" id="id-GPrZXRiK0H" type="email" autocomplete="email" required placeholder="naam@voorbeeld.nl" data-en-placeholder="name@example.com">
+        <button type="submit" data-en="Sign up">Aanmelden</button>
       </div>
       <!-- valkuil voor spambots (van Laposta): mensen zien dit veld niet en vullen het dus ook niet in -->
       <input class="signup-trap" type="email" name="email" autocomplete="new-password" tabindex="-1" aria-hidden="true">
-      <p class="signup-note">We gebruiken je adres alleen voor deze nieuwsbrief (<a href="#privacy">privacy</a>). Verzonden via Laposta, met servers in Nederland.</p>
+      <p class="signup-note" data-en='We only use your address for this newsletter (<a href="#privacy">privacy</a>). Sent via Laposta, with servers in the Netherlands.'>We gebruiken je adres alleen voor deze nieuwsbrief (<a href="#privacy">privacy</a>). Verzonden via Laposta, met servers in Nederland.</p>
     </form>
-    <p class="signup-done" id="signup-done" hidden>Je bent aangemeld voor de nieuwsbrief van Proef. Afmelden kan onderaan elke mail.</p>
+    <p class="signup-done" id="signup-done" hidden data-en="You are signed up for the Proef newsletter. Unsubscribe at the bottom of every email.">Je bent aangemeld voor de nieuwsbrief van Proef. Afmelden kan onderaan elke mail.</p>
   </section>
 
   <footer>
     <div class="foot mono">
       <span>© 2026 Proef</span>
-      <span class="foot-links"><a href="#archief">Archief</a><a href="#privacy">Privacy</a><span>Trenddata van Google Trends, Pinterest en TikTok · <a href="#zo-meten-we">Hoe meten we dit?</a></span></span>
+      <span class="foot-links"><a href="#archief" data-en="Archive">Archief</a><a href="#privacy">Privacy</a><span data-en='Trend data from Google Trends, Pinterest and TikTok · <a href="#zo-meten-we">How do we measure this?</a>'>Trenddata van Google Trends, Pinterest en TikTok · <a href="#zo-meten-we">Hoe meten we dit?</a></span></span>
     </div>
   </footer>
 </div>
@@ -833,7 +848,7 @@ footer { margin-top: 96px; }
     document.querySelector(".signup-form").hidden = true;
     document.getElementById("signup-done").hidden = false;
     var t = document.getElementById("toast");
-    t.textContent = "Je bent aangemeld voor de nieuwsbrief.";
+    t.textContent = document.documentElement.lang === "en" ? "You are signed up for the newsletter." : "Je bent aangemeld voor de nieuwsbrief.";
     t.hidden = false;
     setTimeout(function () { t.hidden = true; }, 9000);
   })();
@@ -873,38 +888,38 @@ footer { margin-top: 96px; }
 </script>
 
 <dialog id="signup-pop" class="pop" aria-labelledby="pop-t" tabindex="-1">
-  <button type="button" class="pop-close" aria-label="Sluiten">×</button>
-  <p class="kicker">Gratis nieuwsbrief</p>
-  <h2 id="pop-t">Elke zaterdag in je mail</h2>
-  <p class="pop-dek">Vijf trending recepten van het seizoen. De kinderen eten mee.</p>
+  <button type="button" class="pop-close" aria-label="Sluiten" data-en-aria-label="Close">×</button>
+  <p class="kicker" data-en="Free newsletter (in Dutch)">Gratis nieuwsbrief</p>
+  <h2 id="pop-t" data-en="Every Saturday in your inbox">Elke zaterdag in je mail</h2>
+  <p class="pop-dek" data-en="Five trending recipes of the season. The kids eat along.">Vijf trending recepten van het seizoen. De kinderen eten mee.</p>
   <ul class="pop-usp">
-    <li><span><b>Echt trending.</b> Gekozen uit wat zo'n 150 koks, foodblogs en Instagram-accounts nu maken.</span></li>
-    <li><span><b>Weinig werk.</b> Hooguit een uur, of de oven doet het werk.</span></li>
-    <li><span><b>Voor het hele gezin.</b> Bij elk recept een tip voor de kinderversie.</span></li>
+    <li><span data-en='<b>Really trending.</b> Picked from what some 150 cooks, food blogs and Instagram accounts are making right now.'><b>Echt trending.</b> Gekozen uit wat zo'n 150 koks, foodblogs en Instagram-accounts nu maken.</span></li>
+    <li><span data-en='<b>Low effort.</b> An hour at most, or the oven does the work.'><b>Weinig werk.</b> Hooguit een uur, of de oven doet het werk.</span></li>
+    <li><span data-en='<b>For the whole family.</b> Every recipe has a tip for the kids&#39; version.'><b>Voor het hele gezin.</b> Bij elk recept een tip voor de kinderversie.</span></li>
   </ul>
   <form class="signup-form pop-form" method="post" action="https://proef.email-provider.eu/subscribe/post/v2/index.php" accept-charset="utf-8">
     <input type="hidden" name="next" value="https://edial.github.io/proef/?aangemeld=1">
     <input type="hidden" name="a" value="7um5neuxfq">
     <input type="hidden" name="l" value="ug5tljseab">
-    <label for="pop-email">E-mailadres</label>
+    <label for="pop-email" data-en="Email address">E-mailadres</label>
     <div class="signup-row">
-      <input name="GPrZXRiK0H" id="pop-email" type="email" autocomplete="email" required placeholder="naam@voorbeeld.nl">
-      <button type="submit">Aanmelden</button>
+      <input name="GPrZXRiK0H" id="pop-email" type="email" autocomplete="email" required placeholder="naam@voorbeeld.nl" data-en-placeholder="name@example.com">
+      <button type="submit" data-en="Sign up">Aanmelden</button>
     </div>
     <input class="signup-trap" type="email" name="email" autocomplete="new-password" tabindex="-1" aria-hidden="true">
-    <p class="signup-note">Gratis. Afmelden kan onderaan elke mail (<a href="#privacy">privacy</a>).</p>
+    <p class="signup-note" data-en='Free. Unsubscribe at the bottom of every email (<a href="#privacy">privacy</a>).'>Gratis. Afmelden kan onderaan elke mail (<a href="#privacy">privacy</a>).</p>
   </form>
-  <button type="button" class="pop-later mono">Nee, dank je</button>
+  <button type="button" class="pop-later mono" data-en="No, thanks">Nee, dank je</button>
 </dialog>
 
-<dialog id="search" aria-label="Zoeken">
+<dialog id="search" aria-label="Zoeken" data-en-aria-label="Search">
   <div class="s-top">
     <span class="cjk" aria-hidden="true">探</span>
-    <input id="q" type="search" placeholder="kimchi, onder 30 min, of: kool, ei, rijst" autocomplete="off" aria-controls="s-results" aria-label="Zoek in alle recepten">
+    <input id="q" type="search" placeholder="kimchi, onder 30 min, of: kool, ei, rijst" data-en-placeholder="kimchi, under 30 min, or: cabbage, egg, rice" autocomplete="off" aria-controls="s-results" aria-label="Zoek in alle recepten" data-en-aria-label="Search all recipes">
     <button type="button" class="s-close" id="s-close">Esc</button>
   </div>
   <div class="s-chips" id="s-chips"></div>
-  <p class="s-hint">Tip: typ wat je in huis hebt, gescheiden door komma's. Dan zie je wat je ermee kunt maken.</p>
+  <p class="s-hint" data-en="Tip: type what you have at home, separated by commas. You'll see what you can make with it.">Tip: typ wat je in huis hebt, gescheiden door komma's. Dan zie je wat je ermee kunt maken.</p>
   <ul class="s-results" id="s-results" role="listbox"></ul>
 </dialog>
 
@@ -913,6 +928,39 @@ footer { margin-top: 96px; }
   "use strict";
   const state = { editions: [], bySlug: new Map(), lastSlug: null };
   const $ = (id) => document.getElementById(id);
+
+  /* ---------- Taal en land ---------- */
+  // De taal kiest het script in <head> (html lang). T(nl, en) geeft de tekst in die taal.
+  const EN = document.documentElement.lang === "en";
+  const T = (nl, en) => (EN ? en : nl);
+  // vaste teksten in de HTML: data-en (inhoud) en data-en-<attribuut>
+  if (EN) for (const el of document.body.querySelectorAll("*")) for (const a of [...el.attributes]) {
+    if (a.name === "data-en") el.innerHTML = a.value;
+    else if (a.name.startsWith("data-en-")) el.setAttribute(a.name.slice(8), a.value);
+  }
+  // Land (voor het seizoen): eerder gekozen, anders de tijdzone, anders de regio van de browsertaal
+  const TZ_LAND = { "Europe/Amsterdam": "NL", "Europe/Brussels": "BE", "Europe/Luxembourg": "LU", "Europe/London": "GB", "Europe/Belfast": "GB", "Europe/Dublin": "IE",
+    "Europe/Berlin": "DE", "Europe/Busingen": "DE", "Europe/Paris": "FR", "Europe/Copenhagen": "DK", "Pacific/Auckland": "NZ", "Africa/Johannesburg": "ZA",
+    "America/Santiago": "CL", "America/Sao_Paulo": "BR", "America/Montevideo": "UY", "Pacific/Honolulu": "US" };
+  const LAND = (() => {
+    try { const s = localStorage.getItem("proef-land"); if (/^[A-Z]{2}$/.test(s || "")) return s; } catch (e) {}
+    const tz = (() => { try { return Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) { return ""; } })();
+    if (TZ_LAND[tz]) return TZ_LAND[tz];
+    if (/^Australia\//.test(tz)) return "AU";
+    if (/^America\/Argentina\//.test(tz)) return "AR";
+    if (/^America\/(New_York|Chicago|Denver|Los_Angeles|Phoenix|Anchorage|Detroit|Boise|Juneau|Indiana|Kentucky|North_Dakota)/.test(tz)) return "US";
+    if (/^America\/(Toronto|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Moncton)/.test(tz)) return "CA";
+    const reg = (navigator.languages || [navigator.language || ""]).map((l) => (l.split("-")[1] || "").toUpperCase()).find((r) => /^[A-Z]{2}$/.test(r));
+    return reg || (EN ? "GB" : "NL");
+  })();
+  const LOC = EN ? (LAND === "US" ? "en-US" : "en-GB") : "nl-NL";
+  // vaste woorden uit de edities (tags, soort gerecht, eenheid bij het aantal) en de trendlabels
+  const VOCAB = { Aziatisch: "Asian", "Vriest goed in": "Freezes well", Kindvriendelijk: "Kid-friendly", "Weinig werk": "Low effort", Feestdagen: "Holidays",
+    Vegetarisch: "Vegetarian", Seizoen: "Seasonal", Vegan: "Vegan", Bakken: "Baking", Gebak: "Pastry", Hoofdgerecht: "Main course", Lunch: "Lunch", Taart: "Pie",
+    Soep: "Soup", Bijgerecht: "Side dish", Koekjes: "Cookies", koekjes: "cookies", stuks: "pieces", pakketjes: "pockets", broodjes: "buns", personen: "people",
+    "personen (12 rolletjes)": "people (12 rolls)", stukken: "pieces", plakken: "slices", porties: "servings", glazen: "glasses",
+    Nieuw: "New", Piek: "Peak", Stijgt: "Rising", Stabiel: "Steady", Dalend: "Falling" };
+  const W = (x) => (EN && x && VOCAB[x]) || x;
 
   /* ---------- DOM-hulp ---------- */
   function h(tag, attrs, ...kids) {
@@ -924,7 +972,7 @@ footer { margin-top: 96px; }
       else if (k.startsWith("on")) el.addEventListener(k.slice(2), v);
       else el.setAttribute(k, v === true ? "" : v);
     }
-    for (const kid of kids.flat()) if (kid != null && kid !== false) el.append(kid instanceof Node ? kid : document.createTextNode(String(kid)));
+    for (const kid of kids.flat(Infinity)) if (kid != null && kid !== false) el.append(kid instanceof Node ? kid : document.createTextNode(String(kid)));
     return el;
   }
   const pad = (n) => String(n).padStart(2, "0");
@@ -933,10 +981,10 @@ footer { margin-top: 96px; }
   const recipeHref = (slug) => "recept/" + slug + "/";
   const recipePath = () => (location.pathname.startsWith(BASE) ? location.pathname.slice(BASE.length) : "").match(/^recept\/([^/]+)\/?$/);
   function go(url) { if (new URL(url, document.baseURI).href !== location.href) history.pushState(null, "", url); route(); }
-  const dateFmt = new Intl.DateTimeFormat("nl-NL", { day: "numeric", month: "long", year: "numeric" });
+  const dateFmt = new Intl.DateTimeFormat(LOC, { day: "numeric", month: "long", year: "numeric" });
   const fmtDate = (iso) => dateFmt.format(new Date(iso + "T12:00:00"));
-  const nf = new Intl.NumberFormat("nl-NL", { maximumFractionDigits: 1 });
-  const singular = { personen: "persoon", glazen: "glas", koekjes: "koekje", stuks: "stuk", porties: "portie" };
+  const nf = new Intl.NumberFormat(LOC, { maximumFractionDigits: 1 });
+  const singular = { personen: "persoon", glazen: "glas", koekjes: "koekje", stuks: "stuk", porties: "portie", people: "person", glasses: "glass", cookies: "cookie", pieces: "piece", servings: "serving", pockets: "pocket", buns: "bun", slices: "slice" };
   const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 
   function fmtQty(ing, factor) {
@@ -962,22 +1010,37 @@ footer { margin-top: 96px; }
   // oude kleurnamen uit eerdere edities blijven werken
   const TINTS = { sage: "sage", sky: "sky", blush: "blush", persimmon: "persimmon", mustard: "mustard", lavender: "sky", peach: "blush", rose: "persimmon", butter: "mustard" };
   const tintClass = (r) => "t-" + (TINTS[r.tint] || "sage");
-  const SEASONS = [[[12, 1, 2], "Winter", "冬"], [[3, 4, 5], "Lente", "春"], [[6, 7, 8], "Zomer", "夏"], [[9, 10, 11], "Herfst", "秋"]];
+  const SEASONS = [[[12, 1, 2], "Winter", "冬"], [[3, 4, 5], T("Lente", "Spring"), "春"], [[6, 7, 8], T("Zomer", "Summer"), "夏"], [[9, 10, 11], T("Herfst", "Autumn"), "秋"]];
   const season = (iso) => { const m = new Date(iso + "T12:00:00").getMonth() + 1; return SEASONS.find(([ms]) => ms.includes(m)); };
   // 72 microseizoenen (七十二候): elke editie krijgt het microseizoen van zijn verschijningsdatum als omslagteken
   const KOU = [["02-04","立春","東風解凍","Harukaze kōri o toku","De oostenwind laat het ijs smelten"],["02-09","立春","黄鶯睍睆","Kōō kenkan su","De Japanse nachtegaal zingt"],["02-14","立春","魚上氷","Uo kōri o izuru","Het ijs breekt, de vissen komen boven"],["02-19","雨水","土脉潤起","Tsuchi no shō uruoi okoru","Regen maakt de aarde vochtig"],["02-24","雨水","霞始靆","Kasumi hajimete tanabiku","De eerste nevel hangt over het land"],["03-01","雨水","草木萌動","Sōmoku mebae izuru","Bomen en planten lopen uit"],["03-06","啓蟄","蟄虫啓戸","Sugomori mushito o hiraku","Insecten ontwaken uit hun winterslaap"],["03-11","啓蟄","桃始笑","Momo hajimete saku","De perzikbomen gaan bloeien"],["03-16","啓蟄","菜虫化蝶","Namushi chō to naru","Rupsen worden koolwitjes"],["03-21","春分","雀始巣","Suzume hajimete sukū","Mussen beginnen aan hun nest"],["03-26","春分","櫻始開","Sakura hajimete saku","De kersenbomen gaan bloeien"],["03-31","春分","雷乃発声","Kaminari sunawachi koe o hassu","In de verte rommelt de donder"],["04-05","清明","玄鳥至","Tsubame kitaru","De zwaluwen komen terug"],["04-10","清明","鴻雁北","Kōgan kaeru","Wilde ganzen trekken naar het noorden"],["04-15","清明","虹始見","Niji hajimete arawaru","De eerste regenbogen verschijnen"],["04-20","穀雨","葭始生","Ashi hajimete shōzu","Het riet schiet op"],["04-25","穀雨","霜止出苗","Shimo yamite nae izuru","Geen nachtvorst meer, de rijst kiemt"],["04-30","穀雨","牡丹華","Botan hana saku","De pioenen bloeien"],["05-05","立夏","蛙始鳴","Kawazu hajimete naku","De kikkers beginnen te kwaken"],["05-10","立夏","蚯蚓出","Mimizu izuru","Regenwormen komen boven"],["05-15","立夏","竹笋生","Takenoko shōzu","Bamboescheuten schieten op"],["05-21","小満","蚕起食桑","Kaiko okite kuwa o hamu","Zijderupsen eten moerbeiblad"],["05-26","小満","紅花栄","Benibana sakau","De saffloer bloeit volop"],["05-31","小満","麦秋至","Mugi no toki itaru","De gerst is rijp"],["06-06","芒種","蟷螂生","Kamakiri shōzu","Bidsprinkhanen komen uit het ei"],["06-11","芒種","腐草為螢","Kusaretaru kusa hotaru to naru","De vuurvliegjes verschijnen"],["06-16","芒種","梅子黄","Ume no mi kibamu","De Japanse pruimen worden geel"],["06-21","夏至","乃東枯","Natsukarekusa karuru","De brunel bloeit uit"],["06-27","夏至","菖蒲華","Ayame hana saku","De irissen bloeien"],["07-02","夏至","半夏生","Hange shōzu","De pinellia komt op"],["07-07","小暑","温風至","Atsukaze itaru","Er waait een warme wind"],["07-12","小暑","蓮始開","Hasu hajimete hiraku","De lotus gaat bloeien"],["07-17","小暑","鷹乃学習","Taka sunawachi waza o narau","Jonge haviken leren vliegen"],["07-23","大暑","桐始結花","Kiri hajimete hana o musubu","De paulownia zet knoppen"],["07-29","大暑","土潤溽暑","Tsuchi uruōte mushi atsushi","Vochtige grond, drukkende hitte"],["08-03","大暑","大雨時行","Taiu tokidoki furu","Er vallen zware buien"],["08-08","立秋","涼風至","Suzukaze itaru","Er waait een koele wind"],["08-13","立秋","寒蝉鳴","Higurashi naku","De cicaden zingen 's avonds"],["08-18","立秋","蒙霧升降","Fukaki kiri matō","Dikke mist hangt over het land"],["08-23","処暑","綿柎開","Wata no hana shibe hiraku","De katoenbollen gaan open"],["08-28","処暑","天地始粛","Tenchi hajimete samushi","De hitte neemt eindelijk af"],["09-02","処暑","禾乃登","Kokumono sunawachi minoru","De rijst is rijp"],["09-08","白露","草露白","Kusa no tsuyu shiroshi","Dauw op het gras"],["09-13","白露","鶺鴒鳴","Sekirei naku","De kwikstaarten zingen"],["09-18","白露","玄鳥去","Tsubame saru","De zwaluwen vertrekken naar het zuiden"],["09-23","秋分","雷乃収声","Kaminari sunawachi koe o osamu","Het onweersseizoen is voorbij"],["09-28","秋分","蟄虫坏戸","Mushi kakurete to o fusagu","Insecten kruipen weg in de grond"],["10-03","秋分","水始涸","Mizu hajimete karuru","De rijstvelden worden drooggelegd"],["10-08","寒露","鴻雁来","Kōgan kitaru","De wilde ganzen komen terug"],["10-13","寒露","菊花開","Kiku no hana hiraku","De chrysanten bloeien"],["10-18","寒露","蟋蟀在戸","Kirigirisu to ni ari","Krekels tjirpen bij de deur"],["10-23","霜降","霜始降","Shimo hajimete furu","De eerste nachtvorst"],["10-28","霜降","霎時施","Kosame tokidoki furu","Af en toe een lichte regenbui"],["11-02","霜降","楓蔦黄","Momiji tsuta kibamu","Esdoorn en klimop verkleuren"],["11-07","立冬","山茶始開","Tsubaki hajimete hiraku","De camelia's gaan bloeien"],["11-12","立冬","地始凍","Chi hajimete kōru","De grond begint te bevriezen"],["11-17","立冬","金盞香","Kinsenka saku","De narcissen bloeien"],["11-22","小雪","虹蔵不見","Niji kakurete miezu","Geen regenbogen meer"],["11-27","小雪","朔風払葉","Kitakaze konoha o harau","De noordenwind blaast de bomen kaal"],["12-02","小雪","橘始黄","Tachibana hajimete kibamu","De mandarijnen worden geel"],["12-07","大雪","閉塞成冬","Sora samuku fuyu to naru","Het wordt echt winter"],["12-12","大雪","熊蟄穴","Kuma ana ni komoru","Beren kruipen in hun hol"],["12-17","大雪","鱖魚群","Sake no uo muragaru","De zalm trekt de rivier op"],["12-22","冬至","乃東生","Natsukarekusa shōzu","De brunel komt op"],["12-27","冬至","麋角解","Sawashika no tsuno otsuru","Herten werpen hun gewei af"],["01-01","冬至","雪下出麦","Yuki watarite mugi nobiru","Gerst kiemt onder de sneeuw"],["01-05","小寒","芹乃栄","Seri sunawachi sakau","De waterpeterselie groeit volop"],["01-10","小寒","水泉動","Shimizu atataka o fukumu","Bevroren bronnen stromen weer"],["01-15","小寒","雉始雊","Kiji hajimete naku","De fazanten beginnen te roepen"],["01-20","大寒","款冬華","Fuki no hana saku","Het hoefblad bloeit"],["01-25","大寒","水沢腹堅","Sawamizu kōri tsumeru","Beken vriezen dicht"],["01-30","大寒","鶏始乳","Niwatori hajimete toya ni tsuku","De kippen gaan weer leggen"]];
   function kouFor(iso) {
     const md = iso.slice(5, 10), sorted = [...KOU].sort((a, b) => a[0].localeCompare(b[0]));
     const k = [...sorted].reverse().find((x) => x[0] <= md) || sorted[sorted.length - 1];
-    return { sekki: k[1], kanji: k[2], romaji: k[3], nl: k[4] };
+    return { sekki: k[1], kanji: k[2], romaji: k[3], nl: EN ? KOU_EN[KOU.indexOf(k)] : k[4] };
   }
+  // Engelse vertaling van de 72 microseizoenen, in dezelfde volgorde als KOU
+  const KOU_EN = ["The east wind melts the ice", "The Japanese bush warbler sings", "The ice cracks, fish rise to the surface", "Rain moistens the soil", "The first mist hangs over the land", "Trees and plants bud",
+    "Insects wake from hibernation", "The peach trees begin to bloom", "Caterpillars become cabbage whites", "Sparrows start their nests", "The cherry trees begin to bloom", "Thunder rumbles in the distance",
+    "The swallows return", "Wild geese fly north", "The first rainbows appear", "The reeds sprout", "No more night frost, the rice sprouts", "The peonies bloom",
+    "The frogs start croaking", "Earthworms surface", "Bamboo shoots sprout", "Silkworms feast on mulberry leaves", "The safflower blooms in full", "The barley is ripe",
+    "Praying mantises hatch", "The fireflies appear", "The Japanese plums turn yellow", "The self-heal withers", "The irises bloom", "The crow-dipper sprouts",
+    "A warm wind blows", "The lotus begins to bloom", "Young hawks learn to fly", "The paulownia sets buds", "Damp soil, sultry heat", "Heavy downpours fall",
+    "A cool wind blows", "The cicadas sing in the evening", "Thick fog hangs over the land", "The cotton bolls open", "The heat finally eases", "The rice is ripe",
+    "Dew on the grass", "The wagtails sing", "The swallows leave for the south", "The thunder season is over", "Insects burrow into the ground", "The rice fields are drained",
+    "The wild geese return", "The chrysanthemums bloom", "Crickets chirp by the door", "The first night frost", "Now and then a light shower", "Maple and ivy change colour",
+    "The camellias begin to bloom", "The ground starts to freeze", "The daffodils bloom", "No more rainbows", "The north wind strips the trees", "The tangerines turn yellow",
+    "Winter truly arrives", "Bears retreat to their dens", "The salmon swim upriver", "The self-heal sprouts", "Deer shed their antlers", "Barley sprouts under the snow",
+    "The water dropwort thrives", "Frozen springs flow again", "The pheasants begin to call", "The butterbur blooms", "Streams freeze over", "The hens start laying again"];
+  const SEKKI_EN = { 立春: "Start of spring", 雨水: "Rain water", 啓蟄: "Insects awaken", 春分: "Spring equinox", 清明: "Clear and bright", 穀雨: "Grain rain", 立夏: "Start of summer", 小満: "Grain fills", 芒種: "Grain in ear", 夏至: "Summer solstice", 小暑: "Minor heat", 大暑: "Major heat", 立秋: "Start of autumn", 処暑: "End of heat", 白露: "White dew", 秋分: "Autumn equinox", 寒露: "Cold dew", 霜降: "Frost descends", 立冬: "Start of winter", 小雪: "Minor snow", 大雪: "Major snow", 冬至: "Winter solstice", 小寒: "Minor cold", 大寒: "Major cold" };
   const SEKKI = { 立春: "Begin van de lente", 雨水: "Regenwater", 啓蟄: "Insecten ontwaken", 春分: "Lente-evening", 清明: "Helder en licht", 穀雨: "Graanregen", 立夏: "Begin van de zomer", 小満: "Het graan rijpt", 芒種: "Graan in de aar", 夏至: "Zomerzonnewende", 小暑: "Kleine hitte", 大暑: "Grote hitte", 立秋: "Begin van de herfst", 処暑: "Einde van de hitte", 白露: "Witte dauw", 秋分: "Herfst-evening", 寒露: "Koude dauw", 霜降: "Eerste vorst", 立冬: "Begin van de winter", 小雪: "Kleine sneeuw", 大雪: "Grote sneeuw", 冬至: "Winterzonnewende", 小寒: "Kleine kou", 大寒: "Grote kou" };
-  const MONTHS = ["jan", "feb", "mrt", "apr", "mei", "jun", "jul", "aug", "sep", "okt", "nov", "dec"];
+  if (EN) Object.assign(SEKKI, SEKKI_EN);
+  const MONTHS = EN ? ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"] : ["jan", "feb", "mrt", "apr", "mei", "jun", "jul", "aug", "sep", "okt", "nov", "dec"];
   const md = (x) => `${+x.slice(3)} ${MONTHS[+x.slice(0, 2) - 1]}`;
   const kouEl = (ed, cls) => { const k = kouFor(ed.date); return h("span", { class: "kou cjk " + cls, lang: "ja", title: `${k.kanji} · ${k.romaji} · ${k.nl}`, text: k.kanji }); };
   const COVERS = ["navy", "ink", "kaki", "moss"];
   const coverClass = (ed) => "c-" + (COVERS.includes(ed.cover?.color) ? ed.cover.color : COVERS[(ed.number - 1) % COVERS.length]);
-  const servingsText = (r, n) => { const lab = r.servingsLabel || "personen"; return n + " " + (n === 1 ? singular[lab] || lab : lab); };
+  const servingsText = (r, n) => { const lab = W(r.servingsLabel || "personen"); return n + " " + (n === 1 ? singular[lab] || lab : lab); };
   const recipeNo = (r) => pad(r._edition.recipes.indexOf(r) + 1);
 
   // per foto een gamma-filter (photoGamma uit de editie), zodat alle foto's even licht zijn
@@ -1025,14 +1088,14 @@ footer { margin-top: 96px; }
       const srcset = set.length ? set.map((x) => `${x.url} ${x.w}w`).join(", ") : null;
       const sizes = srcset ? opts.sizes || "(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 300px" : null;
       // volgorde telt: loading, referrerpolicy en srcset moeten er vóór src op staan, anders laadt de browser meteen het origineel
-      const img = h("img", { alt: opts.alt === false ? "" : "Foto van " + r.title + (r.photoCredit ? " (" + r.photoCredit.label + ")" : ""), loading: opts.eager ? "eager" : "lazy", fetchpriority: opts.eager ? "high" : null, decoding: "async", referrerpolicy: "strict-origin-when-cross-origin", sizes, srcset, src: r.photo });
+      const img = h("img", { alt: opts.alt === false ? "" : T("Foto van ", "Photo of ") + r.title + (r.photoCredit ? " (" + r.photoCredit.label + ")" : ""), loading: opts.eager ? "eager" : "lazy", fetchpriority: opts.eager ? "high" : null, decoding: "async", referrerpolicy: "strict-origin-when-cross-origin", sizes, srcset, src: r.photo });
       img.addEventListener("error", fallback, { once: true });
       img.addEventListener("load", () => img.classList.add("ld"), { once: true });
       const g = Number(r.photoGamma);
       box.append(h("span", { class: "lift", style: g > 0 && g !== 1 ? "filter:" + liftFilter(g) : null }, img),
         h("img", { class: "orig", alt: "", "aria-hidden": "true", loading: img.loading, decoding: "async", referrerpolicy: "strict-origin-when-cross-origin", sizes, srcset, src: r.photo }));
       if (opts.glyph && r.glyph) box.append(h("span", { class: "glyph cjk", "aria-hidden": "true", text: r.glyph }));
-      if (opts.badge && r.video) box.append(h("span", { class: "vid", role: "img", "aria-label": "met video" }, h("span", { class: "tri" })));
+      if (opts.badge && r.video) box.append(h("span", { class: "vid", role: "img", "aria-label": T("met video", "with video") }, h("span", { class: "tri" })));
       // aanraakschermen: tik om de echte kleuren te zien (foto's die geen link zijn), en de foto die midden in
       // beeld staat, toont vanzelf zijn echte kleuren (niet de grote receptfoto: die kleurt al mee met scrollen)
       box.addEventListener("click", (e) => { if (matchMedia("(hover: none)").matches && !box.closest("a")) { e.preventDefault(); box.classList.toggle("color"); } });
@@ -1051,14 +1114,14 @@ footer { margin-top: 96px; }
     if (!r.video && !r.photo && igCode(r.instagram)) r.video = { platform: "instagram", id: igCode(r.instagram), url: r.instagram, vertical: true, post: true };
     const v = r.video && VIDEO[r.video.platform];
     if (!v) return box;
-    const by = r.photoCredit ? " van " + r.photoCredit.label : "";
-    box.append(h("button", { type: "button", class: "play mono", "aria-label": "Speel de video" + by + " af op " + v.name,
+    const by = r.photoCredit ? T(" van ", " by ") + r.photoCredit.label : "";
+    box.append(h("button", { type: "button", class: "play mono", "aria-label": T("Speel de video" + by + " af op " + v.name, "Play the video" + by + " on " + v.name),
       onclick: (e) => {
         e.stopPropagation();
         const vertical = r.video.vertical ?? v.vertical;
         box.replaceWith(h("div", { class: "video " + tintClass(r) + (vertical ? " vertical" : "") },
           h("iframe", { src: v.src(r.video.id), title: "Video: " + r.title + by, allow: "autoplay; encrypted-media; picture-in-picture; fullscreen", referrerpolicy: "strict-origin-when-cross-origin" })));
-      } }, h("span", { class: "tri", "aria-hidden": "true" }), r.video.post ? "Bekijk de post op Instagram" : "Bekijk de video"));
+      } }, h("span", { class: "tri", "aria-hidden": "true" }), r.video.post ? T("Bekijk de post op Instagram", "View the post on Instagram") : T("Bekijk de video", "Watch the video")));
     return box;
   }
   /* ---------- De maker van het recept (data/makers.json, gemaakt door scripts/build_pages.py) ---------- */
@@ -1085,17 +1148,17 @@ footer { margin-top: 96px; }
     } else initial();
     return box;
   }
-  const videoLink = (r) => r.video && VIDEO[r.video.platform] ? ext(r.video.url, "Video op " + VIDEO[r.video.platform].name) : null;
+  const videoLink = (r) => r.video && VIDEO[r.video.platform] ? ext(r.video.url, T("Video op ", "Video on ") + VIDEO[r.video.platform].name) : null;
   const makerLinks = (m, r) => h("p", { class: "links mono" },
-    ext(m.url, "Origineel recept"), videoLink(r),
+    ext(m.url, T("Origineel recept", "Original recipe")), videoLink(r),
     m.instagram ? ext("https://www.instagram.com/" + m.instagram + "/", "Instagram") : null,
     m.site ? ext(m.site, m.host) : null);
   // kaart direct onder de titel: wie het recept en de foto's maakte, waar je meer vindt en hoe vaak die al in Proef stond
-  const makerCard = (m, r) => h("aside", { class: "maker mcard", "aria-label": "Over de maker" },
-    h("span", { class: "label", text: r.photo ? "Recept en foto's van" : "Recept van" }),
+  const makerCard = (m, r) => h("aside", { class: "maker mcard", "aria-label": T("Over de maker", "About the maker") },
+    h("span", { class: "label", text: r.photo ? T("Recept en foto's van", "Recipe and photos by") : T("Recept van", "Recipe by") }),
     avatar(m, r),
     h("div", null, h("strong", { text: m.name }),
-      h("span", { class: "sub mono", text: [m.org, m.count > 1 ? m.count + " recepten in Proef" : ""].filter(Boolean).join(" · ") || m.host })),
+      h("span", { class: "sub mono", text: [m.org, m.count > 1 ? m.count + T(" recepten in Proef", " recipes in Proef") : ""].filter(Boolean).join(" · ") || m.host })),
     m.bio ? h("p", { class: "bio", text: m.bio }) : null,
     makerLinks(m, r));
 
@@ -1104,24 +1167,24 @@ footer { margin-top: 96px; }
     const extra = (r.photos || []).filter((p) => p && p.url);
     if (!r.photo || extra.length < 2) return null;   // één los plaatje onder de foto is geen reeks
     const all = [{ url: r.photo }, ...extra];
-    return h("ul", { class: "thumbs", "aria-label": "Meer foto's van dit recept" }, extra.map((p, i) => h("li", null,
-      h("button", { type: "button", "aria-label": `Foto ${i + 2} van ${all.length} vergroten`, onclick: () => lightbox(r, all, i + 1) },
+    return h("ul", { class: "thumbs", "aria-label": T("Meer foto's van dit recept", "More photos of this recipe") }, extra.map((p, i) => h("li", null,
+      h("button", { type: "button", "aria-label": T(`Foto ${i + 2} van ${all.length} vergroten`, `Enlarge photo ${i + 2} of ${all.length}`), onclick: () => lightbox(r, all, i + 1) },
         h("img", { alt: "", loading: "lazy", decoding: "async", referrerpolicy: "strict-origin-when-cross-origin", src: p.thumb || p.url })))));
   }
   function lightbox(r, all, start) {
     const m = makerOf(r), smooth = !matchMedia("(prefers-reduced-motion: reduce)").matches;
     const count = h("span", { class: "mono", "aria-live": "polite" });
     const track = h("div", { class: "lb-track" }, all.map((p, i) => h("figure", null,
-      h("img", { alt: i ? `Foto ${i + 1} van ${r.title}` : "Foto van " + r.title, loading: Math.abs(i - start) <= 1 ? "eager" : "lazy", decoding: "async", referrerpolicy: "strict-origin-when-cross-origin", src: p.url }))));
+      h("img", { alt: i ? T(`Foto ${i + 1} van ${r.title}`, `Photo ${i + 1} of ${r.title}`) : T("Foto van ", "Photo of ") + r.title, loading: Math.abs(i - start) <= 1 ? "eager" : "lazy", decoding: "async", referrerpolicy: "strict-origin-when-cross-origin", src: p.url }))));
     const at = () => Math.round(track.scrollLeft / Math.max(1, track.clientWidth));
     const step = (d) => track.scrollBy({ left: d * track.clientWidth, behavior: smooth ? "smooth" : "auto" });
-    const prev = h("button", { type: "button", class: "lb-nav", "aria-label": "Vorige foto", text: "←", onclick: () => step(-1) });
-    const next = h("button", { type: "button", class: "lb-nav", "aria-label": "Volgende foto", text: "→", onclick: () => step(1) });
+    const prev = h("button", { type: "button", class: "lb-nav", "aria-label": T("Vorige foto", "Previous photo"), text: "←", onclick: () => step(-1) });
+    const next = h("button", { type: "button", class: "lb-nav", "aria-label": T("Volgende foto", "Next photo"), text: "→", onclick: () => step(1) });
     const show = () => { const i = at(); count.textContent = `${i + 1} / ${all.length}`; prev.disabled = i === 0; next.disabled = i === all.length - 1; };
-    const dlg = h("dialog", { class: "lightbox", "aria-label": "Foto's van " + r.title },
-      h("div", { class: "lb-top" }, count, h("button", { type: "button", class: "lb-close", text: "Sluit ✕", onclick: () => dlg.close() })),
+    const dlg = h("dialog", { class: "lightbox", "aria-label": T("Foto's van ", "Photos of ") + r.title },
+      h("div", { class: "lb-top" }, count, h("button", { type: "button", class: "lb-close", text: T("Sluit ✕", "Close ✕"), onclick: () => dlg.close() })),
       track,
-      h("div", { class: "lb-foot" }, m ? h("p", { class: "credit" }, "Foto's: ", ext(m.url, m.name + (m.org ? " · " + m.org : ""))) : h("span"), h("span", { class: "lb-navs" }, prev, next)));
+      h("div", { class: "lb-foot" }, m ? h("p", { class: "credit" }, T("Foto's: ", "Photos: "), ext(m.url, m.name + (m.org ? " · " + m.org : ""))) : h("span"), h("span", { class: "lb-navs" }, prev, next)));
     track.addEventListener("scroll", show, { passive: true });
     track.addEventListener("click", (e) => { if (e.target.tagName === "FIGURE") dlg.close(); });
     dlg.addEventListener("keydown", (e) => { if (e.key === "ArrowRight") { e.preventDefault(); step(1); } if (e.key === "ArrowLeft") { e.preventDefault(); step(-1); } });
@@ -1136,11 +1199,11 @@ footer { margin-top: 96px; }
   function fitLeft() { const l = document.querySelector(".spread .left"); if (l) l.style.top = Math.min(16, innerHeight - l.offsetHeight - 16) + "px"; }
   addEventListener("resize", fitLeft, { passive: true });
 
-  const native =(r) => r.native ? h("p", { class: "native", lang: /[가-힯]/.test(r.native) ? "ko" : "ja" }, r.native, r.roman ? h("em", { lang: "nl", text: r.roman }) : null) : null;
+  const native =(r) => r.native ? h("p", { class: "native", lang: /[가-힯]/.test(r.native) ? "ko" : "ja" }, r.native, r.roman ? h("em", { lang: EN ? "en" : "nl", text: r.roman }) : null) : null;
   // gemeten trend (spark) als die er is, anders de redactionele trend-tekst
   const QUIET = new Set(["Stabiel", "Dalend"]);
-  const geoText = (g) => g === "NL" ? "Nederland" : "wereldwijd";
-  const monthFmt = new Intl.DateTimeFormat("nl-NL", { month: "short", year: "numeric" });
+  const geoText = (g) => g === "NL" ? T("Nederland", "the Netherlands") : T("wereldwijd", "worldwide");
+  const monthFmt = new Intl.DateTimeFormat(LOC, { month: "short", year: "numeric" });
   function sparkSvg(sp, opts = {}) {
     const W = 520, H = 100, all = opts.prev ? sp.weeks.concat(sp.prev || []) : sp.weeks;
     const max = Math.max(1, ...all), n = sp.weeks.length;
@@ -1152,7 +1215,7 @@ footer { margin-top: 96px; }
       + `<path class="ln" d="${pts(sp.weeks)}"/><path class="dot" d="M${W} ${(H - last / max * H).toFixed(1)}h0"/></svg>`;
     return el.firstChild;
   }
-  const sparkLabel = (sp) => `Zoekinteresse in “${sp.term}”, ${geoText(sp.geo)}, afgelopen 12 maanden. ${sp.label}: ${sp.text}`;
+  const sparkLabel = (sp) => T(`Zoekinteresse in “${sp.term}”, ${geoText(sp.geo)}, afgelopen 12 maanden. ${sp.label}: ${sp.text}`, `Search interest in “${sp.term}”, ${geoText(sp.geo)}, last 12 months. ${W(sp.label)}: ${sp.text}`);
   // trendlabel: pijltje + woord, rood als het de goede kant op gaat, grijs als het stil of dalend is
   const ARROW = { Nieuw: "✦", Seizoen: "↻", Piek: "▲", Stijgt: "↗", Stabiel: "→", Dalend: "↘", Instagram: "♥" };
   // Instagram (igTrend, scripts/instagram_trend.py): telt als trending bij minstens 5× normaal en 1.000 likes en reacties
@@ -1162,22 +1225,22 @@ footer { margin-top: 96px; }
     ? t.growthRatio >= 2 && t.growth >= 1000 && t.age >= 7 && t.age <= 42
     : t.ratio >= 5 && t.engagement >= 1000 && (t.age ?? 0) <= 28);
   const igText = (t) => t.kind === "groeit"
-    ? `Weer populair: deze week nog ${nf.format(t.growth)} likes en reacties erbij bij ${t.name}.`
-    : `${Math.round(t.ratio)}× zoveel likes en reacties als normaal bij ${t.name}.`;
+    ? T(`Weer populair: deze week nog ${nf.format(t.growth)} likes en reacties erbij bij ${t.name}.`, `Popular again: another ${nf.format(t.growth)} likes and comments this week for ${t.name}.`)
+    : T(`${Math.round(t.ratio)}× zoveel likes en reacties als normaal bij ${t.name}.`, `${Math.round(t.ratio)}× the usual likes and comments for ${t.name}.`);
   // Instagram gaat voor als Google het gerecht niet in trek noemt; anders blijft het Google-label met lijntje staan
   // vanaf Nº 05 (het beste van Instagram): Instagram gaat altijd voor, Google Trends telt alleen nog als "Seizoen"
   const neo = (r) => ((r._edition || {}).number || 0) >= 5;
   const igFirst = (r) => igCounts(r.igTrend) && (neo(r) || !(r.spark && HOT.has(r.spark.label)));
-  const igLine = (t) => t.kind === "groeit" ? igText(t) : `${nf.format(t.engagement)} likes en reacties: ${Math.round(t.ratio)}× normaal bij ${t.name}.`;
+  const igLine = (t) => t.kind === "groeit" ? igText(t) : T(`${nf.format(t.engagement)} likes en reacties: ${Math.round(t.ratio)}× normaal bij ${t.name}.`, `${nf.format(t.engagement)} likes and comments: ${Math.round(t.ratio)}× normal for ${t.name}.`);
   // staafjes: de laatste posts van deze maker (oud → nieuw), deze post in rood
   function igBars(t) {
     const sv = t.series; if (!sv || !sv.values || sv.values.length < 5) return null;
     const max = Math.max(1, ...sv.values), W = sv.values.length * 4, el = h("span");
-    el.innerHTML = `<svg class="bars" viewBox="0 0 ${W} 20" preserveAspectRatio="none" role="img" aria-label="Likes en reacties op de laatste ${sv.values.length} posts van ${t.name.replace(/"/g, "")}; deze post steekt erbovenuit.">`
+    el.innerHTML = `<svg class="bars" viewBox="0 0 ${W} 20" preserveAspectRatio="none" role="img" aria-label="${T(`Likes en reacties op de laatste ${sv.values.length} posts van ${t.name.replace(/"/g, "")}; deze post steekt erbovenuit.`, `Likes and comments on the last ${sv.values.length} posts by ${t.name.replace(/"/g, "")}; this post stands out.`)}">`
       + sv.values.map((v, i) => `<rect x="${i * 4}" y="${(20 - Math.max(1, v / max * 20)).toFixed(1)}" width="3" height="${Math.max(1, v / max * 20).toFixed(1)}"${i === sv.at ? ' class="hit"' : ""}/>`).join("") + "</svg>";
     return el.firstChild;
   }
-  const tl = (label) => h("span", { class: "tl" + (QUIET.has(label) ? " quiet" : "") }, h("i", { "aria-hidden": "true", text: ARROW[label] || "•" }), label);
+  const tl = (label) => h("span", { class: "tl" + (QUIET.has(label) ? " quiet" : "") }, h("i", { "aria-hidden": "true", text: ARROW[label] || "•" }), W(label));
   const chip = (sp) => tl(sp.label);
   // home: label met een klein lijntje ernaast; receptpagina (big): grote grafiek met vorig jaar als stippellijn
   const trend = (r, opts = {}) => {
@@ -1190,36 +1253,38 @@ footer { margin-top: 96px; }
     if (sp && sp.weeks) return h("div", { class: "trend has-spark" },
       h("div", { class: "row" }, chip(sp), sparkSvg(sp, { label: sparkLabel(sp) })),
       h("p", { text: sp.text }));
-    return r.trend ? h("div", { class: "trend" }, h("b", { text: r.trend.source ? "Gezien op " + r.trend.source : "Veel gemaakt" }), h("p", { text: r.trend.text })) : null;
+    return r.trend ? h("div", { class: "trend" }, h("b", { text: r.trend.source ? T("Gezien op ", "Seen on ") + r.trend.source : T("Veel gemaakt", "Widely made") }), h("p", { text: r.trend.text })) : null;
   };
   // de cijfers achter het label, onderaan bij "Waarom deze week"
   // "Waarom deze week" met gemeten trend: grafiek, één zin over het netwerk, één bronregel
-  const linkList = (items) => items.flatMap((x, i) => [i ? (i === items.length - 1 ? " en " : ", ") : "", h("a", { href: x.url, target: "_blank", rel: "noopener", text: x.text })]);
+  const linkList = (items) => items.flatMap((x, i) => [i ? (i === items.length - 1 ? T(" en ", " and ") : ", ") : "", h("a", { href: x.url, target: "_blank", rel: "noopener", text: x.text })]);
   function whyTrend(r) {
     const sp = r.spark, net = sp && sp.network, ig = r.igTrend;
-    const insta = ig ? h("p", { class: "why-line" }, "Op Instagram kreeg ", h("a", { href: ig.url, target: "_blank", rel: "noopener", text: ig.name }),
+    const insta = ig ? h("p", { class: "why-line" }, T("Op Instagram kreeg ", "On Instagram, "), h("a", { href: ig.url, target: "_blank", rel: "noopener", text: ig.name }),
       ig.kind === "groeit"
-        ? ` op een post van ${fmtDate(ig.date)} de afgelopen week nog ${nf.format(ig.growth)} likes en reacties erbij: ${nf.format(ig.growthRatio)}× wat een gewone post van dat account in totaal haalt.`
-        : ` ${nf.format(ig.engagement)} likes en reacties op dit gerecht (post van ${fmtDate(ig.date)}): ${Math.round(ig.ratio)}× zoveel als normaal voor dat account.`) : null;
+        ? T(` op een post van ${fmtDate(ig.date)} de afgelopen week nog ${nf.format(ig.growth)} likes en reacties erbij: ${nf.format(ig.growthRatio)}× wat een gewone post van dat account in totaal haalt.`,
+          ` got another ${nf.format(ig.growth)} likes and comments last week on a post from ${fmtDate(ig.date)}: ${nf.format(ig.growthRatio)}× what a regular post from that account gets in total.`)
+        : T(` ${nf.format(ig.engagement)} likes en reacties op dit gerecht (post van ${fmtDate(ig.date)}): ${Math.round(ig.ratio)}× zoveel als normaal voor dat account.`,
+          ` got ${nf.format(ig.engagement)} likes and comments on this dish (post from ${fmtDate(ig.date)}): ${Math.round(ig.ratio)}× the usual for that account.`)) : null;
     const bars = ig && neo(r) ? igBars(ig) : null;
     if (bars) bars.classList.add("big");
-    const barsNote = bars ? h("div", { class: "spark-axis", "aria-hidden": "true" }, h("span", { text: `laatste ${ig.series.values.length} posts van ${ig.name}` }), h("span", { text: "rood: deze post" })) : null;
-    if (!sp || !sp.weeks || (neo(r) && sp.label !== "Seizoen")) return [insta, bars, barsNote, h("p", { class: "why-src" }, h("a", { href: "#zo-meten-we", text: "Hoe meten we dit?" }))];
+    const barsNote = bars ? h("div", { class: "spark-axis", "aria-hidden": "true" }, h("span", { text: T(`laatste ${ig.series.values.length} posts van ${ig.name}`, `last ${ig.series.values.length} posts by ${ig.name}`) }), h("span", { text: T("rood: deze post", "red: this post") })) : null;
+    if (!sp || !sp.weeks || (neo(r) && sp.label !== "Seizoen")) return [insta, bars, barsNote, h("p", { class: "why-src" }, h("a", { href: "#zo-meten-we", text: T("Hoe meten we dit?", "How do we measure this?") }))];
     const start = monthFmt.format(new Date(sp.start + "T12:00:00"));
     const cooks = net && net.posts.length ? [
-      `${net.sources} van de ${net.of} koks die we volgen maakten er de afgelopen ${net.days} dagen iets mee: `,
+      T(`${net.sources} van de ${net.of} koks die we volgen maakten er de afgelopen ${net.days} dagen iets mee: `, `${net.sources} of the ${net.of} cooks we follow made something with it in the last ${net.days} days: `),
       ...linkList(net.posts.slice(0, 3).map((p) => ({ url: p.url, text: p.name }))), "."]
-      : net ? [`Geen van de ${net.of} koks die we volgen maakte er de afgelopen ${net.days} dagen iets mee.`] : null;
+      : net ? [T(`Geen van de ${net.of} koks die we volgen maakte er de afgelopen ${net.days} dagen iets mee.`, `None of the ${net.of} cooks we follow made anything with it in the last ${net.days} days.`)] : null;
     const also = (r.links || []).map((l) => ({ url: l.url, text: l.label.split(" · ")[0] }));
     return [
       insta, bars, barsNote,
-      sparkSvg(sp, { prev: true, label: sparkLabel(sp) + " De stippellijn is het jaar ervoor." }),
-      h("div", { class: "spark-axis", "aria-hidden": "true" }, h("span", { text: start }), h("span", { text: "- - vorig jaar" }), h("span", { text: "nu" })),
+      sparkSvg(sp, { prev: true, label: sparkLabel(sp) + T(" De stippellijn is het jaar ervoor.", " The dotted line is the year before.") }),
+      h("div", { class: "spark-axis", "aria-hidden": "true" }, h("span", { text: start }), h("span", { text: T("- - vorig jaar", "- - last year") }), h("span", { text: T("nu", "now") })),
       cooks ? h("p", { class: "why-line" }, ...cooks) : null,
       h("p", { class: "why-src" },
-        `Zoekdata: Google Trends, ${geoText(sp.geo)}, “${sp.term}”, tot ${fmtDate(sp.asOf)}. `,
-        ...(also.length ? ["Ook gezien bij ", ...linkList(also), ". "] : []),
-        h("a", { href: "#zo-meten-we", text: "Hoe meten we dit?" })),
+        T(`Zoekdata: Google Trends, ${geoText(sp.geo)}, “${sp.term}”, tot ${fmtDate(sp.asOf)}. `, `Search data: Google Trends, ${geoText(sp.geo)}, “${sp.term}”, up to ${fmtDate(sp.asOf)}. `),
+        ...(also.length ? [T("Ook gezien bij ", "Also seen at "), ...linkList(also), ". "] : []),
+        h("a", { href: "#zo-meten-we", text: T("Hoe meten we dit?", "How do we measure this?") })),
     ];
   }
   const metaline = (...items) => h("div", { class: "metaline mono" }, items.filter(Boolean).map((t) => h("span", { text: t })));
@@ -1251,8 +1316,8 @@ footer { margin-top: 96px; }
     return el;
   }
   // welk vat bij welk ferment (bibliotheek in data/ferments.json); onbekend: weckpot
-  function fermVessel(title) {
-    const t = (title || "").toLowerCase();
+  function fermVessel(f) {
+    const t = ((f._nl || f).title || "").toLowerCase();
     if (/kimchi/.test(t)) return "onggi";
     if (/zuurkool/.test(t)) return "pot";
     if (/saus|tepache/.test(t)) return "fles";
@@ -1264,26 +1329,27 @@ footer { margin-top: 96px; }
     $("detail-view").hidden = true; $("home").hidden = false;
     const latest = ed === state.editions[0];
     $("edition-notice").hidden = latest;
+    $("edition-lang").hidden = !EN || ed._en;
     const [, sName, sGlyph] = season(ed.date);
     const [lead, ...rest] = ed.recipes;
     const spans = tileSpans(rest.length);
     const i = state.editions.indexOf(ed), newer = state.editions[i - 1], older = state.editions[i + 1];
     $("issuebar").replaceChildren(
-      h("span", { text: `${latest ? "Deze week" : "Editie"} · Nº ${pad(ed.number)} · ${fmtDate(ed.date)}` }),
-      h("nav", { "aria-label": "Edities" },
+      h("span", { text: `${latest ? T("Deze week", "This week") : T("Editie", "Edition")} · Nº ${pad(ed.number)} · ${fmtDate(ed.date)}` }),
+      h("nav", { "aria-label": T("Edities", "Editions") },
         older ? h("a", { href: "#editie-" + older.id, text: `← Nº ${pad(older.number)}` }) : null,
         newer ? h("a", { href: newer === state.editions[0] ? "#deze-week" : "#editie-" + newer.id, text: `Nº ${pad(newer.number)} →` }) : null));
     document.title = latest ? "Proef" : `Proef Nº ${pad(ed.number)} · week ${ed.week}`;
     const box = $("features");
     box.replaceChildren(...[
-      h("section", { class: "mast " + coverClass(ed), "aria-label": "Editie" },
+      h("section", { class: "mast " + coverClass(ed), "aria-label": T("Editie", "Edition") },
         wordmark("h1", "logo"),
-        h("p", { class: "tagline", text: "Vijf trending recepten van het seizoen. De kinderen eten mee." }),
+        h("p", { class: "tagline", text: T("Vijf trending recepten van het seizoen. De kinderen eten mee.", "Five trending recipes of the season. The kids eat along.") }),
         h("p", { class: "sub mono", text: `Nº ${pad(ed.number)} · Week ${ed.week} · ${sName} ${ed.year}` }),
         // microseizoen: klein en rustig onder de tekst, niet als groot beeldmerk (het Japanse teken is een bijschrift, geen hoofdzaak)
         (() => { const k = kouFor(ed.date); return h("div", { class: "kou-wrap" },
           h("span", { class: "kou-line cjk", lang: "ja", title: `${k.kanji} · ${k.romaji}`, text: k.kanji }),
-          h("p", { class: "kou-nl" }, h("span", { class: "mono", text: `Microseizoen · ${k.romaji}` }), k.nl + ". ", h("a", { href: "#microseizoenen", text: "Wat is dit?" }))); })(),
+          h("p", { class: "kou-nl" }, h("span", { class: "mono", text: `${T("Microseizoen", "Micro-season")} · ${k.romaji}` }), k.nl + ". ", h("a", { href: "#microseizoenen", text: T("Wat is dit?", "What is this?") }))); })(),
         h("div", { class: "bottom" },
           h("p", { class: "intro", text: ed.intro || "" }),
           h("span", { class: "hanko", title: sName, "aria-hidden": "true", text: sGlyph }))),
@@ -1292,7 +1358,7 @@ footer { margin-top: 96px; }
         h("div", { class: "body" },
           h("span", { class: "no", text: "01" }),
           h("div", null, native(lead), h("h2", { text: lead.title }), h("p", { class: "dek", text: lead.dek || "" }),
-            metaline(servingsText(lead, lead.servings), lead.minutes + " min", lead.category), trend(lead)))) : null,
+            metaline(servingsText(lead, lead.servings), lead.minutes + " min", W(lead.category)), trend(lead)))) : null,
       ...rest.map((r, i) => h("a", { class: "tile " + tintClass(r), href: recipeHref(r.slug), id: "f-" + r.slug, style: ed.ferment ? `grid-column: ${i % 2 ? 5 : 1} / span 4` : `grid-column: span ${spans[i]}` },
         // geen tussenlaag: de regels zijn directe kinderen van de tegel, zodat subgrid ook in Safari werkt
         photo(r, { badge: true }),
@@ -1301,10 +1367,10 @@ footer { margin-top: 96px; }
         metaline(servingsText(r, r.servings), r.minutes + " min"),
         trend(r) || h("span", { class: "trend-empty" }))),
       ed.ferment ? h("a", { class: "card ferm-teaser ferm-col", href: "#fermentatie-" + ed.id },
-        h("div", { class: "vessel", "aria-hidden": "true" }, vesselArt(fermVessel(ed.ferment.title))),
+        h("div", { class: "vessel", "aria-hidden": "true" }, vesselArt(fermVessel(ed.ferment))),
         h("span", { class: "cjk", "aria-hidden": "true", text: ed.ferment.glyph || "酵" }),
-        h("div", null, h("p", { class: "kicker", text: "Fermentatie van de week" }), h("h2", { text: ed.ferment.title }), h("p", { text: ed.ferment.teaser || "" })),
-        h("span", { class: "go", "aria-hidden": "true", text: "Lees →" })) : null,
+        h("div", null, h("p", { class: "kicker", text: T("Fermentatie van de week", "Ferment of the week") }), h("h2", { text: ed.ferment.title }), h("p", { text: ed.ferment.teaser || "" })),
+        h("span", { class: "go", "aria-hidden": "true", text: T("Lees →", "Read →") })) : null,
     ].filter(Boolean));
     if (target === "archief") $("archief").scrollIntoView();
     else if (state.lastSlug && $("f-" + state.lastSlug)) $("f-" + state.lastSlug).scrollIntoView({ block: "center" });
@@ -1341,8 +1407,8 @@ footer { margin-top: 96px; }
     const base = r.servings || 1, step = base >= 8 ? Math.max(1, Math.round(base / 4)) : 1;
     let n = base;
     const out = h("output", { "aria-live": "polite" });
-    const minus = h("button", { type: "button", "aria-label": "Minder", text: "−" });
-    const plus = h("button", { type: "button", "aria-label": "Meer", text: "+" });
+    const minus = h("button", { type: "button", "aria-label": T("Minder", "Fewer"), text: "−" });
+    const plus = h("button", { type: "button", "aria-label": T("Meer", "More"), text: "+" });
     const ings = ingredientList(r.ingredients, 1);
     const update = () => {
       out.textContent = servingsText(r, n);
@@ -1353,7 +1419,7 @@ footer { margin-top: 96px; }
     plus.addEventListener("click", () => { n = Math.min(base * 4, n + step); update(); });
     update();
 
-    const copyBtn = h("button", { type: "button", class: "copy", text: "Kopieer lijst" });
+    const copyBtn = h("button", { type: "button", class: "copy", text: T("Kopieer lijst", "Copy list") });
     copyBtn.addEventListener("click", () => {
       const lines = [`${r.title} (${servingsText(r, n)})`];
       for (const grp of ings.groups) { if (grp.name) lines.push("", grp.name); for (const ing of grp.items) { const q = fmtQty(ing, n / base); lines.push("- " + (q ? q + " " : "") + ing.item); } }
@@ -1366,6 +1432,7 @@ footer { margin-top: 96px; }
     const maker = makerOf(r);
     $("detail-view").replaceChildren(h("article", null,
       h("a", { class: "back mono", href: "#editie-" + ed.id, text: `← Nº ${pad(ed.number)} · week ${ed.week}` }),
+      langNote(ed),
       h("div", { class: "spread" },
         h("div", { class: "left" },
           withVideo(r, photo(r, { glyph: true, eager: true, hero: true, sizes: "(max-width: 1000px) 100vw, 480px" })),
@@ -1373,32 +1440,32 @@ footer { margin-top: 96px; }
         h("div", { class: "card sheet" },
           h("header", null, h("span", { class: "no", text: recipeNo(r) }), h("div", null, native(r), h("h1", { text: r.title }))),
           maker ? makerCard(maker, r) : null,
-          h("div", { class: "metaline mono" }, h("span", { class: "stepper" }, minus, out, plus), h("span", { text: r.minutes + " min" }), r.category ? h("span", { text: r.category }) : null),
+          h("div", { class: "metaline mono" }, h("span", { class: "stepper" }, minus, out, plus), h("span", { text: r.minutes + " min" }), r.category ? h("span", { text: W(r.category) }) : null),
           h("p", { class: "dek", text: r.dek || "" }),
           trend(r, { line: true }),
-          (r.tags || []).length ? h("div", { class: "tags" }, r.tags.map((t) => h("a", { href: "#zoek/" + encodeURIComponent(t.toLowerCase()), text: t }))) : null,
+          (r.tags || []).length ? h("div", { class: "tags" }, r.tags.map((t) => h("a", { href: "#zoek/" + encodeURIComponent(W(t).toLowerCase()), text: W(t) }))) : null,
           h("div", { class: "stack" },
             h("section", { "aria-labelledby": "ing-t" },
-              h("div", { class: "head-row" }, h("h2", { class: "mono colhead", id: "ing-t", text: "Ingrediënten" }), copyBtn),
+              h("div", { class: "head-row" }, h("h2", { class: "mono colhead", id: "ing-t", text: T("Ingrediënten", "Ingredients") }), copyBtn),
               ings.box),
             h("section", { "aria-labelledby": "steps-t" },
               (r.mise || []).length ? h("div", { class: "mise", role: "group", "aria-labelledby": "mise-t" },
                 h("h2", { class: "mono colhead", id: "mise-t", text: "Mise en place" }),
                 h("ul", { class: "steps" }, r.mise.map((s) => h("li", { class: "chk" }, h("span", { role: "checkbox", "aria-checked": "false", tabindex: "0", text: s }))))) : null,
-              h("h2", { class: "mono colhead", id: "steps-t", text: "Bereiding" }),
+              h("h2", { class: "mono colhead", id: "steps-t", text: T("Bereiding", "Method") }),
               h("ol", { class: "steps" }, (r.steps || []).map((s) => h("li", { class: "chk" }, h("span", { role: "checkbox", "aria-checked": "false", tabindex: "0", text: s })))),
               r.tip ? h("aside", { class: "tip" }, h("span", { class: "label", text: "Tip" }), r.tip) : null,
-              pair ? h("aside", { class: "pair" }, h("span", { class: "mono label", text: "Dit past er goed bij" }), fermCard(pair, "small")) : null),
+              pair ? h("aside", { class: "pair" }, h("span", { class: "mono label", text: T("Dit past er goed bij", "Goes well with this") }), fermCard(pair, "small")) : null),
             (r.spark && r.spark.weeks) || r.igTrend ? h("aside", { class: "why", id: "waarom", "aria-labelledby": "why-t" },
-              h("span", { class: "label", id: "why-t", text: "Waarom deze week" }), ...whyTrend(r))
+              h("span", { class: "label", id: "why-t", text: T("Waarom deze week", "Why this week") }), ...whyTrend(r))
             : whyText || (r.links || []).length ? h("aside", { class: "why", "aria-labelledby": "why-t" },
-              h("span", { class: "label", id: "why-t", text: "Waarom deze week" }),
+              h("span", { class: "label", id: "why-t", text: T("Waarom deze week", "Why this week") }),
               whyText ? h("p", { text: whyText }) : null,
               (r.links || []).length ? h("ul", { class: "links" }, r.links.map((l) => h("li", null, h("a", { href: l.url, target: "_blank", rel: "noopener", text: l.label + " ↗" })))) : null) : null))),
-      h("nav", { class: "pager", "aria-label": "Andere recepten" },
-        prev ? h("a", { class: "card", href: recipeHref(prev.slug) }, h("span", { class: "label", text: "← Vorige" }), h("strong", { text: prev.title })) : h("span"),
-        next ? h("a", { class: "card next", href: recipeHref(next.slug) }, h("span", { class: "label", text: "Volgende →" }), h("strong", { text: next.title }))
-          : h("a", { class: "card next", href: "#editie-" + ed.id }, h("span", { class: "label", text: "Editie →" }), h("strong", { text: `Nº ${pad(ed.number)} · week ${ed.week}` }))),
+      h("nav", { class: "pager", "aria-label": T("Andere recepten", "Other recipes") },
+        prev ? h("a", { class: "card", href: recipeHref(prev.slug) }, h("span", { class: "label", text: T("← Vorige", "← Previous") }), h("strong", { text: prev.title })) : h("span"),
+        next ? h("a", { class: "card next", href: recipeHref(next.slug) }, h("span", { class: "label", text: T("Volgende →", "Next →") }), h("strong", { text: next.title }))
+          : h("a", { class: "card next", href: "#editie-" + ed.id }, h("span", { class: "label", text: T("Editie →", "Edition →") }), h("strong", { text: `Nº ${pad(ed.number)} · week ${ed.week}` }))),
       relatedBlock(r)
     ));
     document.title = r.title + " · Proef";
@@ -1409,6 +1476,15 @@ footer { margin-top: 96px; }
   }
 
   /* ---------- Hoe meten we trends? ---------- */
+  const LABELS_EN = {
+    Nieuw: "Searched a lot over the past year, hardly at all before that.",
+    Seizoen: "Comes back every year around this time, and is high right now.",
+    Piek: "Searched more than at any time in five years, and more than last year.",
+    Stijgt: "Searched at least 1.25 times as often as in the same weeks last year.",
+    Stabiel: "Searched about as often as last year.",
+    Dalend: "Clearly searched less than last year.",
+    Instagram: "A cook or magazine we follow got at least 5× the usual likes and comments for that account on it in the past four weeks, or an older post gained at least twice what a regular post gets in total in a single week. Always at least 1,000.",
+  };
   const LABELS = [
     ["Nieuw", "Het afgelopen jaar volop gezocht, daarvoor bijna niet."],
     ["Seizoen", "Komt elk jaar rond deze tijd terug, en zit nu hoog."],
@@ -1419,6 +1495,7 @@ footer { margin-top: 96px; }
     ["Instagram", "Een kok of magazine die we volgen kreeg er de afgelopen vier weken minstens 5× zoveel likes en reacties op als normaal voor dat account, of een oudere post kreeg er in één week minstens twee keer zoveel bij als een gewone post in totaal haalt. Altijd minstens 1.000."],
   ];
   function showMethod() {
+    if (EN) return showMethodEn();
     $("detail-view").replaceChildren(h("article", null,
       h("a", { class: "back mono", href: "#deze-week", text: "← Deze week" }),
       h("div", { class: "card sheet method" },
@@ -1440,13 +1517,35 @@ footer { margin-top: 96px; }
     $("home").hidden = true; $("detail-view").hidden = false;
     window.scrollTo(0, 0);
   }
+  function showMethodEn() {
+    $("detail-view").replaceChildren(h("article", null,
+      h("a", { class: "back mono", href: "#deze-week", text: "← This week" }),
+      h("div", { class: "card sheet method" },
+        h("p", { class: "kicker", text: "About Proef" }),
+        h("h1", { text: "How do we measure trends?" }),
+        h("p", { class: "dek", text: "We only call a recipe trending when the data shows it. That is why every recipe has a label and a line: how often people searched for this dish over the past year." }),
+        h("div", { class: "prose-1" },
+          h("p", { text: "For each recipe we pick a search term the way people type it, for example “zuppa toscana”. Every week we fetch the numbers from Google Trends. If there is enough data for the Netherlands, we use the Netherlands; otherwise we look worldwide." }),
+          h("p", { text: "Google does not give counts, but a score from 0 to 100 per search term. So we only compare a dish with itself: the last four full weeks against the same weeks last year, and against the lowest point of the past year. The current week does not count." }),
+          h("p", { text: "The line shows the past 12 months, the dotted line on the recipe page the year before. The red dot is the last full week." }),
+          h("p", { text: "We also follow a network of cooks, food bloggers and magazines, with former editors of Bon Appétit and delicious. at its core. Every week we read their new recipes. For each recipe we count how many of them published something with this dish in the last 30 days; each cook counts once." }),
+          h("p", { text: "On Instagram we look at likes and comments, always relative to what that account usually gets: a post by a small cook counts as much as one by Bon Appétit. Comments count for at most a quarter of the likes, so ‘comment SOUP for the recipe’ and giveaways do not count twice. We measure every day. Likes keep growing in the first days, so we compare a post that is one or two days old with what a post of that age normally gets. And we also catch a post that is a few weeks old and suddenly goes round again: then we look at how much it gained that week. We cannot see shares and saves: Instagram only shows those to the maker." }),
+          h("p", { text: "From Nº 05, Proef is the best of Instagram: four dishes and one bake or sweet, picked from what is a hit for the makers we follow. At least four of the five have such a measured hit; the fifth may also be a seasonal dish confirmed by Google Trends. The bars next to a recipe are that maker’s latest posts, with this post in red. We take the recipe from the maker’s site, or from the post’s caption if it has quantities; then we show the post’s image, with the maker’s name and a link to the post." }),
+          h("p", { text: "Nº 04 still followed the old rules: at least three recipes demonstrably popular, at least one of them on Instagram. An edition that does not meet the rules is not published." })),
+        h("h2", { class: "mono colhead", text: "The labels" }),
+        h("dl", { class: "labels" }, LABELS.map(([l]) => h("div", null, h("dt", null, tl(l)), h("dd", { text: LABELS_EN[l] })))),
+        h("p", { class: "why", text: "Is there a recipe labelled “Falling” in Proef? Then we picked it for another reason: the season, little work, or because kids like it. The label honestly shows where it stands." }))));
+    document.title = "How do we measure trends? · Proef";
+    $("home").hidden = true; $("detail-view").hidden = false;
+    window.scrollTo(0, 0);
+  }
 
   /* ---------- Privacy ---------- */
   // Het contactadres staat niet als tekst in de site of de repo (tegen adresverzamelaars). Het wordt pas na een klik
   // opgebouwd uit deze gecodeerde tekens.
   const MAIL = [114, 115, 126, 118, 123, 115, 87, 112, 122, 118, 126, 123, 57, 116, 120, 122];
   function contactButton() {
-    const b = h("button", { type: "button", class: "reveal mono", text: "Toon e-mailadres" });
+    const b = h("button", { type: "button", class: "reveal mono", text: T("Toon e-mailadres", "Show email address") });
     b.addEventListener("click", () => {
       const a = MAIL.map((c) => String.fromCharCode(c ^ 23)).join("");
       const link = h("a", { href: "mailto:" + a, text: a });
@@ -1456,6 +1555,7 @@ footer { margin-top: 96px; }
     return b;
   }
   function showPrivacy() {
+    if (EN) return showPrivacyEn();
     const sec = (title, ...ps) => [h("h2", { class: "mono colhead", text: title }),
       h("div", { class: "prose-1" }, ...ps.map((p) => (typeof p === "string" ? h("p", { text: p }) : p)))];
     const list = (...items) => h("ul", null, ...items.map((t) => h("li", { text: t })));
@@ -1492,6 +1592,44 @@ footer { margin-top: 96px; }
     $("home").hidden = true; $("detail-view").hidden = false;
     window.scrollTo(0, 0);
   }
+  // Engelse vertaling; bij verschil geldt de Nederlandse tekst
+  function showPrivacyEn() {
+    const sec = (title, ...ps) => [h("h2", { class: "mono colhead", text: title }),
+      h("div", { class: "prose-1" }, ...ps.map((p) => (typeof p === "string" ? h("p", { text: p }) : p)))];
+    const list = (...items) => h("ul", null, ...items.map((t) => h("li", { text: t })));
+    $("detail-view").replaceChildren(h("article", null,
+      h("a", { class: "back mono", href: "#deze-week", text: "← This week" }),
+      h("div", { class: "card sheet method privacy" },
+        h("p", { class: "kicker", text: "Privacy statement" }),
+        h("h1", { text: "Privacy" }),
+        h("p", { class: "dek", text: "Proef collects as little as possible. Here you can read what happens to your data when you visit the site or sign up for the newsletter. This is a translation; if it differs from the Dutch text, the Dutch text applies." }),
+        ...sec("Who is responsible",
+          h("p", null, "Proef is made by Edial Dekker. Questions about your data? Email ", contactButton(), ".")),
+        ...sec("The newsletter",
+          "If you sign up, we store your email address. Laposta also records the date and time, your IP address and the page you signed up on. That way we can show that you signed up yourself.",
+          "We only use your address to send you the Proef newsletter. We do not sell it and do not share it with anyone else.",
+          "We do this based on your consent (Article 6(1)(a) GDPR). You withdraw it by unsubscribing with the link at the bottom of every newsletter.",
+          "Laposta keeps track of whether a newsletter was delivered, opened and whether links were clicked. We only use that to see which recipes land.",
+          "To stop fake sign-ups, the form sends along how long it was open and whether a mouse or keyboard was used."),
+        ...sec("How long we keep it",
+          "For as long as you are subscribed. If you unsubscribe, we send you nothing more. Laposta then only keeps the fact that you unsubscribed, so you do not get mail again by accident. If you want your address removed completely, email us."),
+        ...sec("The website",
+          "Proef itself sets no cookies and uses no ads or visitor statistics. These parties do see your IP address, as with any website that loads something from them. Two of them may set a technical cookie (only to make their service work, not to track you):",
+          list(
+            "GitHub (United States): the site is hosted on GitHub Pages.",
+            "Laposta (Netherlands): as soon as a sign-up form comes into view, an anti-spam script loads. Laposta sets a technical cookie that spreads traffic across their servers.",
+            "The makers' sites: most recipe photos (and the maker's photo) are loaded from their site. For a recipe that comes from Instagram, the post's image is hosted by Proef itself. Are you the maker and do you not want your photo or recipe in Proef? Email us (see above) and we will take it down the same day. That site also sees that you came via Proef. Some sites set a technical anti-bot cookie (for example Cloudflare).",
+            "YouTube, Instagram or TikTok: a video only loads when you click play. From then on that platform's rules apply.")),
+        ...sec("Who processes your data",
+          "Laposta sends the newsletter and stores the list of email addresses on servers in the Netherlands. Your email address goes nowhere else."),
+        ...sec("Your rights",
+          h("p", null, "You may view, correct or delete your data, and object to its use. Email us to do so. If you disagree with how we handle your data, you can file a complaint with the Dutch Data Protection Authority, the ",
+            h("a", { href: "https://www.autoriteitpersoonsgegevens.nl/en", target: "_blank", rel: "noopener", text: "Autoriteit Persoonsgegevens" }), ".")),
+        h("p", { class: "mono updated", text: "Updated on 7 November 2026" }))));
+    document.title = "Privacy · Proef";
+    $("home").hidden = true; $("detail-view").hidden = false;
+    window.scrollTo(0, 0);
+  }
 
   /* ---------- Trends: wat koks nu maken (data/buzz.json) ---------- */
   const GOOD = new Set(["Nieuw", "Seizoen", "Piek", "Stijgt"]);
@@ -1502,51 +1640,93 @@ footer { margin-top: 96px; }
       h("span", { class: "no", text: pad(i + 1) }),
       h("div", { class: "main" },
         h("div", null, h("strong", { text: cap(x.phrase) }),
-          g ? h("span", { class: "g" }, tl(g.label), h("span", { text: g.text })) : h("span", { class: "g quiet", text: "Te weinig zoekdata." })),
-        h("p", { class: "mono meta", text: `${x.sources} van ${total} koks · ${x.before ? "was " + nf.format(x.before) : "eerder geen"}${x.core ? ` · ${x.core} uit de kern` : ""}` }),
-        x.posts.length ? h("details", null, h("summary", { text: `${Math.min(3, x.posts.length)} recepten ↓` }),
+          g ? h("span", { class: "g" }, tl(g.label), h("span", { text: g.text })) : h("span", { class: "g quiet", text: T("Te weinig zoekdata.", "Not enough search data.") })),
+        h("p", { class: "mono meta", text: T(`${x.sources} van ${total} koks · ${x.before ? "was " + nf.format(x.before) : "eerder geen"}${x.core ? ` · ${x.core} uit de kern` : ""}`, `${x.sources} of ${total} cooks · ${x.before ? "was " + nf.format(x.before) : "none before"}${x.core ? ` · ${x.core} from the core` : ""}`) }),
+        x.posts.length ? h("details", null, h("summary", { text: `${Math.min(3, x.posts.length)} ${T("recepten", "recipes")} ↓` }),
           h("ul", { class: "links" }, x.posts.slice(0, 3).map((p) => h("li", null, h("a", { href: p.url, target: "_blank", rel: "noopener" }, h("b", { text: p.name }), " · " + p.title + " ↗"))))) : null),
       h("div", { class: "side" },
-        g && g.weeks ? sparkSvg({ weeks: g.weeks }, { label: `Zoekinteresse in “${x.phrase}”, ${geoText(g.geo)}, afgelopen 12 maanden. ${g.label}: ${g.text}` }) : null,
-        g ? h("span", { class: "mono cap", text: `Google · ${g.geo === "NL" ? "NL" : "wereld"} · 12 mnd` }) : null));
+        g && g.weeks ? sparkSvg({ weeks: g.weeks }, { label: sparkLabel({ term: x.phrase, geo: g.geo, label: g.label, text: g.text }) }) : null,
+        g ? h("span", { class: "mono cap", text: `Google · ${g.geo === "NL" ? "NL" : T("wereld", "world")} · ${T("12 mnd", "12 mo")}` }) : null));
   }
 
-  // seizoen bovenaan Trends: groente en fruit uit Nederland, en vis en schaaldieren met hun VISwijzer-kleur (data/seizoen.json)
-  const RATING = { groen: "Goede keus", oranje: "Tweede keus", rood: "Liever niet" };
+  // seizoen bovenaan Trends (data/seizoen.json): per land. "nl" = de volledige Nederlandse kalender met VISwijzer-kleur;
+  // "nwe" = zelfde klimaat en zelfde Noordzeevis (BE, LU, UK, IE, DE, FR, DK), met een link naar de eigen visgids;
+  // "indicatie" = alleen groente en fruit als indicatie, geen vis (US, CA, overig noordelijk halfrond);
+  // zuidelijk halfrond: geen kalender (het seizoen is daar omgekeerd).
+  const RATING = { groen: T("Goede keus", "Good choice"), oranje: T("Tweede keus", "Second choice"), rood: T("Liever niet", "Better not") };
+  const SOUTH = new Set(["AU", "NZ", "ZA", "AR", "CL", "UY", "PY", "BR", "BO", "PE", "NA", "BW", "LS", "SZ", "MZ", "ZW", "ZM", "MG", "MU", "FJ"]);
+  const regionName = (code) => { try { return new Intl.DisplayNames([LOC], { type: "region" }).of(code); } catch (e) { return code; } };
   async function loadSeason(box) {
     try {
       const d = await fetch("data/seizoen.json", { cache: "no-cache" }).then((r) => r.json());
-      const m = new Date().getMonth() + 1, prev = m === 1 ? 12 : m - 1, next = m === 12 ? 1 : m + 1;
-      const mName = new Intl.DateTimeFormat("nl-NL", { month: "long" }).format(new Date());
-      const has = (i, x) => i.oogst.includes(x) || i.bewaring.includes(x);
-      const phase = (i) => !has(i, prev) ? "new" : !has(i, next) ? "last" : "";
-      const names = (xs) => xs.map((i) => i.naam).sort((a, b) => a.localeCompare(b, "nl")).join(", ");
-      const row = (cls, label, xs) => xs.length ? h("div", { class: cls }, h("dt", { class: "mono", text: label }), h("dd", { text: names(xs) })) : null;
-      const veg = d.items.filter((i) => i.soort === "groente" && i.oogst.includes(m));
-      const fruit = d.items.filter((i) => i.soort !== "groente" && i.oogst.includes(m));
-      const stored = d.items.filter((i) => !i.oogst.includes(m) && i.bewaring.includes(m));
-      const order = { groen: 0, oranje: 1, null: 2, rood: 3 };
-      const fish = ((d.vis && d.vis.items) || []).filter((x) => x.months.includes(m)).sort((a, b) => order[a.rating] - order[b.rating] || a.name.localeCompare(b.name, "nl"));
-      const link = (url, text) => h("a", { href: url, target: "_blank", rel: "noopener", text });
-      const seasonSrc = d.vis ? d.vis.sources.filter((l, i, a) => /VLAM|Mossel|Nieuwe|Favorflav|Oester/i.test(l.label) && a.findIndex((y) => y.label.split(" · ")[0] === l.label.split(" · ")[0]) === i) : [];
-      box.replaceChildren(
-        h("h2", null, "Nu in het seizoen", h("span", { class: "mono", text: mName })),
-        h("div", null,
-          h("p", { class: "label", text: `Van het land · ${veg.length + fruit.length + stored.length}` }),
-          h("dl", { class: "veg" },
-            row("new", "Groente, nieuw", veg.filter((i) => phase(i) === "new")),
-            row("full", "Groente", veg.filter((i) => phase(i) === "")),
-            row("last", "Laatste weken", [...veg, ...fruit].filter((i) => phase(i) === "last")),
-            row("full", "Fruit en noten", fruit.filter((i) => phase(i) !== "last")),
-            row("full", "Uit de bewaring", stored))),
-        fish.length ? h("div", null,
-          h("p", { class: "label", text: `Vis en schaaldieren · ${fish.length}` }),
-          h("ul", { class: "fish" }, fish.map((x) => h("li", { class: x.rating || "onbekend", title: [x.variant, x.note].filter(Boolean).join(". ") },
-            h("span", { class: "dot", "aria-hidden": "true" }),
-            h("span", null, x.url ? link(x.url, x.name) : x.name, h("small", { text: x.variant })),
-            h("span", { class: "r", text: RATING[x.rating] || "Niet bevestigd" }))))) : null,
-        h("p", { class: "src" }, "Groente en fruit: ", link(d.bronUrl, "seizoenskalender GoodFood / Leefmilieu Brussel"), ", zelfde klimaat als Nederland. ",
-          d.vis ? [d.vis.about + " Seizoenen: ", ...seasonSrc.flatMap((l, i) => [i ? ", " : "", link(l.url, l.label.split(" · ")[0])]), "."] : null));
+      const lands = d.landen || {};
+      let land = LAND;
+      const draw = () => {
+        const info = lands[land] || null;
+        const mode = info ? info.mode : SOUTH.has(land) ? "geen" : "indicatie";
+        const lname = info ? info[EN ? "en" : "nl"] : regionName(land);
+        const lnameIn = (EN && info && info.enThe) || lname;  // "the Netherlands", "the United States"
+        const m = new Date().getMonth() + 1, prev = m === 1 ? 12 : m - 1, next = m === 12 ? 1 : m + 1;
+        const mName = new Intl.DateTimeFormat(LOC, { month: "long" }).format(new Date());
+        const nm = (i) => (EN && i.en) || i.naam;
+        const has = (i, x) => i.oogst.includes(x) || i.bewaring.includes(x);
+        const phase = (i) => !has(i, prev) ? "new" : !has(i, next) ? "last" : "";
+        const names = (xs) => xs.map(nm).sort((a, b) => a.localeCompare(b, LOC)).join(", ");
+        const row = (cls, label, xs) => xs.length ? h("div", { class: cls }, h("dt", { class: "mono", text: label }), h("dd", { text: names(xs) })) : null;
+        const veg = d.items.filter((i) => i.soort === "groente" && i.oogst.includes(m));
+        const fruit = d.items.filter((i) => i.soort !== "groente" && i.oogst.includes(m));
+        const stored = d.items.filter((i) => !i.oogst.includes(m) && i.bewaring.includes(m));
+        const order = { groen: 0, oranje: 1, null: 2, rood: 3 };
+        const fishOk = mode === "nl" || mode === "nwe";
+        const fish = fishOk ? ((d.vis && d.vis.items) || []).filter((x) => x.months.includes(m) && (!x.landen || x.landen.includes(land)))
+          .sort((a, b) => order[a.rating] - order[b.rating] || a.name.localeCompare(b.name, LOC)) : [];
+        const fx = (x, k) => (EN && x.en && x.en[k]) || x[k];
+        const link = (url, text) => h("a", { href: url, target: "_blank", rel: "noopener", text });
+        const gids = info && info.gids ? link(info.gids.url, info.gids.label) : null;
+        const seasonSrc = d.vis ? d.vis.sources.filter((l, i, a) => /VLAM|Mossel|Nieuwe|Favorflav|Oester/i.test(l.label) && a.findIndex((y) => y.label.split(" · ")[0] === l.label.split(" · ")[0]) === i) : [];
+        // landkeuze: de belangrijkste landen, plus het land van de bezoeker als dat er niet bij staat
+        const codes = Object.keys(lands).filter((k) => /^[A-Z]{2}$/.test(k));
+        if (!codes.includes(land)) codes.push(land);
+        const opts = codes.map((c) => [c, lands[c] ? lands[c][EN ? "en" : "nl"] : regionName(c)]).sort((a, b) => a[1].localeCompare(b[1], LOC));
+        const sel = h("select", { "aria-label": T("Seizoen voor land", "Season for country"), onchange: (e) => { land = e.target.value; try { localStorage.setItem("proef-land", land); } catch (er) {} draw(); } },
+          opts.map(([c, n]) => h("option", { value: c, selected: c === land, text: n })));
+        const picker = h("label", { class: "country" }, T("Seizoen voor", "Season for"), sel);
+        const head = h("h2", null, T("Nu in het seizoen", "In season now"), h("span", { class: "mono", text: mName }));
+        if (mode === "geen") {
+          box.replaceChildren(head, picker, h("p", { class: "nodata", text: T(`Voor ${lname} hebben we nog geen seizoenskalender. Op het zuidelijk halfrond is het seizoen omgekeerd, dus de Europese kalender klopt daar niet.`,
+            `We don't have a seasonal calendar for ${lname} yet. In the southern hemisphere the seasons are reversed, so the European calendar doesn't apply there.`) }));
+          return;
+        }
+        const landLabel = mode === "indicatie" ? T("Indicatie: Noordwest-Europa", "Indication: north-west Europe") : T("Van het land", "From the land");
+        box.replaceChildren(...[
+          head, picker,
+          h("div", null,
+            h("p", { class: "label", text: `${landLabel} · ${veg.length + fruit.length + stored.length}` }),
+            h("dl", { class: "veg" },
+              row("new", T("Groente, nieuw", "Vegetables, new"), veg.filter((i) => phase(i) === "new")),
+              row("full", T("Groente", "Vegetables"), veg.filter((i) => phase(i) === "")),
+              row("last", T("Laatste weken", "Last weeks"), [...veg, ...fruit].filter((i) => phase(i) === "last")),
+              row("full", T("Fruit en noten", "Fruit and nuts"), fruit.filter((i) => phase(i) !== "last")),
+              row("full", T("Uit de bewaring", "From storage"), stored))),
+          fish.length ? h("div", null,
+            h("p", { class: "label", text: `${T("Vis en schaaldieren", "Fish and shellfish")} · ${fish.length}` }),
+            h("ul", { class: "fish" }, fish.map((x) => h("li", { class: x.rating || "onbekend", title: [fx(x, "variant"), fx(x, "note")].filter(Boolean).join(". ") },
+              h("span", { class: "dot", "aria-hidden": "true" }),
+              h("span", null, x.url ? link(x.url, fx(x, "name")) : fx(x, "name"), h("small", { text: fx(x, "variant") })),
+              h("span", { class: "r", text: RATING[x.rating] || T("Niet bevestigd", "Unconfirmed") }))))) : null,
+          h("p", { class: "src" },
+            mode === "nl"
+              ? [T("Groente en fruit: ", "Fruit and vegetables: "), link(d.bronUrl, T("seizoenskalender GoodFood / Leefmilieu Brussel", "GoodFood / Brussels Environment seasonal calendar")), T(", zelfde klimaat als Nederland. ", ", same climate as the Netherlands. "),
+                d.vis ? [T(d.vis.about, d.vis.aboutEn || d.vis.about), T(" Seizoenen: ", " Seasons: "), ...seasonSrc.flatMap((l, i) => [i ? ", " : "", link(l.url, l.label.split(" · ")[0])]), "."] : null]
+              : mode === "nwe"
+              ? [T("Groente en fruit: ", "Fruit and vegetables: "), link(d.bronUrl, T("seizoenskalender GoodFood / Leefmilieu Brussel", "GoodFood / Brussels Environment seasonal calendar")),
+                T(`, voor het klimaat van de Benelux; ${lname} heeft hetzelfde zeeklimaat, dus de oogst valt hooguit een paar weken anders. Vis: seizoenen van de Noordzee en de Noordoost-Atlantische Oceaan (FAO-gebied 27). De kleur is die van de Good Fish VISwijzer (Nederland); de visgids van ${lname}: `,
+                  `, made for the Benelux climate; ${lnameIn} has the same maritime climate, so harvests differ by a few weeks at most. Fish: seasons of the North Sea and north-east Atlantic (FAO area 27). The colour is from the Good Fish VISwijzer (Netherlands); the seafood guide for ${lnameIn}: `), gids, "."]
+              : [T(`Voor ${lname} hebben we nog geen eigen kalender. Dit is de kalender van Noordwest-Europa (`, `We don't have a calendar for ${lnameIn} yet. This is the north-west European calendar (`),
+                link(d.bronUrl, "GoodFood / Leefmilieu Brussel"), T("), als indicatie: het klimaat verschilt, dus check wat er lokaal op de markt ligt. Vis laten we weg, want de zee en de bestanden zijn anders.", "), as an indication: the climate differs, so check what's at your local market. We leave out fish, because the seas and stocks are different."),
+                gids ? [T(" Duurzame vis in ", " Sustainable fish in "), lnameIn, ": ", gids, "."] : null])].filter(Boolean));
+      };
+      draw();
     } catch (e) { box.remove(); }
   }
 
@@ -1554,41 +1734,41 @@ footer { margin-top: 96px; }
     const ed = state.editions[0];
     const ours = ed.recipes.filter((r) => r.spark && r.spark.weeks);
     const head = h("div", { class: "glance" });
-    const list = h("ol", { class: "buzz compact" }, h("li", { class: "status", text: "Even laden…" }));
+    const list = h("ol", { class: "buzz compact" }, h("li", { class: "status", text: T("Even laden…", "Loading…") }));
     const kicker = h("p", { class: "kicker", text: "Trends" });
-    const seasonBox = h("section", { class: "season", "aria-label": "Nu in het seizoen" });
-    const igBox = h("section", { class: "igthemes", "aria-label": "Hits op Instagram per thema" });
+    const seasonBox = h("section", { class: "season", "aria-label": T("Nu in het seizoen", "In season now") });
+    const igBox = h("section", { class: "igthemes", "aria-label": T("Hits op Instagram per thema", "Instagram hits by theme") });
     fetch("data/ig_trends.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => {
       if (!d.themes || !d.themes.length) return;
       const top = d.themes[0].makers;
       igBox.replaceChildren(
-        h("h2", { class: "mono colhead", text: "Waar Instagram nu vol van staat" }),
-        h("p", { class: "ig-note", text: `${d.hits} posts van ${d.makers} makers halen nu minstens 5× zoveel likes en reacties als normaal. Dit zijn de ingrediënten en gerechten die daarin het vaakst terugkomen.` }),
+        h("h2", { class: "mono colhead", text: T("Waar Instagram nu vol van staat", "What Instagram is full of right now") }),
+        h("p", { class: "ig-note", text: T(`${d.hits} posts van ${d.makers} makers halen nu minstens 5× zoveel likes en reacties als normaal. Dit zijn de ingrediënten en gerechten die daarin het vaakst terugkomen.`, `${d.hits} posts by ${d.makers} makers are now getting at least 5× the usual likes and comments. These are the ingredients and dishes that come up most often in them.`) }),
         h("ol", { class: "themes" }, d.themes.slice(0, 10).map((t) => h("li", null,
           h("strong", { text: t.label }),
           h("span", { class: "bar", "aria-hidden": "true" }, h("i", { style: `width:${Math.round(t.makers / top * 100)}%` })),
           h("span", { class: "mono", text: `${t.makers} makers · ${nf.format(Math.round(t.likes / 1000))}k likes` }),
-          h("span", { class: "who", text: "o.a. " + t.names.join(", ") })))));
+          h("span", { class: "who", text: T("o.a. ", "incl. ") + t.names.join(", ") })))));
     }).catch(() => {});
     loadSeason(seasonBox);
     $("detail-view").replaceChildren(h("article", null,
-      h("a", { class: "back mono", href: "#deze-week", text: "← Deze week" }),
+      h("a", { class: "back mono", href: "#deze-week", text: T("← Deze week", "← This week") }),
       h("div", { class: "card sheet trends" },
         kicker,
-        h("h1", { text: "Wat koks nu maken" }),
-        h("p", { class: "dek", text: "Elke week lezen we de nieuwe recepten van de koks, foodbloggers en magazines die we volgen. Hier zie je welke ingrediënten en gerechten nu in trek zijn: op Instagram, bij meerdere koks tegelijk, en op Google. Geen recepten: die staan in de editie." }),
+        h("h1", { text: T("Wat koks nu maken", "What cooks are making now") }),
+        h("p", { class: "dek", text: T("Elke week lezen we de nieuwe recepten van de koks, foodbloggers en magazines die we volgen. Hier zie je welke ingrediënten en gerechten nu in trek zijn: op Instagram, bij meerdere koks tegelijk, en op Google. Geen recepten: die staan in de editie.", "Every week we read the new recipes from the cooks, food bloggers and magazines we follow. Here you see which ingredients and dishes are popular right now: on Instagram, with several cooks at once, and on Google. No recipes: those are in the edition.") }),
         seasonBox,
         head,
         igBox,
-        h("h2", { class: "mono colhead", text: "Stijgt bij de koks" }),
+        h("h2", { class: "mono colhead", text: T("Stijgt bij de koks", "Rising among cooks") }),
         list,
         ours.length ? h("section", { class: "ours" },
-          h("h2", { class: "mono colhead", text: `Deze week in Proef · Nº ${pad(ed.number)}` }),
+          h("h2", { class: "mono colhead", text: `${T("Deze week in Proef", "This week in Proef")} · Nº ${pad(ed.number)}` }),
           h("ul", { class: "ours-list" }, ours.map((r) => h("li", null,
             h("a", { href: recipeHref(r.slug), text: r.title }),
             h("span", { class: "row" }, chip(r.spark), sparkSvg(r.spark, { label: sparkLabel(r.spark) })),
             h("span", { class: "txt", text: r.spark.text }))))) : null,
-        h("p", { class: "trend-src" }, "Koks: een uitgezocht netwerk, met oud-redacteuren van Bon Appétit en delicious. in de kern. Zoekdata: Google Trends. ", h("a", { href: "#zo-meten-we", text: "Hoe meten we dit?" })))));
+        h("p", { class: "trend-src" }, T("Koks: een uitgezocht netwerk, met oud-redacteuren van Bon Appétit en delicious. in de kern. Zoekdata: Google Trends. ", "Cooks: a curated network, with former editors of Bon Appétit and delicious. at its core. Search data: Google Trends. "), h("a", { href: "#zo-meten-we", text: T("Hoe meten we dit?", "How do we measure this?") })))));
     document.title = "Trends · Proef";
     $("home").hidden = true; $("detail-view").hidden = false;
     window.scrollTo(0, 0);
@@ -1596,15 +1776,15 @@ footer { margin-top: 96px; }
       const b = await fetch("data/buzz.json", { cache: "no-cache" }).then((r) => r.json());
       const top = b.rising.slice(0, 15);
       const confirmed = top.filter((x) => x.google && GOOD.has(x.google.label)).length;
-      kicker.textContent = `Trends · bijgewerkt ${fmtDate(b.generated)}`;
+      kicker.textContent = `Trends · ${T("bijgewerkt", "updated")} ${fmtDate(b.generated)}`;
       const stat = (n, label) => h("div", null, h("b", { text: n }), h("span", { class: "mono", text: label }));
       head.replaceChildren(
-        stat(String(b.sources), `bronnen gevolgd${b.core ? ` · ${b.core} in de kern` : ""}`),
-        stat(b.posts ? nf.format(b.posts) : "—", `nieuwe recepten, ${b.window} dagen`),
-        stat(`${confirmed}/${top.length}`, "stijgers ook gezocht op Google"));
+        stat(String(b.sources), T(`bronnen gevolgd${b.core ? ` · ${b.core} in de kern` : ""}`, `sources followed${b.core ? ` · ${b.core} at the core` : ""}`)),
+        stat(b.posts ? nf.format(b.posts) : "—", T(`nieuwe recepten, ${b.window} dagen`, `new recipes, ${b.window} days`)),
+        stat(`${confirmed}/${top.length}`, T("stijgers ook gezocht op Google", "risers also searched on Google")));
       list.replaceChildren(...top.map((x, i) => riser(x, i, b.sources)));
     } catch (e) {
-      list.replaceChildren(h("li", { class: "status", text: "De trenddata is nu niet te laden." }));
+      list.replaceChildren(h("li", { class: "status", text: T("De trenddata is nu niet te laden.", "The trend data can't be loaded right now.") }));
     }
   }
 
@@ -1618,22 +1798,27 @@ footer { margin-top: 96px; }
     sorted.forEach((k, i) => { const end = sorted[(i + 1) % 72][0]; (groups[Math.floor(i / 3)] ||= { sekki: k[1], kou: [] }).kou.push({ k, end }); });
     const until = (end) => { const d = new Date("2026-" + end + "T12:00:00"); d.setDate(d.getDate() - 1); return `${d.getDate()} ${MONTHS[d.getMonth()]}`; };
     $("detail-view").replaceChildren(h("article", null,
-      h("a", { class: "back mono", href: "#deze-week", text: "← Deze week" }),
+      h("a", { class: "back mono", href: "#deze-week", text: T("← Deze week", "← This week") }),
       h("div", { class: "card sheet seasons" },
-        h("p", { class: "kicker", text: "七十二候 · Microseizoenen" }),
-        h("h1", { text: "Tweeënzeventig seizoenen" }),
+        h("p", { class: "kicker", text: T("七十二候 · Microseizoenen", "七十二候 · Micro-seasons") }),
+        h("h1", { text: T("Tweeënzeventig seizoenen", "Seventy-two seasons") }),
         h("div", { class: "now" },
           h("span", { class: "kou cjk", lang: "ja", text: now.kanji }),
           h("div", null,
-            h("p", { class: "mono", text: `Nu · ${now.sekki} ${SEKKI[now.sekki] || ""}` }),
+            h("p", { class: "mono", text: `${T("Nu", "Now")} · ${now.sekki} ${SEKKI[now.sekki] || ""}` }),
             h("p", { class: "nl", text: now.nl + "." }),
             h("p", { class: "romaji", text: now.romaji }))),
+        EN ? h("div", { class: "prose-1" },
+          h("p", { text: "In Japan the year doesn't have four seasons, but seventy-two. Each lasts about five days, and each has a name that says what is happening outside: the first night frost arrives, the frogs start croaking, the wild geese return. The year is not a calendar of months, but of small changes you only notice if you look closely." }),
+          h("p", { text: "The idea comes from ancient China. There the year was divided into twenty-four solar terms (節氣), each of about fifteen days, and each term again into three. In Japan these short seasons got their own names, fitting the Japanese landscape: the plums turning yellow, the camellias opening, the salmon swimming upriver." }),
+          h("p", { text: "Proef comes out every Saturday. The cover shows the micro-season of that day. Because a micro-season lasts five days and we publish every seven, each week has a different sign; it only returns a year later, in the same week. So you can read the seasons from the archive." }),
+          h("p", { class: "shun", text: "旬 (shun) is the moment something is at its best: the first asparagus, the last plums. That's what we cook for." })) :
         h("div", { class: "prose-1" },
           h("p", { text: "In Japan telt het jaar niet vier seizoenen, maar tweeënzeventig. Elk duurt een dag of vijf, en elk draagt een naam die zegt wat er buiten gebeurt: de eerste nachtvorst komt, de kikkers beginnen te kwaken, de wilde ganzen komen terug. Het jaar is geen kalender van maanden, maar van kleine veranderingen die je pas ziet als je goed kijkt." }),
           h("p", { text: "Het idee komt uit het oude China. Daar werd het jaar verdeeld in vierentwintig zonnetermijnen (節氣), elk van ongeveer vijftien dagen, en elke termijn weer in drie. In Japan kregen die korte seizoenen eigen namen, die passen bij het Japanse land: de pruimen die geel kleuren, de camelia's die opengaan, de zalm die de rivier op trekt." }),
           h("p", { text: "Proef verschijnt elke zaterdag. Op de omslag staat het microseizoen van die dag. Omdat een microseizoen vijf dagen duurt en wij om de zeven dagen verschijnen, heeft elke week een ander teken; pas een jaar later, in dezelfde week, komt het terug. Zo lees je aan het archief de seizoenen af." }),
           h("p", { class: "shun", text: "旬 (shun) is het moment waarop iets op zijn best is: de eerste asperges, de laatste pruimen. Daar koken we naar." })),
-        h("h2", { class: "mono colhead", text: "Het hele jaar" }),
+        h("h2", { class: "mono colhead", text: T("Het hele jaar", "The whole year") }),
         h("div", { class: "sekki-grid" }, groups.map((g) => h("section", { class: "sekki" },
           h("h3", null, h("span", { class: "cjk", lang: "ja", text: g.sekki }), " ", h("span", { text: SEKKI[g.sekki] || "" })),
           h("ol", null, g.kou.map(({ k, end }) => {
@@ -1641,18 +1826,19 @@ footer { margin-top: 96px; }
             return h("li", { class: k[2] === now.kanji ? "is-now" : null },
               h("span", { class: "mono when", text: `${md(k[0])} – ${until(end)}` }),
               h("span", { class: "cjk k", lang: "ja", text: k[2] }),
-              h("span", { class: "nl", text: k[4] }),
+              h("span", { class: "nl", text: EN ? KOU_EN[KOU.indexOf(k)] : k[4] }),
               eds.length ? h("span", { class: "eds" }, eds.map((ed) => h("a", { class: "mono", href: ed === state.editions[0] ? "#deze-week" : "#editie-" + ed.id, text: "Nº " + pad(ed.number) }))) : null);
           }))))))));
-    document.title = "Microseizoenen · Proef";
+    document.title = T("Microseizoenen", "Micro-seasons") + " · Proef";
     $("home").hidden = true; $("detail-view").hidden = false;
     window.scrollTo(0, 0);
   }
 
   /* ---------- Fermentatie: wat er goed bij past ---------- */
   // een recept past bij een ferment als het ferment erin gebruikt wordt (usedIn) of als het in de ingrediënten staat
-  const fermKeys = (f) => (f.keywords || [f.title.toLowerCase().split(/[-\s]/).pop()]).map((w) => w.toLowerCase());
-  const pairsWith = (f, r) => f.usedIn === r.slug || fermKeys(f).some((k) => (r.ingredients || []).some((i) => i.item.toLowerCase().includes(k)));
+  // altijd op de Nederlandse brontekst (_nl), ook als de editie vertaald is
+  const fermKeys = (f) => (f.keywords || [(f._nl || f).title.toLowerCase().split(/[-\s]/).pop()]).map((w) => w.toLowerCase());
+  const pairsWith = (f, r) => f.usedIn === r.slug || fermKeys(f).some((k) => ((r._nl || r).ingredients || []).some((i) => i.item.toLowerCase().includes(k)));
   const allFerments = () => state.editions.filter((e) => e.ferment).map((e) => ({ ed: e, f: e.ferment }));
   const fermCard = ({ ed, f }, cls = "") => h("a", { class: "card ferm-card " + cls, href: "#fermentatie-" + ed.id },
     h("span", { class: "cjk", "aria-hidden": "true", text: f.glyph || "酵" }),
@@ -1661,13 +1847,13 @@ footer { margin-top: 96px; }
   function showFerments() {
     const list = allFerments();
     $("detail-view").replaceChildren(h("article", null,
-      h("a", { class: "back mono", href: "#deze-week", text: "← Deze week" }),
+      h("a", { class: "back mono", href: "#deze-week", text: T("← Deze week", "← This week") }),
       h("div", { class: "card sheet" },
-        h("p", { class: "kicker", text: "Fermentatie" }),
-        h("h1", { text: "Alle fermentaties" }),
-        h("p", { class: "dek", text: `Elke week één pot. ${list.length === 1 ? "Dit is de eerste; elke zaterdag komt er een bij." : list.length + " tot nu toe, de nieuwste eerst."}` }),
+        h("p", { class: "kicker", text: T("Fermentatie", "Fermentation") }),
+        h("h1", { text: T("Alle fermentaties", "All ferments") }),
+        h("p", { class: "dek", text: T(`Elke week één pot. ${list.length === 1 ? "Dit is de eerste; elke zaterdag komt er een bij." : list.length + " tot nu toe, de nieuwste eerst."}`, `One jar every week. ${list.length === 1 ? "This is the first; a new one every Saturday." : list.length + " so far, newest first."}`) }),
         h("div", { class: "ferm-grid" }, list.map((x) => fermCard(x))))));
-    document.title = "Alle fermentaties · Proef";
+    document.title = T("Alle fermentaties", "All ferments") + " · Proef";
     $("home").hidden = true; $("detail-view").hidden = false;
     window.scrollTo(0, 0);
   }
@@ -1681,14 +1867,15 @@ footer { margin-top: 96px; }
   const stepText = (s) => String(s).replace(/\{[a-z]+\}/g, "").replace(/\s+([,.)])/g, "$1");
   function fermSizer(f) {
     const list = f.ingredients || [];
+    const nlItem = (i) => (((f._nl || {}).ingredients || [])[list.indexOf(i)] || i).item;  // herkennen op de Nederlandse naam
     let base = list.filter((i) => i.base && isWeight(i));
-    const salt = list.find((i) => i.salt) || list.find((i) => /zout/i.test(i.item) && i.unit === "g");
-    if (!base.length) base = list.filter((i) => isWeight(i) && i !== salt && !i.fixed && /water|kool|wortel|peen|radijs|augurk|groente|bloemkool|bonen|biet/i.test(i.item));
+    const salt = list.find((i) => i.salt) || list.find((i) => /zout/i.test(nlItem(i)) && i.unit === "g");
+    if (!base.length) base = list.filter((i) => isWeight(i) && i !== salt && !i.fixed && /water|kool|wortel|peen|radijs|augurk|groente|bloemkool|bonen|biet/i.test(nlItem(i)));
     const def = Math.round(base.reduce((n, i) => n + i.qty, 0)) || 1000;
     const pct = salt ? salt.qty / def * 100 : null;
     let total = def;
     const ings = ingredientList(list, 1);
-    const input = h("input", { type: "number", inputmode: "numeric", min: "100", max: "20000", step: "50", value: String(def), "aria-label": "Gewicht groente + water samen, in gram" });
+    const input = h("input", { type: "number", inputmode: "numeric", min: "100", max: "20000", step: "50", value: String(def), "aria-label": T("Gewicht groente + water samen, in gram", "Weight of vegetables + water together, in grams") });
     const presets = [0.5, 1, 1.5, 2, 3].map((m) => Math.round(def * m / 50) * 50).filter((v, i, a) => v >= 100 && a.indexOf(v) === i);
     const btns = presets.map((v) => { const b = h("button", { type: "button", text: nf.format(v) + " g" }); b.addEventListener("click", () => { input.value = String(v); update(); }); return b; });
     const saltLine = h("p", { class: "salt" });
@@ -1702,18 +1889,19 @@ footer { margin-top: 96px; }
       for (const [q, ing] of ings.cells) setQty(q, fmtQty(ing, factor));
       for (const b of btns) b.classList.toggle("on", Number(b.textContent.replace(/\D/g, "")) === total);
       saltLine.replaceChildren(...(salt ? [
-        "Zout: ", h("b", { text: fmtQty(salt, factor) }),
-        rinse ? ` om de groente mee te zouten. Je spoelt het na het zouten weer af.` : ` (${nf.format(Math.round(pct * 10) / 10)} % van ${nf.format(total)} g groente + water).`] : ["Rekent alle ingrediënten om."]));
+        T("Zout: ", "Salt: "), h("b", { text: fmtQty(salt, factor) }),
+        rinse ? T(` om de groente mee te zouten. Je spoelt het na het zouten weer af.`, ` to salt the vegetables. You rinse it off again after salting.`)
+          : T(` (${nf.format(Math.round(pct * 10) / 10)} % van ${nf.format(total)} g groente + water).`, ` (${nf.format(Math.round(pct * 10) / 10)}% of ${nf.format(total)} g vegetables + water).`)] : [T("Rekent alle ingrediënten om.", "Scales all ingredients.")]));
       stepsBox.replaceChildren(...(f.steps || []).map((s) => h("li", null, h("span", null, ...String(s).split(/(\{[a-z]+\})/).map((part) => /^\{[a-z]+\}$/.test(part) ? h("b", { class: "qv", text: fmtKey(part.slice(1, -1)) }) : part)))));
     }
     input.addEventListener("input", update);
     const box = h("div", { class: "sizer" },
-      h("p", { class: "label", text: "Hoeveel maak je?" }),
-      h("div", { class: "row" }, h("label", { class: "field" }, input, h("span", { text: "g groente + water" })), h("div", { class: "presets" }, btns)),
+      h("p", { class: "label", text: T("Hoeveel maak je?", "How much are you making?") }),
+      h("div", { class: "row" }, h("label", { class: "field" }, input, h("span", { text: T("g groente + water", "g vegetables + water") })), h("div", { class: "presets" }, btns)),
       saltLine,
       h("p", { class: "how", text: rinse
-        ? "Weeg de groente en het water uit het recept samen. Alle hoeveelheden, ook het zout, rekenen mee."
-        : "Zet de pot op de weegschaal op 0, doe de groente erin en giet water erbij tot alles onder staat. Wat de weegschaal dan aangeeft, vul je hier in: zo klopt het zout altijd, hoe groot je pot ook is." }));
+        ? T("Weeg de groente en het water uit het recept samen. Alle hoeveelheden, ook het zout, rekenen mee.", "Weigh the vegetables and water from the recipe together. All quantities, including the salt, scale along.")
+        : T("Zet de pot op de weegschaal op 0, doe de groente erin en giet water erbij tot alles onder staat. Wat de weegschaal dan aangeeft, vul je hier in: zo klopt het zout altijd, hoe groot je pot ook is.", "Put the jar on the scale and set it to 0, add the vegetables and pour in water until everything is covered. Enter what the scale shows here: that way the salt is always right, whatever the size of your jar.") }));
     update();
     return { box, ings, steps: stepsBox, total: () => total, factor: () => total / def };
   }
@@ -1725,40 +1913,41 @@ footer { margin-top: 96px; }
     const newer = ferms[at - 1], older = ferms[at + 1];
     const sz = fermSizer(f);
     const ings = sz.ings;
-    const copyBtn = h("button", { type: "button", class: "copy", text: "Kopieer lijst" });
-    copyBtn.addEventListener("click", () => copyText([`${f.title} (${nf.format(sz.total())} g groente + water)`, ...(f.ingredients || []).map((i) => "- " + (fmtQty(i, sz.factor()) ? fmtQty(i, sz.factor()) + " " : "") + i.item)].join("\n")));
+    const copyBtn = h("button", { type: "button", class: "copy", text: T("Kopieer lijst", "Copy list") });
+    copyBtn.addEventListener("click", () => copyText([`${f.title} (${nf.format(sz.total())} ${T("g groente + water", "g vegetables + water")})`, ...(f.ingredients || []).map((i) => "- " + (fmtQty(i, sz.factor()) ? fmtQty(i, sz.factor()) + " " : "") + i.item)].join("\n")));
     const more = (title, ...body) => h("details", null, h("summary", { text: title }), h("div", { class: "body" }, ...body));
     $("detail-view").replaceChildren(h("article", { class: "fm" },
       h("a", { class: "back mono", href: "#editie-" + ed.id, text: `← Nº ${pad(ed.number)} · week ${ed.week}` }),
+      langNote(ed),
       h("div", { class: "card fm-sheet" },
         h("div", { class: "seigaiha fm-band", "aria-hidden": "true" }),
         h("header", { class: "fm-head" },
-          vesselArt(fermVessel(f.title), "fm-art"),
-          h("p", { class: "kicker", text: `Fermentatie van de week · Nº ${pad(f.number || ed.number)}` }),
+          vesselArt(fermVessel(f), "fm-art"),
+          h("p", { class: "kicker", text: `${T("Fermentatie van de week", "Ferment of the week")} · Nº ${pad(f.number || ed.number)}` }),
           h("h1", { text: f.title }),
           native(f),
           f.lede ? h("p", { class: "lede", text: f.lede }) : null,
           (f.facts || []).length ? h("dl", { class: "fm-facts" }, f.facts.map((x) => h("div", null, h("dt", { text: x.label }), h("dd", { text: x.value })))) : null),
-        h("section", null, sz.box, h("div", { class: "head-row" }, h("h2", { class: "mono colhead", text: "Ingrediënten" }), copyBtn), ings.box),
-        h("section", null, h("h2", { class: "mono colhead", text: "Zo doe je het" }), sz.steps),
+        h("section", null, sz.box, h("div", { class: "head-row" }, h("h2", { class: "mono colhead", text: T("Ingrediënten", "Ingredients") }), copyBtn), ings.box),
+        h("section", null, h("h2", { class: "mono colhead", text: T("Zo doe je het", "How to do it") }), sz.steps),
         f.ok || f.bad ? h("section", { class: "fm-checks" },
-          f.ok ? h("div", null, h("span", { class: "mono ok", text: "Goed teken" }), f.ok) : null,
-          f.bad ? h("div", null, h("span", { class: "mono bad", text: "Weggooien als" }), f.bad) : null) : null,
-        pairs.length ? h("section", { class: "fm-pairs" }, h("span", { class: "mono", text: "Lekker bij" }),
+          f.ok ? h("div", null, h("span", { class: "mono ok", text: T("Goed teken", "Good sign") }), f.ok) : null,
+          f.bad ? h("div", null, h("span", { class: "mono bad", text: T("Weggooien als", "Throw away if") }), f.bad) : null) : null,
+        pairs.length ? h("section", { class: "fm-pairs" }, h("span", { class: "mono", text: T("Lekker bij", "Goes with") }),
           ...pairs.slice(0, 3).flatMap((r, i) => [i ? " · " : "", h("a", { href: recipeHref(r.slug), text: r.title })])) : null,
         h("div", { class: "fm-more" },
-          (f.science || []).length ? more("Wat er gebeurt", ...f.science.map((p) => h("p", { text: p }))) : null,
-          (f.timeline || []).length ? more("In de pot, dag voor dag", h("ol", null, f.timeline.map((t) => h("li", null, h("span", { class: "mono", text: t.when }), h("b", { text: t.title + ". " }), t.text)))) : null,
-          f.kids ? more("Met kinderen", h("p", { text: f.kids })) : null,
-          (f.sources || []).length ? more("Bronnen",
-            h("p", { text: "Gecontroleerd tegen de richtlijnen van universiteiten en het National Center for Home Food Preservation. Twijfel je? Gooi het weg." }),
+          (f.science || []).length ? more(T("Wat er gebeurt", "What happens"), ...f.science.map((p) => h("p", { text: p }))) : null,
+          (f.timeline || []).length ? more(T("In de pot, dag voor dag", "In the jar, day by day"), h("ol", null, f.timeline.map((t) => h("li", null, h("span", { class: "mono", text: t.when }), h("b", { text: t.title + ". " }), t.text)))) : null,
+          f.kids ? more(T("Met kinderen", "With kids"), h("p", { text: f.kids })) : null,
+          (f.sources || []).length ? more(T("Bronnen", "Sources"),
+            h("p", { text: T("Gecontroleerd tegen de richtlijnen van universiteiten en het National Center for Home Food Preservation. Twijfel je? Gooi het weg.", "Checked against the guidelines of universities and the National Center for Home Food Preservation. In doubt? Throw it out.") }),
             h("ul", { class: "links" }, f.sources.map((l) => h("li", null, h("a", { href: l.url, target: "_blank", rel: "noopener", text: l.label + " ↗" }))))) : null)),
-      h("nav", { class: "fm-nav", "aria-label": "Andere fermentaties" },
+      h("nav", { class: "fm-nav", "aria-label": T("Andere fermentaties", "Other ferments") },
         older ? h("a", { href: "#fermentatie-" + older.ed.id, text: "← " + older.f.title }) : h("span"),
-        h("a", { href: "#fermentaties", text: `Alle fermentaties (${ferms.length})` }),
+        h("a", { href: "#fermentaties", text: `${T("Alle fermentaties", "All ferments")} (${ferms.length})` }),
         newer ? h("a", { href: "#fermentatie-" + newer.ed.id, text: newer.f.title + " →" }) : h("span"))
     ));
-    document.title = f.title + " · Fermentatie · Proef";
+    document.title = f.title + T(" · Fermentatie · Proef", " · Fermentation · Proef");
     $("home").hidden = true; $("detail-view").hidden = false;
     state.lastSlug = null;
     window.scrollTo(0, 0);
@@ -1797,6 +1986,10 @@ footer { margin-top: 96px; }
     ["cottage cheese", /cottage cheese/], ["chocolade", /chocola/],
     ["tomaat", /tomaat|tomaten/, true], ["kaas", /kaas/, true], ["kokos", /kokos/, true], ["appel", /\bappel/, true], ["banaan", /banaan|bananen/, true],
   ];
+  const MAINS_EN = { "zoete aardappel": "sweet potato", aardappel: "potato", gehakt: "mince", kip: "chicken", worst: "sausage", spek: "bacon", garnalen: "prawns", zalm: "salmon",
+    vis: "fish", ei: "egg", rijst: "rice", noedels: "noodles", pompoen: "squash", boerenkool: "kale", bloemkool: "cauliflower", spruitjes: "sprouts", kool: "cabbage",
+    paksoi: "pak choi", spinazie: "spinach", prei: "leek", wortel: "carrot", paddenstoelen: "mushrooms", doperwten: "peas", kikkererwten: "chickpeas", bonen: "beans",
+    linzen: "lentils", chocolade: "chocolate", tomaat: "tomato", kaas: "cheese", kokos: "coconut", appel: "apple", banaan: "banana" };
   function mainsIn(text, titleOnlyToo) {
     let t = " " + norm(text).replace(/\([^)]*\)/g, " ").replace(/[a-z-]*bouillon/g, " ").replace(/kippen-\s/g, " ") + " ";
     const out = [];
@@ -1807,6 +2000,7 @@ footer { margin-top: 96px; }
     return out;
   }
   function mainsOf(r) {
+    r = r._nl || r;  // hoofdingrediënten altijd uit de Nederlandse brontekst
     const found = new Set([...mainsIn(r.title, true), ...mainsIn(r.dek || "", false)]);
     for (const i of r.ingredients || []) {
       const item = norm(i.item);
@@ -1822,17 +2016,18 @@ footer { margin-top: 96px; }
     for (const ed of state.editions) {
       for (const r of ed.recipes) items.push({
         kind: "recipe", r, ed, href: recipeHref(r.slug), title: r.title, minutes: r.minutes, tint: tintClass(r), glyph: r.glyph || "食",
-        tags: (r.tags || []).map(norm), category: norm(r.category),
+        // Engels: tags en soort gerecht in beide talen, zodat "kid-friendly" en "kindvriendelijk" allebei vinden
+        tags: [...new Set((r.tags || []).flatMap((t) => [norm(t), norm(W(t))]))], category: norm(W(r.category)),
         ings: (r.ingredients || []).map((i) => ({ text: norm(i.item), label: i.item })),
-        fields: [[norm(r.title), 6], [norm([r.native, r.roman, r.glyph].join(" ")), 5], [norm((r.tags || []).join(" ") + " " + r.category), 4], [norm((r.ingredients || []).map((i) => i.item).join(" ")), 3], [norm([r.dek, r.trend?.text, r.spark?.text, r.spark?.label, r.signal?.text].join(" ")), 2], [norm((r.steps || []).join(" ") + " " + (r.tip || "")), 1]],
+        fields: [[norm(r.title), 6], [norm([r.native, r.roman, r.glyph].join(" ")), 5], [norm((r.tags || []).map((t) => t + " " + W(t)).join(" ") + " " + r.category + " " + W(r.category)), 4], [norm((r.ingredients || []).map((i) => i.item).join(" ")), 3], [norm([r.dek, r.trend?.text, r.spark?.text, r.spark?.label, r.signal?.text].join(" ")), 2], [norm((r.steps || []).join(" ") + " " + (r.tip || "")), 1]],
         mains: mainsOf(r),
       });
       const f = ed.ferment;
       if (f) items.push({
         kind: "ferment", ed, href: "#fermentatie-" + ed.id, title: f.title, minutes: null, tint: "ferm", glyph: f.glyph || "酵",
-        tags: ["fermentatie", "fermenteren", "zelf maken"], category: "fermentatie",
+        tags: EN ? ["fermentation", "fermenting", "homemade"] : ["fermentatie", "fermenteren", "zelf maken"], category: T("fermentatie", "fermentation"),
         ings: (f.ingredients || []).map((i) => ({ text: norm(i.item), label: i.item })),
-        fields: [[norm(f.title), 6], [norm([f.native, f.roman, f.glyph, "fermentatie fermenteren ferment"].join(" ")), 5], [norm((f.ingredients || []).map((i) => i.item).join(" ")), 3], [norm([f.lede, ...(f.science || [])].join(" ")), 2], [norm((f.steps || []).map(stepText).join(" ")), 1]],
+        fields: [[norm(f.title), 6], [norm([f.native, f.roman, f.glyph, "fermentatie fermenteren ferment fermentation fermenting"].join(" ")), 5], [norm((f.ingredients || []).map((i) => i.item).join(" ")), 3], [norm([f.lede, ...(f.science || [])].join(" ")), 2], [norm((f.steps || []).map(stepText).join(" ")), 1]],
         keys: new Set(words((f.ingredients || []).map((i) => i.item).join(" "))),
       });
     }
@@ -1848,12 +2043,12 @@ footer { margin-top: 96px; }
       const shared = [...x.mains].filter((k) => me.mains.has(k));
       const sharedTags = x.tags.filter((t) => me.tags.includes(t));
       const score = shared.length * 4 + sharedTags.length + (x.category === me.category ? 1 : 0) + (x.ed !== r._edition ? 0.5 : 0);
-      const reason = shared.length ? "Ook met " + shared.slice(0, 2).join(" en ") : "";
+      const reason = shared.length ? T("Ook met ", "Also with ") + shared.slice(0, 2).map((k) => (EN && MAINS_EN[k]) || k).join(T(" en ", " and ")) : "";
       return { x, score, reason };
     }).filter((s) => s.score > 0).sort((a, b) => b.score - a.score).slice(0, 3);
     if (!scored.length) return null;
     return h("section", { class: "related", "aria-labelledby": "rel-t" },
-      h("div", { class: "head-row" }, h("h2", { id: "rel-t", text: "Meer zoals dit" }), h("a", { class: "mono", href: "#archief", style: "color:var(--muted);text-decoration:none", text: "Alle edities →" })),
+      h("div", { class: "head-row" }, h("h2", { id: "rel-t", text: T("Meer zoals dit", "More like this") }), h("a", { class: "mono", href: "#archief", style: "color:var(--muted);text-decoration:none", text: T("Alle edities →", "All editions →") })),
       h("div", { class: "related-grid" }, scored.map(({ x, reason }) => h("a", { class: "mini " + x.tint, href: x.href },
         photo(x.r, { alt: false, sizes: "(max-width: 1000px) 30vw, 160px" }),
         h("div", { class: "body" },
@@ -1863,22 +2058,28 @@ footer { margin-top: 96px; }
   }
 
   /* ---------- Zoeken ---------- */
-  const CHIPS = [
+  const CHIPS = EN ? [
+    ["Under 30 min", "under 30 min"], ["Kid-friendly", "kid-friendly"], ["Asian", "asian"], ["Low effort", "low effort"],
+    ["Seasonal", "seasonal"], ["Soup", "soup"], ["From the oven", "oven"], ["Fermentation", "fermentation"],
+  ] : [
     ["Onder 30 min", "onder 30 min"], ["Kindvriendelijk", "kindvriendelijk"], ["Aziatisch", "aziatisch"], ["Weinig werk", "weinig werk"],
     ["Seizoen", "seizoen"], ["Soep", "soep"], ["Uit de oven", "oven"], ["Fermentatie", "fermentatie"],
   ];
   const ALIASES = { kind: "kindvriendelijk", kinderen: "kindvriendelijk", kids: "kindvriendelijk", makkelijk: "weinig werk", simpel: "weinig werk", lui: "weinig werk", aziatisch: "aziatisch", azie: "aziatisch", koreaans: "aziatisch", japans: "aziatisch", chinees: "aziatisch", herfst: "seizoen", seizoensgroente: "seizoen", ferment: "fermentatie", fermenteren: "fermentatie" };
+  if (EN) Object.assign(ALIASES, { kid: "kid-friendly", kids: "kid-friendly", children: "kid-friendly", "kid friendly": "kid-friendly", easy: "low effort", simple: "low effort", lazy: "low effort",
+    asia: "asian", korean: "asian", japanese: "asian", chinese: "asian", thai: "asian", autumn: "seasonal", fall: "seasonal", winter: "seasonal", season: "seasonal",
+    ferment: "fermentation", fermenting: "fermentation", fermented: "fermentation" });
 
   function parseQuery(raw) {
     let q = norm(raw).trim(), max = null;
-    const m = q.match(/(?:onder|binnen|max|<)\s*(\d+)\s*(?:min(?:uten)?)?|(\d+)\s*min(?:uten)?/);
+    const m = q.match(/(?:onder|binnen|under|within|max|<)\s*(\d+)\s*(?:min(?:uten|utes)?)?|(\d+)\s*min(?:uten|utes)?/);
     if (m) { max = +(m[1] || m[2]); q = q.replace(m[0], " "); }
-    if (/\bsnel\b/.test(q)) { max = max || 30; q = q.replace(/\bsnel\b/, " "); }
+    if (/\b(snel|quick)\b/.test(q)) { max = max || 30; q = q.replace(/\b(snel|quick)\b/, " "); }
     const pantry = q.includes(",");
     const terms = (pantry ? q.split(",") : q.split(/\s+(?=(?:[^"]*"[^"]*")*[^"]*$)/)).map((t) => t.replace(/"/g, "").trim()).filter(Boolean);
     // "weinig werk" als één term houden
     const joined = [];
-    for (let i = 0; i < terms.length; i++) { const two = terms[i] + " " + (terms[i + 1] || ""); if (!pantry && two === "weinig werk") { joined.push(two); i++; } else joined.push(terms[i]); }
+    for (let i = 0; i < terms.length; i++) { const two = terms[i] + " " + (terms[i + 1] || ""); if (!pantry && (two === "weinig werk" || two === "low effort")) { joined.push(two); i++; } else joined.push(terms[i]); }
     return { max, pantry, terms: joined.map((t) => ALIASES[t] || t) };
   }
 
@@ -1894,7 +2095,7 @@ footer { margin-top: 96px; }
         const have = terms.filter((t) => x.ings.some((i) => hit(i.text, t)));
         if (!have.length) continue;
         const rest = x.ings.length - have.length;
-        out.push({ x, score: have.length * 10 - rest * 0.3, why: [h("b", { text: "Je hebt: " }), have.join(", "), ` · nog ${Math.max(rest, 0)} andere ingrediënten`] });
+        out.push({ x, score: have.length * 10 - rest * 0.3, why: [h("b", { text: T("Je hebt: ", "You have: ") }), have.join(", "), T(` · nog ${Math.max(rest, 0)} andere ingrediënten`, ` · ${Math.max(rest, 0)} more ingredients`)] });
         continue;
       }
       let score = 0, why = null, ok = true;
@@ -1904,7 +2105,7 @@ footer { margin-top: 96px; }
         if (x.tags.includes(t) || x.category === t) best = Math.max(best, 5);
         if (!best) { ok = false; break; }
         score += best;
-        if (!why) { const ing = x.ings.find((i) => hit(i.text, t)); if (ing && best <= 3) why = [h("b", { text: "Bevat: " }), ing.label]; }
+        if (!why) { const ing = x.ings.find((i) => hit(i.text, t)); if (ing && best <= 3) why = [h("b", { text: T("Bevat: ", "Contains: ") }), ing.label]; }
       }
       if (!ok) continue;
       if (!terms.length) score = 1;
@@ -1920,14 +2121,14 @@ footer { margin-top: 96px; }
     sel = res.length ? 0 : -1;
     for (const b of $("s-chips").querySelectorAll("button[data-q]")) b.classList.toggle("on", norm(raw).includes(b.dataset.q));
     list.replaceChildren(
-      ...(raw.trim() ? [] : [h("li", { class: "s-group label", text: "Deze week" })]),
+      ...(raw.trim() ? [] : [h("li", { class: "s-group label", text: T("Deze week", "This week") })]),
       ...(res.length ? res.slice(0, 30).map((s, i) => h("li", { role: "option" },
         h("a", { href: s.x.href, class: i === 0 ? "sel" : null },
           h("span", { class: "sw cjk " + s.x.tint, "aria-hidden": "true", text: s.x.glyph }),
           h("span", null, h("strong", { text: s.x.title }),
-            h("span", { class: "meta" }, s.why || [s.x.kind === "ferment" ? "Fermentatie van de week" : s.x.r.category, s.x.minutes ? ` · ${s.x.minutes} min` : ""])),
+            h("span", { class: "meta" }, s.why || [s.x.kind === "ferment" ? T("Fermentatie van de week", "Ferment of the week") : W(s.x.r.category), s.x.minutes ? ` · ${s.x.minutes} min` : ""])),
           h("span", { class: "no", text: "Nº " + pad(s.x.ed.number) }))))
-        : [h("li", { class: "s-empty", text: parseQuery(raw).pantry ? "Hier kun je nog niets mee maken. Probeer een ander ingrediënt." : "Niets gevonden. Probeer een ingrediënt, of typ wat je in huis hebt met komma's ertussen." })]));
+        : [h("li", { class: "s-empty", text: parseQuery(raw).pantry ? T("Hier kun je nog niets mee maken. Probeer een ander ingrediënt.", "Nothing to make with that yet. Try another ingredient.") : T("Niets gevonden. Probeer een ingrediënt, of typ wat je in huis hebt met komma's ertussen.", "Nothing found. Try an ingredient, or type what you have at home separated by commas.") })]));
   }
   function moveSel(d) {
     const links = [...$("s-results").querySelectorAll("a")];
@@ -1953,7 +2154,7 @@ footer { margin-top: 96px; }
   }
   function initSearch() {
     $("s-chips").replaceChildren(...CHIPS.map(([label, q]) => h("button", { type: "button", "data-q": q, text: label, onclick: () => { const cur = $("q").value.trim(); $("q").value = norm(cur).includes(q) ? cur.replace(new RegExp(q, "i"), "").trim() : (cur ? cur + " " : "") + q; renderResults(); $("q").focus(); } })),
-      h("button", { type: "button", class: "dice", text: "Verras me", onclick: surprise }));
+      h("button", { type: "button", class: "dice", text: T("Verras me", "Surprise me"), onclick: surprise }));
     $("q").addEventListener("input", () => { renderResults(); history.replaceState(null, "", "#zoek/" + encodeURIComponent($("q").value)); });
     $("q").addEventListener("keydown", (e) => {
       if (e.key === "ArrowDown") { e.preventDefault(); moveSel(1); }
@@ -1976,8 +2177,8 @@ footer { margin-top: 96px; }
   let toastTimer;
   function toast(msg) { const t = $("toast"); t.textContent = msg; t.hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(() => { t.hidden = true; }, 2200); }
   function copyText(text) {
-    const done = () => toast("Boodschappenlijst gekopieerd");
-    const fallback = () => { const ta = h("textarea", { "aria-hidden": "true" }); ta.value = text; ta.style.cssText = "position:fixed;opacity:0;left:0;top:0"; document.body.append(ta); ta.select(); let ok = false; try { ok = document.execCommand("copy"); } catch (e) { ok = false; } ta.remove(); toast(ok ? "Boodschappenlijst gekopieerd" : "Kopiëren lukt hier niet. Selecteer de lijst handmatig."); };
+    const done = () => toast(T("Boodschappenlijst gekopieerd", "Shopping list copied"));
+    const fallback = () => { const ta = h("textarea", { "aria-hidden": "true" }); ta.value = text; ta.style.cssText = "position:fixed;opacity:0;left:0;top:0"; document.body.append(ta); ta.select(); let ok = false; try { ok = document.execCommand("copy"); } catch (e) { ok = false; } ta.remove(); toast(ok ? T("Boodschappenlijst gekopieerd", "Shopping list copied") : T("Kopiëren lukt hier niet. Selecteer de lijst handmatig.", "Copying doesn't work here. Select the list manually.")); };
     try { navigator.clipboard.writeText(text).then(done, fallback); } catch (e) { fallback(); }
   }
 
@@ -2141,6 +2342,28 @@ footer { margin-top: 96px; }
     }, { passive: true });
   })();
 
+  // Engelse versie van een editie: editions/en/<id>.json met alleen de vertaalde teksten (zie REDACTIE.md).
+  // Lijsten van objecten (ingrediënten, facts, timeline) gaan per positie; de Nederlandse brontekst blijft in _nl.
+  function overlay(dst, src) {
+    for (const [k, v] of Object.entries(src || {})) {
+      if (Array.isArray(v) && Array.isArray(dst[k]) && v.some((x) => x && typeof x === "object")) v.forEach((x, i) => { if (dst[k][i] && x) overlay(dst[k][i], x); });
+      else if (v && typeof v === "object" && !Array.isArray(v) && dst[k] && typeof dst[k] === "object") overlay(dst[k], v);
+      else dst[k] = v;
+    }
+  }
+  const NL_KEEP = ["title", "dek", "ingredients"];
+  function applyEnglish(ed, en) {
+    for (const r of ed.recipes) r._nl = JSON.parse(JSON.stringify(Object.fromEntries(NL_KEEP.map((k) => [k, r[k]]))));
+    if (ed.ferment) ed.ferment._nl = JSON.parse(JSON.stringify({ title: ed.ferment.title, ingredients: ed.ferment.ingredients }));
+    if (!en) return;
+    ed._en = true;
+    const { recipes, ferment, ...rest } = en;
+    overlay(ed, rest);
+    for (const r of ed.recipes) if (recipes && recipes[r.slug]) overlay(r, recipes[r.slug]);
+    if (ferment && ed.ferment) overlay(ed.ferment, ferment);
+  }
+  const langNote = (ed) => EN && !ed._en ? h("p", { class: "notice", lang: "en" }, "This edition is not available in English yet, so you are reading the Dutch original. ", h("a", { href: "?lang=nl", text: "Nederlands" })) : null;
+
   async function load() {
     try {
       const res = await fetch("editions/index.json", { cache: "no-cache" });
@@ -2148,6 +2371,8 @@ footer { margin-top: 96px; }
       const idx = await res.json();
       const makers = fetch("data/makers.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
       const eds = await Promise.all((idx.editions || []).map((id) => fetch(`editions/${id}.json`, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null)));
+      const ens = EN ? await Promise.all(eds.map((e) => e && e.id ? fetch(`editions/en/${e.id}.json`, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null) : null)) : [];
+      eds.forEach((e, i) => { if (e && Array.isArray(e.recipes)) applyEnglish(e, ens[i]); });
       state.makers = await makers;
       state.editions = eds.filter((e) => e && Array.isArray(e.recipes)).sort((a, b) => b.number - a.number);
       $("features").removeAttribute("aria-busy");
@@ -2156,7 +2381,7 @@ footer { margin-top: 96px; }
       renderShelf();
       route();
     } catch (e) {
-      $("features").replaceChildren(h("p", { class: "status", id: "status", text: "De recepten konden niet worden geladen. Ververs de pagina om het opnieuw te proberen." }));
+      $("features").replaceChildren(h("p", { class: "status", id: "status", text: T("De recepten konden niet worden geladen. Ververs de pagina om het opnieuw te proberen.", "The recipes could not be loaded. Refresh the page to try again.") }));
     }
   }
 
@@ -2183,6 +2408,11 @@ footer { margin-top: 96px; }
     if (narrow.matches) { d.classList.add("scrub"); d.style.setProperty("--mix", Math.min(1, Math.max(0, scrollY - start) / (d.offsetHeight * (FADE_END - FADE_START))).toFixed(3)); }
     else { d.classList.remove("scrub"); d.classList.toggle("scrolled", scrollY > start); }
   }, { passive: true });
+  {
+    const a = document.querySelector(".nav-lang");
+    const to = EN ? "nl" : "en";
+    a.addEventListener("click", (e) => { e.preventDefault(); e.stopPropagation(); const q = new URLSearchParams(location.search); q.set("lang", to); location.href = location.pathname + "?" + q + location.hash; });
+  }
   initSearch();
   load();
 })();
