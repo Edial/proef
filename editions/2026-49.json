@@ -1,0 +1,380 @@
+{
+  "id": "2026-49",
+  "number": 7,
+  "year": 2026,
+  "week": 49,
+  "date": "2026-12-05",
+  "intro": "December begint met warme kommen en een ovenschaal vol kimchi-macaroni. Er is een noedelsoep voor doordeweeks, aardappelpakketjes om samen te vouwen en een rol koekjesdeeg die kinderen mogen versieren.",
+  "cover": { "color": "kaki" },
+  "mail": {
+    "subject": "🍜 Noedelsoep in 15 minuten en kimchi-macaroni 🔥",
+    "preview": "Plus aardappelpakketjes met gehakt, ragù van gerookte aubergine en kerstkoekjes met een swirl."
+  },
+  "watch": [
+    { "term": "nutella cookie pie", "source": "Instagram", "url": "https://www.instagram.com/reel/Dfr-htQRYQl/", "note": "Fitwaffle, 31× het normale bereik; geen uitgeschreven recept gevonden op de eigen site" },
+    { "term": "pot pie", "source": "Instagram", "url": "https://www.instagram.com/reel/Df0Hw99GWrH/", "note": "Food52, prei, paddenstoelen en boterbonen onder bladerdeeg; recept niet bereikbaar" },
+    { "term": "french onion mac and cheese", "source": "Instagram", "url": "https://www.instagram.com/reel/DgFwV8qxwnS/", "note": "Ryan Nordheimer, 20× het normale bereik; recept achter betaalmuur op Substack" },
+    { "term": "biscoff cheesecake", "source": "Instagram", "url": "https://www.instagram.com/reel/DgIbZzIR95q/", "note": "The Banana Diaries, no-bake en vegan, 9,7× het normale bereik" },
+    { "term": "mochi cookie", "source": "Instagram", "url": "https://www.instagram.com/reel/Dfp9S7ayrdF/", "note": "Eat Cho Food, mochi-chocolate-chip-koek uit de gietijzeren pan" },
+    { "term": "gehakt wraps", "source": "Instagram", "url": "https://www.instagram.com/reel/DfClP_wMBVr/", "note": "Kookmutsjes, oudere post die nog sterk groeit (+29.973 per week)" }
+  ],
+  "recipes": [
+    {
+      "slug": "yang-chun-noedelsoep",
+      "title": "Yang chun-noedelsoep",
+      "dek": "De 'gewone' noedelsoep uit Shanghai: een scheut sojasaus, een lepel reuzel en lente-ui in de kom, hete bouillon erover en dunne noedels erin. In een kwartier klaar en veel voller van smaak dan je verwacht.",
+      "category": "Soep",
+      "minutes": 15,
+      "servings": 4,
+      "tags": ["Aziatisch", "Kindvriendelijk", "Weinig werk"],
+      "tint": "sky",
+      "glyph": "麺",
+      "native": "",
+      "roman": "",
+      "trend": { "source": "Instagram", "text": "Een snelle soep voor koude doordeweekse avonden." },
+      "signal": {
+        "source": "The Woks of Life",
+        "text": "The Woks of Life zette deze soep op 1 december op Instagram; de reel haalde ruim 67.000 likes en reacties, bijna 54 keer zoveel als normaal voor het account. Het recept staat met hoeveelheden op hun eigen site."
+      },
+      "source": "the-woks-of-life",
+      "trendTerms": ["yang chun noodles", "noodle soup"],
+      "signals": [
+        { "source": "Instagram", "metric": "likes", "value": 67452, "unit": "likes+reacties", "period": "2026-12-01 t/m 2026-12-05", "geo": "world", "url": "https://www.instagram.com/reel/DgbJji3hsUb/", "note": "53,6× het normale bereik van het account" }
+      ],
+      "links": [
+        { "label": "The Woks of Life op Instagram · Yang Chun Noodle Soup", "url": "https://www.instagram.com/reel/DgbJji3hsUb/" },
+        { "label": "The Woks of Life · Yang Chun Noodle Soup", "url": "https://thewoksoflife.com/yang-chun-noodle-soup/" }
+      ],
+      "instagram": "https://www.instagram.com/reel/DgbJji3hsUb/",
+      "photo": "https://thewoksoflife.com/wp-content/uploads/2018/07/yang-chun-noodles-4.jpg",
+      "photoCredit": { "label": "The Woks of Life", "url": "https://thewoksoflife.com/yang-chun-noodle-soup/" },
+      "ingredients": [
+        { "qty": 320, "unit": "g", "item": "dunne tarwenoedels (droog), of 4 porties verse" },
+        { "qty": 2400, "unit": "ml", "item": "kippenbouillon, liefst zelfgetrokken" },
+        { "qty": 60, "unit": "g", "item": "reuzel (of 4 eetlepels sesamolie of neutrale olie)", "group": "Per kom verdelen" },
+        { "qty": 120, "unit": "ml", "item": "lichte sojasaus", "group": "Per kom verdelen" },
+        { "qty": 5, "unit": "ml", "item": "donkere sojasaus", "group": "Per kom verdelen" },
+        { "qty": 4, "unit": "g", "item": "suiker", "group": "Per kom verdelen" },
+        { "qty": 4, "unit": "", "item": "lente-uien, heel fijn gesneden", "group": "Per kom verdelen" },
+        { "qty": null, "unit": "", "item": "zout naar smaak" }
+      ],
+      "mise": [
+        "Lente-ui heel fijn snijden",
+        "4 diepe kommen klaarzetten",
+        "Grote pan water voor de noedels opzetten"
+      ],
+      "steps": [
+        "Kook de noedels volgens de verpakking.",
+        "Breng intussen de bouillon aan de kook.",
+        "Verdeel de reuzel, lichte en donkere sojasaus en de suiker over de kommen. Schenk in elke kom ongeveer 600 ml hete bouillon en roer tot de reuzel gesmolten is.",
+        "Giet de noedels af en verdeel ze over de kommen. Strooi de lente-ui erover, proef en breng op smaak met zout. Meteen opeten."
+      ],
+      "tip": "Kinderen kunnen de sauzen afmeten en de lente-ui erover strooien. Geef ze de helft van de lichte sojasaus en vul aan met bouillon. Lekker met een schaaltje radijs in pekel (de Fermentatie van de week) ernaast."
+    },
+    {
+      "slug": "aardappelpakketjes-gehakt",
+      "title": "Aardappelpakketjes met gehakt",
+      "dek": "Een zacht deeg van aardappelpuree, bieslook en mozzarella, gevouwen om pittig gehakt met paprika en een half plakje kaas. Ze gaan goudbruin in de koekenpan of de oven.",
+      "category": "Lunch",
+      "minutes": 70,
+      "servings": 15,
+      "servingsLabel": "pakketjes",
+      "tags": ["Kindvriendelijk", "Vriest goed in"],
+      "tint": "mustard",
+      "glyph": "芋",
+      "native": "",
+      "roman": "",
+      "trend": { "source": "Instagram", "text": "Een Nederlands recept dat nog elke week vaker bekeken wordt." },
+      "signal": {
+        "source": "Kookmutsjes",
+        "text": "Kookmutsjes zette deze pakketjes op 5 november online. De reel staat op bijna 910.000 likes en reacties en groeit nog met ruim 100.000 per week. Aardappelpuree is deze maand een seizoensstijger bij de koks die we volgen. Het hele recept staat met grammen op hun eigen site."
+      },
+      "source": "kookmutsjes",
+      "trendTerms": ["mashed potatoes", "potato pockets"],
+      "signals": [
+        { "source": "Instagram", "metric": "likes", "value": 909707, "unit": "likes+reacties", "period": "2026-11-05 t/m 2026-12-05", "geo": "world", "url": "https://www.instagram.com/reel/DfXMRsUtV7n/", "note": "groeit +100.839 per week" },
+        { "source": "Proef-netwerk", "metric": "listed", "value": 21, "unit": "koks", "period": "laatste 30 dagen", "geo": "world", "url": "https://www.foodandwine.com/leftover-mashed-potatoes-ideas-12275199", "note": "mashed potatoes: 21 koks (4 ervoor), Google: Seizoen in NL" }
+      ],
+      "links": [
+        { "label": "Kookmutsjes op Instagram · Potato pockets with beef", "url": "https://www.instagram.com/reel/DfXMRsUtV7n/" },
+        { "label": "Kookmutsjes · Potato Pockets with Beef", "url": "https://kookmutsjes.com/recept/potato-pockets-with-beef/" }
+      ],
+      "instagram": "https://www.instagram.com/reel/DfXMRsUtV7n/",
+      "photo": "https://kookmutsjes.com/wp-content/uploads/2026/11/aardappel-gehaktbroodjes.jpg",
+      "photoCredit": { "label": "Kookmutsjes", "url": "https://kookmutsjes.com/recept/potato-pockets-with-beef/" },
+      "ingredients": [
+        { "qty": 25, "unit": "ml", "item": "olijfolie", "group": "Vulling" },
+        { "qty": 400, "unit": "g", "item": "rundergehakt", "group": "Vulling" },
+        { "qty": 4, "unit": "g", "item": "paprikapoeder", "group": "Vulling" },
+        { "qty": 3, "unit": "g", "item": "milde cayennepeper", "group": "Vulling" },
+        { "qty": 2, "unit": "g", "item": "knoflookpoeder", "group": "Vulling" },
+        { "qty": 75, "unit": "g", "item": "gele ui, fijngesnipperd (een halve)", "group": "Vulling" },
+        { "qty": 75, "unit": "g", "item": "rode paprika, fijngesneden (een halve)", "group": "Vulling" },
+        { "qty": 5, "unit": "g", "item": "runderbouillonblokje (een half)", "group": "Vulling" },
+        { "qty": 75, "unit": "g", "item": "tomatensaus (passata)", "group": "Vulling" },
+        { "qty": 450, "unit": "g", "item": "kruimige aardappels, geschild gewogen", "group": "Deeg" },
+        { "qty": 1, "unit": "", "item": "groot ei", "group": "Deeg" },
+        { "qty": 5, "unit": "g", "item": "zout", "group": "Deeg" },
+        { "qty": 8, "unit": "g", "item": "bieslook, fijngeknipt", "group": "Deeg" },
+        { "qty": 25, "unit": "g", "item": "geraspte mozzarella", "group": "Deeg" },
+        { "qty": 275, "unit": "g", "item": "bloem, plus wat extra om te bestuiven", "group": "Deeg" },
+        { "qty": 8, "unit": "", "item": "plakken jonge kaas, gehalveerd", "group": "Afmaken" },
+        { "qty": null, "unit": "", "item": "neutrale olie om te bakken", "group": "Afmaken" }
+      ],
+      "mise": [
+        "Aardappels schillen en in blokjes snijden",
+        "Ui en paprika fijnsnijden, bieslook knippen",
+        "Specerijen in één kommetje",
+        "Bakpapier en extra bloem klaar"
+      ],
+      "steps": [
+        "Verhit de olijfolie in een ruime koekenpan op middelhoog vuur. Bak het gehakt met paprikapoeder, cayennepeper en knoflookpoeder 4 minuten rul.",
+        "Doe ui en paprika erbij, verkruimel het bouillonblokje erboven en bak 5 minuten. Roer de tomatensaus erdoor, laat 4 à 5 minuten pruttelen en laat de vulling helemaal afkoelen.",
+        "Kook de aardappelblokjes in ruim ongezouten water in 15 à 20 minuten gaar. Giet goed af en stamp ze heet tot een gladde puree. Laat afkoelen.",
+        "Meng ei, zout, bieslook, mozzarella en bloem door de puree en kneed tot een soepel deeg.",
+        "Verdeel het deeg in 15 stukken van ongeveer 55 g en draai er bolletjes van. Rol ze op een met bloem bestoven werkblad uit tot rondjes van 14 cm.",
+        "Leg op de ene helft van elk rondje een half plakje kaas en een flinke lepel vulling. Vouw dicht en druk de randen goed aan. Leg de pakketjes op bakpapier.",
+        "Bak ze in een koekenpan met een laagje olie op middelaag vuur in porties 3 à 4 minuten per kant goudbruin. Of bestrijk ze met olie en bak ze 10 à 15 minuten in een oven van 180 °C; halverwege keren."
+      ],
+      "tip": "Kinderen kunnen de aardappels stampen, de bolletjes draaien en de pakketjes dichtdrukken. Halveer de cayennepeper of laat hem weg. Ongebakken pakketjes kun je tussen bakpapier invriezen."
+    },
+    {
+      "slug": "ragu-gerookte-aubergine-walnoot",
+      "title": "Ragù van gerookte aubergine en walnoten",
+      "dek": "Een vegan ragù die net zo vol smaakt als die met gehakt: geblakerde aubergine voor de rooksmaak, zachte walnoten en linzen voor de bite, en miso voor de diepte. Over pasta, met wat olijfolie.",
+      "category": "Hoofdgerecht",
+      "minutes": 90,
+      "servings": 6,
+      "tags": ["Vegan", "Kindvriendelijk", "Vriest goed in"],
+      "tint": "sage",
+      "glyph": "茄",
+      "native": "",
+      "roman": "",
+      "trend": { "source": "Instagram", "text": "Een winterse vegan pastasaus die nu veel bewaard wordt." },
+      "signal": {
+        "source": "Rachel Ama",
+        "text": "Rachel Ama zette deze ragù op 19 november op Instagram als 'winter dinner' van de week; de reel haalde ruim 27.000 likes en reacties, ruim 6 keer zoveel als normaal voor haar account. Het recept staat gratis op haar eigen site."
+      },
+      "source": "rachel-ama",
+      "trendTerms": ["aubergine ragu", "vegan ragu"],
+      "signals": [
+        { "source": "Instagram", "metric": "likes", "value": 27120, "unit": "likes+reacties", "period": "2026-11-19 t/m 2026-12-05", "geo": "world", "url": "https://www.instagram.com/reel/Df7svccO79s/", "note": "6,1× het normale bereik van het account" }
+      ],
+      "links": [
+        { "label": "Rachel Ama op Instagram · Smoked aubergine & walnut ragu", "url": "https://www.instagram.com/reel/Df7svccO79s/" },
+        { "label": "Rachel Ama · Smoked Aubergine & Walnut Ragu", "url": "https://www.rachelama.com/recipes/smoked-aubergine-amp-walnut-ragu" }
+      ],
+      "instagram": "https://www.instagram.com/reel/Df7svccO79s/",
+      "photo": "https://images.squarespace-cdn.com/content/v1/6346af25a3e69a657197af28/d7e2eec3-40e2-480f-a48a-9e13f9fdf6a7/IMG_3786.jpg",
+      "photoCredit": { "label": "Rachel Ama", "url": "https://www.rachelama.com/recipes/smoked-aubergine-amp-walnut-ragu" },
+      "ingredients": [
+        { "qty": 50, "unit": "g", "item": "walnoten (een flinke handvol), een nacht geweekt" },
+        { "qty": 1, "unit": "", "item": "grote aubergine" },
+        { "qty": 1, "unit": "", "item": "grote winterpeen, in kleine blokjes" },
+        { "qty": 1, "unit": "", "item": "ui, in kleine blokjes" },
+        { "qty": 1, "unit": "", "item": "stengel bleekselderij, in kleine blokjes" },
+        { "qty": 4, "unit": "", "item": "tenen knoflook, fijngehakt" },
+        { "qty": 2, "unit": "", "item": "laurierblaadjes" },
+        { "qty": 40, "unit": "g", "item": "tomatenpuree (2 volle eetlepels)" },
+        { "qty": 200, "unit": "ml", "item": "vegan rode wijn" },
+        { "qty": 800, "unit": "g", "item": "passata" },
+        { "qty": 50, "unit": "g", "item": "gedroogde (beluga)linzen" },
+        { "qty": 400, "unit": "ml", "item": "groentebouillon" },
+        { "qty": 15, "unit": "g", "item": "bruine miso (of 1 eetlepel sojasaus)" },
+        { "qty": 45, "unit": "ml", "item": "olijfolie, plus extra om te serveren" },
+        { "qty": 500, "unit": "g", "item": "pasta", "group": "Erbij" },
+        { "qty": null, "unit": "", "item": "zout, zwarte peper, verse kruiden en edelgistvlokken", "group": "Erbij" }
+      ],
+      "mise": [
+        "Walnoten de avond ervoor in water zetten",
+        "Ui, wortel en selderij in kleine blokjes",
+        "Knoflook fijnhakken, linzen afspoelen"
+      ],
+      "steps": [
+        "Giet de geweekte walnoten af, zet ze onder vers water, breng aan de kook en laat ze minstens 30 minuten zacht koken tot ze zacht zijn. Giet af en maal ze in de blender tot kleine kruimels.",
+        "Prik de aubergine een paar keer in en blaker hem rondom boven een gaspit of onder een hete grill tot de schil helemaal zwart is. Leg hem afgedekt in een kom tot hij hanteerbaar is, trek de schil eraf en hak het vruchtvlees fijn tot een pasta.",
+        "Fruit ui, wortel en selderij in de olijfolie tot de ui bruin wordt. Bak knoflook en laurier even mee.",
+        "Schenk de wijn erbij, breng aan de kook en laat tot de helft inkoken.",
+        "Roer tomatenpuree, auberginepasta, walnootkruimels en passata erdoor en breng op smaak met zout en peper.",
+        "Voeg linzen, miso en bouillon toe. Laat met een deksel 20 à 40 minuten zacht pruttelen tot de linzen gaar zijn; roer af en toe.",
+        "Kook intussen de pasta. Schep de ragù erover en maak af met kruiden, een scheut olijfolie en edelgistvlokken."
+      ],
+      "tip": "Kinderen kunnen de walnoten in de blender doen, groente afwegen en de kaasvlokken erover strooien. Voor kinderen vervang je de wijn door extra groentebouillon met een theelepel balsamicoazijn. Wat over is, vriest goed in."
+    },
+    {
+      "slug": "kimchi-macaroni-uit-de-oven",
+      "title": "Kimchi-macaroni uit de oven",
+      "dek": "Macaroni met kaas, maar dan met gehakte kimchi erdoor en kimchivocht en gochujang in de kaassaus. Met panko erop gaat hij de oven in tot hij goudbruin en bubbelend is.",
+      "category": "Hoofdgerecht",
+      "minutes": 90,
+      "servings": 8,
+      "tags": ["Aziatisch", "Seizoen", "Kindvriendelijk"],
+      "tint": "persimmon",
+      "glyph": "辛",
+      "native": "",
+      "roman": "",
+      "trend": { "source": "Koks", "text": "Macaroni met kaas hoort bij december; deze is Koreaans." },
+      "signal": {
+        "source": "Proef-netwerk",
+        "text": "Mac and cheese werd de afgelopen 30 dagen door 19 koks uit ons netwerk genoemd, tegen 3,5 in de periode ervoor, en Google meet het in Nederland als seizoenspiek. Deze versie met kimchi en gochujang komt van Andy Cooks."
+      },
+      "source": "andy-cooks",
+      "trendTerms": ["mac and cheese", "kimchi mac and cheese"],
+      "signals": [
+        { "source": "Proef-netwerk", "metric": "listed", "value": 19, "unit": "koks", "period": "laatste 30 dagen", "geo": "world", "url": "https://www.saveur.com/sponsored-post/chashornli-mac-and-cheese-appenzeller/", "note": "mac and cheese: 19 koks (3,5 ervoor), Google: Seizoen in NL" }
+      ],
+      "links": [
+        { "label": "Andy Cooks · Kimchi Mac and Cheese", "url": "https://www.andy-cooks.com/blogs/recipes/kimchi-mac-and-cheese" },
+        { "label": "Saveur · Chäshörnli (Mac and Cheese) With Appenzeller", "url": "https://www.saveur.com/sponsored-post/chashornli-mac-and-cheese-appenzeller/" }
+      ],
+      "photo": "https://cdn.shopify.com/s/files/1/0725/3911/1726/files/260420_Kimchi_Mac_and_Cheese-043.jpg?v=1778651523",
+      "photoCredit": { "label": "Andy Cooks", "url": "https://www.andy-cooks.com/blogs/recipes/kimchi-mac-and-cheese" },
+      "video": { "platform": "youtube", "id": "XDOqB4aheZ4", "url": "https://www.youtube.com/watch?v=XDOqB4aheZ4" },
+      "ingredients": [
+        { "qty": 500, "unit": "g", "item": "macaroni" },
+        { "qty": 400, "unit": "g", "item": "kimchi, uitgelekt en fijngehakt" },
+        { "qty": 200, "unit": "ml", "item": "kimchivocht (uit de pot)" },
+        { "qty": 120, "unit": "g", "item": "ongezouten boter", "group": "Kaassaus" },
+        { "qty": 70, "unit": "g", "item": "bloem", "group": "Kaassaus" },
+        { "qty": 800, "unit": "ml", "item": "melk", "group": "Kaassaus" },
+        { "qty": 200, "unit": "g", "item": "belegen cheddar, geraspt", "group": "Kaassaus" },
+        { "qty": 350, "unit": "g", "item": "mozzarella, geraspt", "group": "Kaassaus" },
+        { "qty": 7, "unit": "g", "item": "gochugaru (Koreaans chilipoeder, 1 eetlepel)", "group": "Kaassaus" },
+        { "qty": 20, "unit": "g", "item": "gochujang (1 eetlepel)", "group": "Kaassaus" },
+        { "qty": null, "unit": "", "item": "zout en witte peper", "group": "Kaassaus" },
+        { "qty": 60, "unit": "g", "item": "panko", "group": "Bovenop" }
+      ],
+      "mise": [
+        "Oven op 180 °C; ovenschaal klaar",
+        "Kimchi uitlekken (vocht bewaren) en fijnhakken",
+        "Cheddar en mozzarella raspen"
+      ],
+      "steps": [
+        "Kook de macaroni in ruim gezouten water beetgaar en giet af.",
+        "Smelt de boter in een pan op middelhoog vuur. Roer de bloem erdoor en laat 2 à 3 minuten garen tot het lichtgoud is.",
+        "Klop de melk er in scheutjes door tot een gladde, gebonden saus.",
+        "Zet het vuur iets lager en roer ongeveer driekwart van de cheddar en mozzarella er in porties door tot de saus glad is.",
+        "Roer kimchivocht, gochugaru en gochujang erdoor, breng op smaak met zout en witte peper en zet het vuur uit.",
+        "Meng de macaroni met de gehakte kimchi en schep de kaassaus erdoor.",
+        "Doe alles in de ovenschaal, strooi de rest van de kaas en de panko erover en bak 30 à 35 minuten tot het goudbruin is en bubbelt. Laat 8 à 10 minuten rusten voor je opschept."
+      ],
+      "tip": "Kinderen kunnen kaas raspen en de panko erover strooien. Laat voor hen de gochugaru weg en neem de helft van de gochujang; jonge, milde kimchi is minder pittig. Wie de mak-kimchi uit Nº 01 nog heeft staan, kan die hier mooi opmaken."
+    },
+    {
+      "slug": "kerstkoekjes-met-swirl",
+      "title": "Kerstkoekjes met een rood-groene swirl",
+      "dek": "Drie lagen boterkoekjesdeeg, rood, wit en groen, opgerold tot een stam en rondom door de kerstsprinkels gerold. In plakken gesneden worden het spiraalkoekjes met een vleugje amandel.",
+      "category": "Koekjes",
+      "minutes": 120,
+      "servings": 20,
+      "servingsLabel": "koekjes",
+      "tags": ["Kindvriendelijk", "Feestdagen"],
+      "tint": "blush",
+      "glyph": "渦",
+      "native": "",
+      "roman": "",
+      "trend": { "source": "Instagram", "text": "Koekjes voor in de kerstdoos, nu het december is." },
+      "signal": {
+        "source": "Chelsweets",
+        "text": "Chelsweets begon op 1 december een reeks koekjes voor de kerstdoos met deze swirl-koekjes; de reel haalde bijna 51.000 likes en reacties, ruim 6 keer zoveel als normaal voor het account. Christmas cookies is een seizoensstijger bij de koks die we volgen."
+      },
+      "source": "chelsweets",
+      "trendTerms": ["christmas cookies", "pinwheel cookies"],
+      "signals": [
+        { "source": "Instagram", "metric": "likes", "value": 50791, "unit": "likes+reacties", "period": "2026-12-01 t/m 2026-12-05", "geo": "world", "url": "https://www.instagram.com/reel/DgaEUYavDSm/", "note": "6,1× het normale bereik van het account" },
+        { "source": "Proef-netwerk", "metric": "listed", "value": 12, "unit": "koks", "period": "laatste 30 dagen", "geo": "world", "url": "https://bromabakery.com/loaded-christmas-cookies/", "note": "christmas cookies: 12 koks (0,5 ervoor), Google: Seizoen wereldwijd" }
+      ],
+      "links": [
+        { "label": "Chelsweets op Instagram · Swirled Christmas cookies", "url": "https://www.instagram.com/reel/DgaEUYavDSm/" },
+        { "label": "Chelsweets · Swirled Christmas Cookies", "url": "https://chelsweets.com/swirled-christmas-cookies/" }
+      ],
+      "instagram": "https://www.instagram.com/reel/DgaEUYavDSm/",
+      "photo": "https://chelsweets.com/wp-content/uploads/2024/12/6O4A5306-2.jpg",
+      "photoCredit": { "label": "Chelsweets", "url": "https://chelsweets.com/swirled-christmas-cookies/" },
+      "ingredients": [
+        { "qty": 226, "unit": "g", "item": "ongezouten boter, op kamertemperatuur" },
+        { "qty": 250, "unit": "g", "item": "kristalsuiker" },
+        { "qty": 1, "unit": "", "item": "groot ei, op kamertemperatuur" },
+        { "qty": 10, "unit": "ml", "item": "amandelaroma" },
+        { "qty": 5, "unit": "ml", "item": "vanille-extract" },
+        { "qty": 390, "unit": "g", "item": "bloem" },
+        { "qty": 3, "unit": "g", "item": "maïzena" },
+        { "qty": 4, "unit": "g", "item": "bakpoeder" },
+        { "qty": 6, "unit": "g", "item": "fijn zout" },
+        { "qty": null, "unit": "", "item": "rode en groene gelkleurstof" },
+        { "qty": 150, "unit": "g", "item": "kerstsprinkels (ca. 1 kopje)", "group": "Afwerking" }
+      ],
+      "mise": [
+        "Boter en ei op kamertemperatuur",
+        "Droge ingrediënten samen afwegen",
+        "Twee bakplaten met bakpapier"
+      ],
+      "steps": [
+        "Klop boter en suiker een paar minuten op middelhoge stand tot het lichter van kleur is. Meng ei, amandelaroma en vanille erdoor.",
+        "Meng op lage stand bloem, maïzena, bakpoeder en zout erdoor tot het net samenkomt.",
+        "Verdeel het deeg in drie gelijke delen van ongeveer 305 g. Laat er één wit, kleur er één rood en één groen met gelkleurstof. Druk elk deel plat tot een rechthoek van ongeveer 8 mm dik, pak in en laat 30 minuten in de koelkast opstijven.",
+        "Verwarm de oven voor op 175 °C.",
+        "Rol elk deel tussen bakpapier uit tot een lap van ongeveer 18 × 30 cm. Stapel groen, wit en rood op elkaar en rol er zachtjes overheen zodat de lagen aan elkaar plakken.",
+        "Snijd de randen recht, snijd één lange kant schuin af en rol de lap met behulp van het bakpapier strak op tot een stam.",
+        "Rol de stam door de sprinkels tot hij helemaal bedekt is; maak hem iets vochtig als ze niet blijven plakken. Snijd in plakken van 8 mm en leg ze met 5 cm ruimte op de bakplaten. Wordt het deeg zacht, leg het dan 15 minuten in de koelkast.",
+        "Bak één plaat tegelijk 12 à 14 minuten en draai hem halverwege. Haal ze eruit als de bovenkant gezet is en de randen nog niet bruin zijn. Laat 15 minuten op de plaat afkoelen en dan op een rooster."
+      ],
+      "tip": "Kinderen kunnen het deeg kleuren, de lagen opstapelen en de stam door de sprinkels rollen. In een trommel blijven ze 5 dagen goed; ongebakken deeg kun je een maand invriezen."
+    }
+  ],
+  "ferment": {
+    "number": 7,
+    "slug": "radijs-in-pekel",
+    "title": "Radijs in pekel",
+    "glyph": "酵",
+    "native": "",
+    "roman": "",
+    "lede": "Roze radijsjes gaan een paar dagen onder een zoute pekel. Ze worden fris zuur en blijven knapperig, en de pekel kleurt mooi roze mee. Lekker naast een kom noedelsoep of op een boterham.",
+    "teaser": "Radijsjes in pekel, na een paar dagen fris zuur en knapperig.",
+    "yield": "1 pot van 1 liter, ca. 400 g radijs",
+    "facts": [
+      { "label": "Pot", "value": "1 liter, glas" },
+      { "label": "Werk", "value": "15 min" },
+      { "label": "Aanrecht", "value": "meestal 3–7 dagen, 18–22 °C" },
+      { "label": "Klaar", "value": "als het fris zuur ruikt en de pH 4,6 of lager is" },
+      { "label": "Bewaren", "value": "koelkast, binnen 1 maand op" },
+      { "label": "Niveau", "value": "Beginner, met pH-strips" }
+    ],
+    "usedIn": "yang-chun-noedelsoep",
+    "science": [
+      "De pekel heeft 5 % zout op het water (50 g per liter). Dat houdt rotbacteriën tegen, terwijl de melkzuurbacteriën die op de radijs zitten er goed tegen kunnen. Zij maken van de suikers uit de radijs melkzuur.",
+      "Radijs is van zichzelf weinig zuur. Daarom meet je de zuurgraad met een pH-strip voor de pot de koelkast in gaat: pas bij een pH van 4,6 of lager is hij zuur genoeg om veilig te zijn.",
+      "De rode kleur uit de schil lost op in de pekel, die daardoor roze wordt. De radijs zelf wordt bleker. Dat is normaal."
+    ],
+    "timeline": [
+      { "when": "Dag 0", "title": "Inleggen", "text": "Radijs in de pot, pekel erover, alles onder het vocht. Deksel losjes erop.", "now": true },
+      { "when": "Dag 1–3", "title": "Bubbels", "text": "De pekel wordt troebel en roze, er stijgen belletjes op. Elke dag even het deksel openen.", "now": false },
+      { "when": "Dag 3–7", "title": "Proeven en meten", "text": "Ruikt het fris zuur? Meet de pH: 4,6 of lager, dan mag hij de koelkast in.", "now": false },
+      { "when": "Week 2–4", "title": "In de koelkast", "text": "De smaak wordt zuurder en ronder. Binnen een maand op.", "now": false }
+    ],
+    "ingredients": [
+      { "qty": 400, "unit": "g", "item": "radijs, gewassen, steeltjes en worteltjes eraf, gehalveerd", "base": true, "key": "radijs" },
+      { "qty": 600, "unit": "ml", "item": "water (kraanwater mag; even laten staan of koken en afkoelen als het naar chloor ruikt)", "base": true, "key": "water" },
+      { "qty": 30, "unit": "g", "item": "zeezout zonder jodium of antiklontermiddel, gewogen", "salt": true, "key": "zout" },
+      { "qty": 2, "unit": "", "item": "tenen knoflook, gekneusd (mag weg)" },
+      { "qty": 1, "unit": "", "item": "plakje verse gember of een paar korrels zwarte peper (mag weg)" }
+    ],
+    "steps": [
+      "Was een glazen pot van 1 liter, het deksel en een klein schoteltje of gewicht in heet sop en spoel na met heel heet water. Gebruik geen koper, messing of zink.",
+      "Los {zout} zout op in het water: dat is de pekel.",
+      "Doe de radijs met knoflook en gember in de pot. Giet de pekel erover tot alles onder staat en leg het schoteltje of gewicht erop. Laat 5 cm ruimte tot de rand en draai het deksel er losjes op.",
+      "Laat de pot op het aanrecht staan bij 18–22 °C, uit de zon. Draai het deksel elke dag even open om gas te laten ontsnappen en kijk of alles nog onder het vocht staat. Zo niet, vul bij met pekel van 50 g zout per liter water.",
+      "Ruikt het na een paar dagen fris zuur, meet dan de pH met een strip. Is die 4,6 of lager, zet de pot dan in de koelkast. Blijft hij hoger, wacht dan nog een dag of twee en meet opnieuw.",
+      "Eet de radijs binnen een maand op. Schep er altijd uit met een schone lepel."
+    ],
+    "ok": "Kleine bubbels, troebel roze vocht, een frisse zure geur en een pH van 4,6 of lager. Een vlak wit vliesje op het vocht (kahmgist) is onschuldig: schep het eraf en zorg dat alles onder de pekel staat. Bleke radijs en een roze pekel zijn normaal.",
+    "bad": "Pluizige schimmel (groen, blauw, zwart, bruin of wit pluis), slijmerige radijs of slijmerig vocht, of een rotte geur in plaats van een zure: dan alles weggooien, niet wegscheppen. Ook weggooien als de pH boven 4,6 blijft. Bij twijfel weggooien.",
+    "kids": "Kinderen kunnen de radijsjes wassen en halveren, het zout en water afwegen, de pekel roeren en elke dag de bubbels en de roze kleur bekijken. Laat ze zelf de pH-strip in het vocht dopen.",
+    "sources": [
+      { "label": "UC Irvine SSIHI · How to lacto-ferment any vegetable", "url": "https://ssihi.uci.edu/files/2024/05/How-to-Lacto-Ferment-Any-Vegetable.pdf" },
+      { "label": "UC Master Food Preserver Program (Inyo-Mono) · Brine math made easy", "url": "https://ucanr.edu/sites/inyomonomfp/files/404267.pdf" },
+      { "label": "NCHFP · Containers, covers and weights", "url": "https://nchfp.uga.edu/how/ferment/general-information-on-fermenting/suitable-containers-covers-and-weights-for-fermenting-food/" },
+      { "label": "UC Davis · Troubleshooting fermented vegetables", "url": "https://ucfoodsafety.ucdavis.edu/sites/g/files/dgvnsk7366/files/media/documents/Troubleshooting%20fermented%20fruits%20and%20vegetables%20FINAL.pdf" }
+    ]
+  }
+}
