@@ -1,5 +1,12 @@
 {
  "makers": {
+  "andy-cooks": {
+   "name": "Andy Cooks",
+   "site": "https://www.andy-cooks.com",
+   "instagram": "andyhearnden",
+   "country": "AU",
+   "affiliation": "blog"
+  },
   "baker-by-nature": {
    "name": "Baker by Nature",
    "site": "https://bakerbynature.com",
@@ -14,6 +21,13 @@
    "instagram": "bonappetitmag",
    "country": "US",
    "affiliation": "Bon Appétit"
+  },
+  "chelsweets": {
+   "name": "Chelsweets",
+   "site": "https://chelsweets.com",
+   "instagram": "chelsweets",
+   "country": "US",
+   "affiliation": "blog"
   },
   "cloudy-kitchen": {
    "name": "Cloudy Kitchen",
@@ -110,6 +124,13 @@
    "country": "US",
    "affiliation": "blog"
   },
+  "rachel-ama": {
+   "name": "Rachel Ama",
+   "site": "https://www.rachelama.com",
+   "instagram": "rachelama_",
+   "country": "GB",
+   "affiliation": "blog"
+  },
   "rachel-phipps": {
    "name": "Rachel Phipps",
    "site": "https://rachelphipps.com",
@@ -148,6 +169,11 @@
   }
  },
  "recipes": {
+  "aardappelpakketjes-gehakt": "kookmutsjes",
+  "yang-chun-noedelsoep": "the-woks-of-life",
+  "ragu-gerookte-aubergine-walnoot": "rachel-ama",
+  "kimchi-macaroni-uit-de-oven": "andy-cooks",
+  "kerstkoekjes-met-swirl": "chelsweets",
   "aardappelbroodjes-butter-chicken": "kookmutsjes",
   "parker-house-boterbroodjes": "cloudy-kitchen",
   "pastinasoep-verborgen-groente": "kalejunkie",

@@ -5,72 +5,52 @@
   "week": 49,
   "date": "2026-12-05",
   "intro": "December begint met warme kommen en een ovenschaal vol kimchi-macaroni. Er is een noedelsoep voor doordeweeks, aardappelpakketjes om samen te vouwen en een rol koekjesdeeg die kinderen mogen versieren.",
-  "cover": { "color": "kaki" },
+  "cover": {
+    "color": "kaki"
+  },
   "mail": {
     "subject": "🍜 Noedelsoep in 15 minuten en kimchi-macaroni 🔥",
     "preview": "Plus aardappelpakketjes met gehakt, ragù van gerookte aubergine en kerstkoekjes met een swirl."
   },
   "watch": [
-    { "term": "nutella cookie pie", "source": "Instagram", "url": "https://www.instagram.com/reel/Dfr-htQRYQl/", "note": "Fitwaffle, 31× het normale bereik; geen uitgeschreven recept gevonden op de eigen site" },
-    { "term": "pot pie", "source": "Instagram", "url": "https://www.instagram.com/reel/Df0Hw99GWrH/", "note": "Food52, prei, paddenstoelen en boterbonen onder bladerdeeg; recept niet bereikbaar" },
-    { "term": "french onion mac and cheese", "source": "Instagram", "url": "https://www.instagram.com/reel/DgFwV8qxwnS/", "note": "Ryan Nordheimer, 20× het normale bereik; recept achter betaalmuur op Substack" },
-    { "term": "biscoff cheesecake", "source": "Instagram", "url": "https://www.instagram.com/reel/DgIbZzIR95q/", "note": "The Banana Diaries, no-bake en vegan, 9,7× het normale bereik" },
-    { "term": "mochi cookie", "source": "Instagram", "url": "https://www.instagram.com/reel/Dfp9S7ayrdF/", "note": "Eat Cho Food, mochi-chocolate-chip-koek uit de gietijzeren pan" },
-    { "term": "gehakt wraps", "source": "Instagram", "url": "https://www.instagram.com/reel/DfClP_wMBVr/", "note": "Kookmutsjes, oudere post die nog sterk groeit (+29.973 per week)" }
+    {
+      "term": "nutella cookie pie",
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/Dfr-htQRYQl/",
+      "note": "Fitwaffle, 31× het normale bereik; geen uitgeschreven recept gevonden op de eigen site"
+    },
+    {
+      "term": "pot pie",
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/Df0Hw99GWrH/",
+      "note": "Food52, prei, paddenstoelen en boterbonen onder bladerdeeg; recept niet bereikbaar"
+    },
+    {
+      "term": "french onion mac and cheese",
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DgFwV8qxwnS/",
+      "note": "Ryan Nordheimer, 20× het normale bereik; recept achter betaalmuur op Substack"
+    },
+    {
+      "term": "biscoff cheesecake",
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DgIbZzIR95q/",
+      "note": "The Banana Diaries, no-bake en vegan, 9,7× het normale bereik"
+    },
+    {
+      "term": "mochi cookie",
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/Dfp9S7ayrdF/",
+      "note": "Eat Cho Food, mochi-chocolate-chip-koek uit de gietijzeren pan"
+    },
+    {
+      "term": "gehakt wraps",
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DfClP_wMBVr/",
+      "note": "Kookmutsjes, oudere post die nog sterk groeit (+29.973 per week)"
+    }
   ],
   "recipes": [
-    {
-      "slug": "yang-chun-noedelsoep",
-      "title": "Yang chun-noedelsoep",
-      "dek": "De 'gewone' noedelsoep uit Shanghai: een scheut sojasaus, een lepel reuzel en lente-ui in de kom, hete bouillon erover en dunne noedels erin. In een kwartier klaar en veel voller van smaak dan je verwacht.",
-      "category": "Soep",
-      "minutes": 15,
-      "servings": 4,
-      "tags": ["Aziatisch", "Kindvriendelijk", "Weinig werk"],
-      "tint": "sky",
-      "glyph": "麺",
-      "native": "",
-      "roman": "",
-      "trend": { "source": "Instagram", "text": "Een snelle soep voor koude doordeweekse avonden." },
-      "signal": {
-        "source": "The Woks of Life",
-        "text": "The Woks of Life zette deze soep op 1 december op Instagram; de reel haalde ruim 67.000 likes en reacties, bijna 54 keer zoveel als normaal voor het account. Het recept staat met hoeveelheden op hun eigen site."
-      },
-      "source": "the-woks-of-life",
-      "trendTerms": ["yang chun noodles", "noodle soup"],
-      "signals": [
-        { "source": "Instagram", "metric": "likes", "value": 67452, "unit": "likes+reacties", "period": "2026-12-01 t/m 2026-12-05", "geo": "world", "url": "https://www.instagram.com/reel/DgbJji3hsUb/", "note": "53,6× het normale bereik van het account" }
-      ],
-      "links": [
-        { "label": "The Woks of Life op Instagram · Yang Chun Noodle Soup", "url": "https://www.instagram.com/reel/DgbJji3hsUb/" },
-        { "label": "The Woks of Life · Yang Chun Noodle Soup", "url": "https://thewoksoflife.com/yang-chun-noodle-soup/" }
-      ],
-      "instagram": "https://www.instagram.com/reel/DgbJji3hsUb/",
-      "photo": "https://thewoksoflife.com/wp-content/uploads/2018/07/yang-chun-noodles-4.jpg",
-      "photoCredit": { "label": "The Woks of Life", "url": "https://thewoksoflife.com/yang-chun-noodle-soup/" },
-      "ingredients": [
-        { "qty": 320, "unit": "g", "item": "dunne tarwenoedels (droog), of 4 porties verse" },
-        { "qty": 2400, "unit": "ml", "item": "kippenbouillon, liefst zelfgetrokken" },
-        { "qty": 60, "unit": "g", "item": "reuzel (of 4 eetlepels sesamolie of neutrale olie)", "group": "Per kom verdelen" },
-        { "qty": 120, "unit": "ml", "item": "lichte sojasaus", "group": "Per kom verdelen" },
-        { "qty": 5, "unit": "ml", "item": "donkere sojasaus", "group": "Per kom verdelen" },
-        { "qty": 4, "unit": "g", "item": "suiker", "group": "Per kom verdelen" },
-        { "qty": 4, "unit": "", "item": "lente-uien, heel fijn gesneden", "group": "Per kom verdelen" },
-        { "qty": null, "unit": "", "item": "zout naar smaak" }
-      ],
-      "mise": [
-        "Lente-ui heel fijn snijden",
-        "4 diepe kommen klaarzetten",
-        "Grote pan water voor de noedels opzetten"
-      ],
-      "steps": [
-        "Kook de noedels volgens de verpakking.",
-        "Breng intussen de bouillon aan de kook.",
-        "Verdeel de reuzel, lichte en donkere sojasaus en de suiker over de kommen. Schenk in elke kom ongeveer 600 ml hete bouillon en roer tot de reuzel gesmolten is.",
-        "Giet de noedels af en verdeel ze over de kommen. Strooi de lente-ui erover, proef en breng op smaak met zout. Meteen opeten."
-      ],
-      "tip": "Kinderen kunnen de sauzen afmeten en de lente-ui erover strooien. Geef ze de helft van de lichte sojasaus en vul aan met bouillon. Lekker met een schaaltje radijs in pekel (de Fermentatie van de week) ernaast."
-    },
     {
       "slug": "aardappelpakketjes-gehakt",
       "title": "Aardappelpakketjes met gehakt",
@@ -79,47 +59,168 @@
       "minutes": 70,
       "servings": 15,
       "servingsLabel": "pakketjes",
-      "tags": ["Kindvriendelijk", "Vriest goed in"],
+      "tags": [
+        "Kindvriendelijk",
+        "Vriest goed in"
+      ],
       "tint": "mustard",
       "glyph": "芋",
       "native": "",
       "roman": "",
-      "trend": { "source": "Instagram", "text": "Een Nederlands recept dat nog elke week vaker bekeken wordt." },
+      "trend": {
+        "source": "Instagram",
+        "text": "Een Nederlands recept dat nog elke week vaker bekeken wordt."
+      },
       "signal": {
         "source": "Kookmutsjes",
         "text": "Kookmutsjes zette deze pakketjes op 5 november online. De reel staat op bijna 910.000 likes en reacties en groeit nog met ruim 100.000 per week. Aardappelpuree is deze maand een seizoensstijger bij de koks die we volgen. Het hele recept staat met grammen op hun eigen site."
       },
       "source": "kookmutsjes",
-      "trendTerms": ["mashed potatoes", "potato pockets"],
+      "trendTerms": [
+        "mashed potatoes",
+        "potato pockets"
+      ],
       "signals": [
-        { "source": "Instagram", "metric": "likes", "value": 909707, "unit": "likes+reacties", "period": "2026-11-05 t/m 2026-12-05", "geo": "world", "url": "https://www.instagram.com/reel/DfXMRsUtV7n/", "note": "groeit +100.839 per week" },
-        { "source": "Proef-netwerk", "metric": "listed", "value": 21, "unit": "koks", "period": "laatste 30 dagen", "geo": "world", "url": "https://www.foodandwine.com/leftover-mashed-potatoes-ideas-12275199", "note": "mashed potatoes: 21 koks (4 ervoor), Google: Seizoen in NL" }
+        {
+          "source": "Instagram",
+          "metric": "likes",
+          "value": 909707,
+          "unit": "likes+reacties",
+          "period": "2026-11-05 t/m 2026-12-05",
+          "geo": "world",
+          "url": "https://www.instagram.com/reel/DfXMRsUtV7n/",
+          "note": "groeit +100.839 per week"
+        },
+        {
+          "source": "Proef-netwerk",
+          "metric": "listed",
+          "value": 21,
+          "unit": "koks",
+          "period": "laatste 30 dagen",
+          "geo": "world",
+          "url": "https://www.foodandwine.com/leftover-mashed-potatoes-ideas-12275199",
+          "note": "mashed potatoes: 21 koks (4 ervoor), Google: Seizoen in NL"
+        }
       ],
       "links": [
-        { "label": "Kookmutsjes op Instagram · Potato pockets with beef", "url": "https://www.instagram.com/reel/DfXMRsUtV7n/" },
-        { "label": "Kookmutsjes · Potato Pockets with Beef", "url": "https://kookmutsjes.com/recept/potato-pockets-with-beef/" }
+        {
+          "label": "Kookmutsjes op Instagram · Potato pockets with beef",
+          "url": "https://www.instagram.com/reel/DfXMRsUtV7n/"
+        },
+        {
+          "label": "Kookmutsjes · Potato Pockets with Beef",
+          "url": "https://kookmutsjes.com/recept/potato-pockets-with-beef/"
+        }
       ],
       "instagram": "https://www.instagram.com/reel/DfXMRsUtV7n/",
       "photo": "https://kookmutsjes.com/wp-content/uploads/2026/11/aardappel-gehaktbroodjes.jpg",
-      "photoCredit": { "label": "Kookmutsjes", "url": "https://kookmutsjes.com/recept/potato-pockets-with-beef/" },
+      "photoCredit": {
+        "label": "Kookmutsjes",
+        "url": "https://kookmutsjes.com/recept/potato-pockets-with-beef/"
+      },
       "ingredients": [
-        { "qty": 25, "unit": "ml", "item": "olijfolie", "group": "Vulling" },
-        { "qty": 400, "unit": "g", "item": "rundergehakt", "group": "Vulling" },
-        { "qty": 4, "unit": "g", "item": "paprikapoeder", "group": "Vulling" },
-        { "qty": 3, "unit": "g", "item": "milde cayennepeper", "group": "Vulling" },
-        { "qty": 2, "unit": "g", "item": "knoflookpoeder", "group": "Vulling" },
-        { "qty": 75, "unit": "g", "item": "gele ui, fijngesnipperd (een halve)", "group": "Vulling" },
-        { "qty": 75, "unit": "g", "item": "rode paprika, fijngesneden (een halve)", "group": "Vulling" },
-        { "qty": 5, "unit": "g", "item": "runderbouillonblokje (een half)", "group": "Vulling" },
-        { "qty": 75, "unit": "g", "item": "tomatensaus (passata)", "group": "Vulling" },
-        { "qty": 450, "unit": "g", "item": "kruimige aardappels, geschild gewogen", "group": "Deeg" },
-        { "qty": 1, "unit": "", "item": "groot ei", "group": "Deeg" },
-        { "qty": 5, "unit": "g", "item": "zout", "group": "Deeg" },
-        { "qty": 8, "unit": "g", "item": "bieslook, fijngeknipt", "group": "Deeg" },
-        { "qty": 25, "unit": "g", "item": "geraspte mozzarella", "group": "Deeg" },
-        { "qty": 275, "unit": "g", "item": "bloem, plus wat extra om te bestuiven", "group": "Deeg" },
-        { "qty": 8, "unit": "", "item": "plakken jonge kaas, gehalveerd", "group": "Afmaken" },
-        { "qty": null, "unit": "", "item": "neutrale olie om te bakken", "group": "Afmaken" }
+        {
+          "qty": 25,
+          "unit": "ml",
+          "item": "olijfolie",
+          "group": "Vulling"
+        },
+        {
+          "qty": 400,
+          "unit": "g",
+          "item": "rundergehakt",
+          "group": "Vulling"
+        },
+        {
+          "qty": 4,
+          "unit": "g",
+          "item": "paprikapoeder",
+          "group": "Vulling"
+        },
+        {
+          "qty": 3,
+          "unit": "g",
+          "item": "milde cayennepeper",
+          "group": "Vulling"
+        },
+        {
+          "qty": 2,
+          "unit": "g",
+          "item": "knoflookpoeder",
+          "group": "Vulling"
+        },
+        {
+          "qty": 75,
+          "unit": "g",
+          "item": "gele ui, fijngesnipperd (een halve)",
+          "group": "Vulling"
+        },
+        {
+          "qty": 75,
+          "unit": "g",
+          "item": "rode paprika, fijngesneden (een halve)",
+          "group": "Vulling"
+        },
+        {
+          "qty": 5,
+          "unit": "g",
+          "item": "runderbouillonblokje (een half)",
+          "group": "Vulling"
+        },
+        {
+          "qty": 75,
+          "unit": "g",
+          "item": "tomatensaus (passata)",
+          "group": "Vulling"
+        },
+        {
+          "qty": 450,
+          "unit": "g",
+          "item": "kruimige aardappels, geschild gewogen",
+          "group": "Deeg"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "groot ei",
+          "group": "Deeg"
+        },
+        {
+          "qty": 5,
+          "unit": "g",
+          "item": "zout",
+          "group": "Deeg"
+        },
+        {
+          "qty": 8,
+          "unit": "g",
+          "item": "bieslook, fijngeknipt",
+          "group": "Deeg"
+        },
+        {
+          "qty": 25,
+          "unit": "g",
+          "item": "geraspte mozzarella",
+          "group": "Deeg"
+        },
+        {
+          "qty": 275,
+          "unit": "g",
+          "item": "bloem, plus wat extra om te bestuiven",
+          "group": "Deeg"
+        },
+        {
+          "qty": 8,
+          "unit": "",
+          "item": "plakken jonge kaas, gehalveerd",
+          "group": "Afmaken"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "neutrale olie om te bakken",
+          "group": "Afmaken"
+        }
       ],
       "mise": [
         "Aardappels schillen en in blokjes snijden",
@@ -136,7 +237,608 @@
         "Leg op de ene helft van elk rondje een half plakje kaas en een flinke lepel vulling. Vouw dicht en druk de randen goed aan. Leg de pakketjes op bakpapier.",
         "Bak ze in een koekenpan met een laagje olie op middelaag vuur in porties 3 à 4 minuten per kant goudbruin. Of bestrijk ze met olie en bak ze 10 à 15 minuten in een oven van 180 °C; halverwege keren."
       ],
-      "tip": "Kinderen kunnen de aardappels stampen, de bolletjes draaien en de pakketjes dichtdrukken. Halveer de cayennepeper of laat hem weg. Ongebakken pakketjes kun je tussen bakpapier invriezen."
+      "tip": "Kinderen kunnen de aardappels stampen, de bolletjes draaien en de pakketjes dichtdrukken. Halveer de cayennepeper of laat hem weg. Ongebakken pakketjes kun je tussen bakpapier invriezen.",
+      "spark": {
+        "term": "mashed potatoes",
+        "geo": "NL",
+        "source": "Google Trends",
+        "asOf": "2026-11-22",
+        "start": "2025-11-30",
+        "weeks": [
+          56,
+          63,
+          44,
+          94,
+          49,
+          35,
+          45,
+          24,
+          41,
+          35,
+          53,
+          35,
+          51,
+          28,
+          44,
+          54,
+          31,
+          45,
+          33,
+          27,
+          29,
+          31,
+          41,
+          43,
+          22,
+          29,
+          35,
+          34,
+          62,
+          37,
+          38,
+          53,
+          30,
+          51,
+          36,
+          34,
+          31,
+          37,
+          48,
+          46,
+          52,
+          41,
+          31,
+          26,
+          39,
+          51,
+          32,
+          58,
+          41,
+          46,
+          61,
+          70
+        ],
+        "prev": [
+          28,
+          76,
+          66,
+          92,
+          47,
+          37,
+          30,
+          34,
+          35,
+          25,
+          32,
+          80,
+          29,
+          36,
+          0,
+          33,
+          0,
+          23,
+          30,
+          24,
+          26,
+          26,
+          38,
+          24,
+          24,
+          22,
+          0,
+          0,
+          24,
+          25,
+          31,
+          0,
+          27,
+          27,
+          38,
+          32,
+          0,
+          29,
+          26,
+          46,
+          43,
+          0,
+          0,
+          42,
+          39,
+          39,
+          33,
+          33,
+          43,
+          26,
+          52,
+          100
+        ],
+        "label": "Seizoen",
+        "text": "Elk najaar terug: nu anderhalf keer zo vaak gezocht als in het voorjaar.",
+        "yoy": 0.99,
+        "vsLow": 1.7,
+        "network": {
+          "sources": 22,
+          "days": 30,
+          "terms": [
+            "mashed potatoes",
+            "potato pockets"
+          ],
+          "posts": [
+            {
+              "name": "Food52",
+              "title": "If you’re looking to upgrade your usual mashed potatoes this Thanksgiving, try chefmiacastro’s pommes purée.",
+              "url": "https://www.instagram.com/reel/DgA1B8fDpmh/",
+              "date": "2026-11-21"
+            },
+            {
+              "name": "Serious Eats",
+              "title": "9 Easy Thanksgiving Sides That Free Up Your Oven for the Turkey, Including Crispy Roast Potatoes, Fluffy Mashed Potatoes, and More",
+              "url": "https://www.seriouseats.com/no-oven-sides-thanksgiving-recipes-12260840",
+              "date": "2026-11-18"
+            },
+            {
+              "name": "Bon Appétit",
+              "title": "After a few bites of stuffing, mashed potatoes, and gravy, you’re going to want this salad.",
+              "url": "https://www.instagram.com/p/Df22lc7kzRH/",
+              "date": "2026-11-17"
+            },
+            {
+              "name": "Molly Baz",
+              "title": "and just like that our turkey turned to chicken, our mashed potatoes to pommes au beurre, our pecan pie became a maple pecan tart, and our s",
+              "url": "https://www.instagram.com/reel/DfneMyMSUqe/",
+              "date": "2026-11-11"
+            },
+            {
+              "name": "The Kitchn",
+              "title": "The only thing better than regular mashed potatoes ...",
+              "url": "https://www.instagram.com/reel/DfXdtdsuuQZ/",
+              "date": "2026-11-05"
+            },
+            {
+              "name": "Food & Wine",
+              "title": "5 Clever Ways to Cook With Leftover Mashed Potatoes",
+              "url": "https://www.foodandwine.com/leftover-mashed-potatoes-ideas-12275199",
+              "date": "2026-11-27"
+            }
+          ],
+          "of": 174
+        }
+      },
+      "igTrend": {
+        "name": "Kookmutsjes",
+        "source": "kookmutsjes",
+        "url": "https://www.instagram.com/reel/DfXMRsUtV7n/",
+        "date": "2026-11-05",
+        "title": "• POTATO POCKETS WITH BEEF •",
+        "engagement": 909707,
+        "normal": 9286,
+        "ratio": 98.0,
+        "age": 30,
+        "kind": "groeit",
+        "growth": 100839,
+        "growthRatio": 10.9,
+        "extra": 100839,
+        "series": {
+          "values": [
+            5084,
+            11436,
+            7020,
+            8531,
+            18189,
+            8819,
+            63248,
+            9971,
+            3729,
+            6608,
+            300110,
+            40502,
+            156198,
+            13618,
+            349279,
+            15559,
+            8146,
+            9149,
+            11660,
+            10398,
+            117058,
+            6556,
+            909707,
+            21566,
+            11140,
+            10170,
+            20436,
+            4212,
+            6187,
+            23873
+          ],
+          "at": 22
+        }
+      },
+      "photoGamma": 0.88,
+      "photoSet": [
+        {
+          "w": 300,
+          "url": "https://kookmutsjes.com/wp-content/uploads/2026/11/aardappel-gehaktbroodjes-300x208.jpg"
+        },
+        {
+          "w": 768,
+          "url": "https://kookmutsjes.com/wp-content/uploads/2026/11/gevulde-aardappel-gehaktbroodjes-768x768.jpg"
+        },
+        {
+          "w": 1024,
+          "url": "https://kookmutsjes.com/wp-content/uploads/2026/11/gevulde-aardappel-gehaktbroodjes-1024x1024.jpg"
+        },
+        {
+          "w": 1536,
+          "url": "https://kookmutsjes.com/wp-content/uploads/2026/11/aardappel-gehaktbroodjes-1536x1066.jpg"
+        },
+        {
+          "w": 1812,
+          "url": "https://kookmutsjes.com/wp-content/uploads/2026/11/aardappel-gehaktbroodjes.jpg"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://kookmutsjes.com/wp-content/uploads/2026/11/aardappel-gehaktbroodjes-bakken.jpg",
+          "w": 1260,
+          "h": 1260,
+          "thumb": "https://kookmutsjes.com/wp-content/uploads/2026/11/aardappel-gehaktbroodjes-bakken-150x150.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "yang-chun-noedelsoep",
+      "title": "Yang chun-noedelsoep",
+      "dek": "De 'gewone' noedelsoep uit Shanghai: een scheut sojasaus, een lepel reuzel en lente-ui in de kom, hete bouillon erover en dunne noedels erin. In een kwartier klaar en veel voller van smaak dan je verwacht.",
+      "category": "Soep",
+      "minutes": 15,
+      "servings": 4,
+      "tags": [
+        "Aziatisch",
+        "Kindvriendelijk",
+        "Weinig werk"
+      ],
+      "tint": "sky",
+      "glyph": "麺",
+      "native": "",
+      "roman": "",
+      "trend": {
+        "source": "Instagram",
+        "text": "Een snelle soep voor koude doordeweekse avonden."
+      },
+      "signal": {
+        "source": "The Woks of Life",
+        "text": "The Woks of Life zette deze soep op 1 december op Instagram; de reel haalde ruim 67.000 likes en reacties, bijna 54 keer zoveel als normaal voor het account. Het recept staat met hoeveelheden op hun eigen site."
+      },
+      "source": "the-woks-of-life",
+      "trendTerms": [
+        "yang chun noodles",
+        "noodle soup"
+      ],
+      "signals": [
+        {
+          "source": "Instagram",
+          "metric": "likes",
+          "value": 67452,
+          "unit": "likes+reacties",
+          "period": "2026-12-01 t/m 2026-12-05",
+          "geo": "world",
+          "url": "https://www.instagram.com/reel/DgbJji3hsUb/",
+          "note": "53,6× het normale bereik van het account"
+        }
+      ],
+      "links": [
+        {
+          "label": "The Woks of Life op Instagram · Yang Chun Noodle Soup",
+          "url": "https://www.instagram.com/reel/DgbJji3hsUb/"
+        },
+        {
+          "label": "The Woks of Life · Yang Chun Noodle Soup",
+          "url": "https://thewoksoflife.com/yang-chun-noodle-soup/"
+        }
+      ],
+      "instagram": "https://www.instagram.com/reel/DgbJji3hsUb/",
+      "photo": "https://thewoksoflife.com/wp-content/uploads/2018/07/yang-chun-noodles-4.jpg",
+      "photoCredit": {
+        "label": "The Woks of Life",
+        "url": "https://thewoksoflife.com/yang-chun-noodle-soup/"
+      },
+      "ingredients": [
+        {
+          "qty": 320,
+          "unit": "g",
+          "item": "dunne tarwenoedels (droog), of 4 porties verse"
+        },
+        {
+          "qty": 2400,
+          "unit": "ml",
+          "item": "kippenbouillon, liefst zelfgetrokken"
+        },
+        {
+          "qty": 60,
+          "unit": "g",
+          "item": "reuzel (of 4 eetlepels sesamolie of neutrale olie)",
+          "group": "Per kom verdelen"
+        },
+        {
+          "qty": 120,
+          "unit": "ml",
+          "item": "lichte sojasaus",
+          "group": "Per kom verdelen"
+        },
+        {
+          "qty": 5,
+          "unit": "ml",
+          "item": "donkere sojasaus",
+          "group": "Per kom verdelen"
+        },
+        {
+          "qty": 4,
+          "unit": "g",
+          "item": "suiker",
+          "group": "Per kom verdelen"
+        },
+        {
+          "qty": 4,
+          "unit": "",
+          "item": "lente-uien, heel fijn gesneden",
+          "group": "Per kom verdelen"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "zout naar smaak"
+        }
+      ],
+      "mise": [
+        "Lente-ui heel fijn snijden",
+        "4 diepe kommen klaarzetten",
+        "Grote pan water voor de noedels opzetten"
+      ],
+      "steps": [
+        "Kook de noedels volgens de verpakking.",
+        "Breng intussen de bouillon aan de kook.",
+        "Verdeel de reuzel, lichte en donkere sojasaus en de suiker over de kommen. Schenk in elke kom ongeveer 600 ml hete bouillon en roer tot de reuzel gesmolten is.",
+        "Giet de noedels af en verdeel ze over de kommen. Strooi de lente-ui erover, proef en breng op smaak met zout. Meteen opeten."
+      ],
+      "tip": "Kinderen kunnen de sauzen afmeten en de lente-ui erover strooien. Geef ze de helft van de lichte sojasaus en vul aan met bouillon. Lekker met een schaaltje radijs in pekel (de Fermentatie van de week) ernaast.",
+      "spark": {
+        "term": "noodle soup",
+        "geo": "NL",
+        "source": "Google Trends",
+        "asOf": "2026-11-22",
+        "start": "2025-11-30",
+        "weeks": [
+          38,
+          49,
+          33,
+          25,
+          46,
+          25,
+          25,
+          33,
+          39,
+          61,
+          100,
+          100,
+          89,
+          14,
+          46,
+          22,
+          26,
+          17,
+          33,
+          22,
+          27,
+          22,
+          29,
+          31,
+          22,
+          36,
+          18,
+          34,
+          32,
+          29,
+          21,
+          20,
+          17,
+          28,
+          27,
+          44,
+          46,
+          34,
+          32,
+          66,
+          74,
+          73,
+          53,
+          42,
+          34,
+          26,
+          37,
+          56,
+          38,
+          28,
+          23,
+          27
+        ],
+        "prev": [
+          20,
+          35,
+          18,
+          30,
+          34,
+          30,
+          37,
+          32,
+          30,
+          32,
+          28,
+          23,
+          24,
+          23,
+          15,
+          25,
+          23,
+          14,
+          22,
+          22,
+          15,
+          17,
+          20,
+          25,
+          14,
+          23,
+          17,
+          26,
+          15,
+          26,
+          20,
+          26,
+          18,
+          28,
+          17,
+          16,
+          25,
+          35,
+          36,
+          18,
+          22,
+          27,
+          33,
+          36,
+          17,
+          28,
+          38,
+          26,
+          41,
+          30,
+          38,
+          17
+        ],
+        "label": "Stabiel",
+        "text": "Even vaak gezocht als vorig jaar.",
+        "yoy": 0.92,
+        "vsLow": 1.2,
+        "network": {
+          "sources": 10,
+          "days": 30,
+          "terms": [
+            "yang chun noodles",
+            "noodle soup"
+          ],
+          "posts": [
+            {
+              "name": "Oh Snap! Let's Eat",
+              "title": "Taiwanese Beef Noodle Soup (紅燒牛肉麵)!",
+              "url": "https://www.instagram.com/reel/DgiA9AAOAs8/",
+              "date": "2026-12-04"
+            },
+            {
+              "name": "The Woks of Life",
+              "title": "While Yang Chun Noodle Soup translates to “Plain” Noodle Soup—it’s anything but!",
+              "url": "https://www.instagram.com/reel/DgbJji3hsUb/",
+              "date": "2026-12-01"
+            },
+            {
+              "name": "The Foodie Takes Flight",
+              "title": "4 noodle soup recipes to try :) Comment “RECIPES” to get these all sent to you!",
+              "url": "https://www.instagram.com/reel/DfzlkmIS3l_/",
+              "date": "2026-11-16"
+            },
+            {
+              "name": "The Recipe Critic",
+              "title": "Asian Chicken Noodle Soup",
+              "url": "https://therecipecritic.com/asian-chicken-noodle-soup/",
+              "date": "2026-12-03"
+            },
+            {
+              "name": "Salt & Lavender",
+              "title": "Chickpea Noodle Soup",
+              "url": "https://www.saltandlavender.com/chickpea-noodle-soup/",
+              "date": "2026-12-01"
+            },
+            {
+              "name": "Gimme Some Oven",
+              "title": "Creamy Chicken Noodle Soup",
+              "url": "https://www.gimmesomeoven.com/creamy-chicken-noodle-soup/",
+              "date": "2026-12-01"
+            }
+          ],
+          "of": 174
+        }
+      },
+      "igTrend": {
+        "name": "The Woks of Life",
+        "source": "the-woks-of-life",
+        "url": "https://www.instagram.com/reel/DgbJji3hsUb/",
+        "date": "2026-12-01",
+        "title": "While Yang Chun Noodle Soup translates to “Plain” Noodle Soup—it’s anything but!",
+        "engagement": 67452,
+        "normal": 1259,
+        "ratio": 53.6,
+        "age": 4,
+        "kind": "uitschieter",
+        "extra": 66193,
+        "series": {
+          "values": [
+            646,
+            1412,
+            445,
+            535,
+            502,
+            3075,
+            1752,
+            1548,
+            1135,
+            1885,
+            480,
+            803,
+            806,
+            1008,
+            2794,
+            770,
+            768,
+            657,
+            6625,
+            825,
+            428,
+            1335,
+            583,
+            748,
+            411,
+            226,
+            813,
+            127,
+            67452,
+            500
+          ],
+          "at": 28
+        }
+      },
+      "photoGamma": 0.36,
+      "photoSet": [
+        {
+          "w": 1208,
+          "url": "https://thewoksoflife.com/wp-content/uploads/2018/07/yang-chun-noodles-4-1208x1536.jpg"
+        },
+        {
+          "w": 1610,
+          "url": "https://thewoksoflife.com/wp-content/uploads/2018/07/yang-chun-noodles-4-1610x2048.jpg"
+        },
+        {
+          "w": 1800,
+          "url": "https://thewoksoflife.com/wp-content/uploads/2018/07/yang-chun-noodles-4.jpg"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://thewoksoflife.com/wp-content/uploads/2018/07/yang-chun-noodles-7.jpg",
+          "w": 4000,
+          "h": 5813,
+          "thumb": "https://thewoksoflife.com/wp-content/uploads/2018/07/yang-chun-noodles-7-150x150.jpg"
+        }
+      ]
     },
     {
       "slug": "ragu-gerookte-aubergine-walnoot",
@@ -145,45 +847,139 @@
       "category": "Hoofdgerecht",
       "minutes": 90,
       "servings": 6,
-      "tags": ["Vegan", "Kindvriendelijk", "Vriest goed in"],
+      "tags": [
+        "Vegan",
+        "Kindvriendelijk",
+        "Vriest goed in"
+      ],
       "tint": "sage",
       "glyph": "茄",
       "native": "",
       "roman": "",
-      "trend": { "source": "Instagram", "text": "Een winterse vegan pastasaus die nu veel bewaard wordt." },
+      "trend": {
+        "source": "Instagram",
+        "text": "Een winterse vegan pastasaus die nu veel bewaard wordt."
+      },
       "signal": {
         "source": "Rachel Ama",
         "text": "Rachel Ama zette deze ragù op 19 november op Instagram als 'winter dinner' van de week; de reel haalde ruim 27.000 likes en reacties, ruim 6 keer zoveel als normaal voor haar account. Het recept staat gratis op haar eigen site."
       },
       "source": "rachel-ama",
-      "trendTerms": ["aubergine ragu", "vegan ragu"],
+      "trendTerms": [
+        "aubergine ragu",
+        "vegan ragu"
+      ],
       "signals": [
-        { "source": "Instagram", "metric": "likes", "value": 27120, "unit": "likes+reacties", "period": "2026-11-19 t/m 2026-12-05", "geo": "world", "url": "https://www.instagram.com/reel/Df7svccO79s/", "note": "6,1× het normale bereik van het account" }
+        {
+          "source": "Instagram",
+          "metric": "likes",
+          "value": 27120,
+          "unit": "likes+reacties",
+          "period": "2026-11-19 t/m 2026-12-05",
+          "geo": "world",
+          "url": "https://www.instagram.com/reel/Df7svccO79s/",
+          "note": "6,1× het normale bereik van het account"
+        }
       ],
       "links": [
-        { "label": "Rachel Ama op Instagram · Smoked aubergine & walnut ragu", "url": "https://www.instagram.com/reel/Df7svccO79s/" },
-        { "label": "Rachel Ama · Smoked Aubergine & Walnut Ragu", "url": "https://www.rachelama.com/recipes/smoked-aubergine-amp-walnut-ragu" }
+        {
+          "label": "Rachel Ama op Instagram · Smoked aubergine & walnut ragu",
+          "url": "https://www.instagram.com/reel/Df7svccO79s/"
+        },
+        {
+          "label": "Rachel Ama · Smoked Aubergine & Walnut Ragu",
+          "url": "https://www.rachelama.com/recipes/smoked-aubergine-amp-walnut-ragu"
+        }
       ],
       "instagram": "https://www.instagram.com/reel/Df7svccO79s/",
       "photo": "https://images.squarespace-cdn.com/content/v1/6346af25a3e69a657197af28/d7e2eec3-40e2-480f-a48a-9e13f9fdf6a7/IMG_3786.jpg",
-      "photoCredit": { "label": "Rachel Ama", "url": "https://www.rachelama.com/recipes/smoked-aubergine-amp-walnut-ragu" },
+      "photoCredit": {
+        "label": "Rachel Ama",
+        "url": "https://www.rachelama.com/recipes/smoked-aubergine-amp-walnut-ragu"
+      },
       "ingredients": [
-        { "qty": 50, "unit": "g", "item": "walnoten (een flinke handvol), een nacht geweekt" },
-        { "qty": 1, "unit": "", "item": "grote aubergine" },
-        { "qty": 1, "unit": "", "item": "grote winterpeen, in kleine blokjes" },
-        { "qty": 1, "unit": "", "item": "ui, in kleine blokjes" },
-        { "qty": 1, "unit": "", "item": "stengel bleekselderij, in kleine blokjes" },
-        { "qty": 4, "unit": "", "item": "tenen knoflook, fijngehakt" },
-        { "qty": 2, "unit": "", "item": "laurierblaadjes" },
-        { "qty": 40, "unit": "g", "item": "tomatenpuree (2 volle eetlepels)" },
-        { "qty": 200, "unit": "ml", "item": "vegan rode wijn" },
-        { "qty": 800, "unit": "g", "item": "passata" },
-        { "qty": 50, "unit": "g", "item": "gedroogde (beluga)linzen" },
-        { "qty": 400, "unit": "ml", "item": "groentebouillon" },
-        { "qty": 15, "unit": "g", "item": "bruine miso (of 1 eetlepel sojasaus)" },
-        { "qty": 45, "unit": "ml", "item": "olijfolie, plus extra om te serveren" },
-        { "qty": 500, "unit": "g", "item": "pasta", "group": "Erbij" },
-        { "qty": null, "unit": "", "item": "zout, zwarte peper, verse kruiden en edelgistvlokken", "group": "Erbij" }
+        {
+          "qty": 50,
+          "unit": "g",
+          "item": "walnoten (een flinke handvol), een nacht geweekt"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "grote aubergine"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "grote winterpeen, in kleine blokjes"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "ui, in kleine blokjes"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "stengel bleekselderij, in kleine blokjes"
+        },
+        {
+          "qty": 4,
+          "unit": "",
+          "item": "tenen knoflook, fijngehakt"
+        },
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "laurierblaadjes"
+        },
+        {
+          "qty": 40,
+          "unit": "g",
+          "item": "tomatenpuree (2 volle eetlepels)"
+        },
+        {
+          "qty": 200,
+          "unit": "ml",
+          "item": "vegan rode wijn"
+        },
+        {
+          "qty": 800,
+          "unit": "g",
+          "item": "passata"
+        },
+        {
+          "qty": 50,
+          "unit": "g",
+          "item": "gedroogde (beluga)linzen"
+        },
+        {
+          "qty": 400,
+          "unit": "ml",
+          "item": "groentebouillon"
+        },
+        {
+          "qty": 15,
+          "unit": "g",
+          "item": "bruine miso (of 1 eetlepel sojasaus)"
+        },
+        {
+          "qty": 45,
+          "unit": "ml",
+          "item": "olijfolie, plus extra om te serveren"
+        },
+        {
+          "qty": 500,
+          "unit": "g",
+          "item": "pasta",
+          "group": "Erbij"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "zout, zwarte peper, verse kruiden en edelgistvlokken",
+          "group": "Erbij"
+        }
       ],
       "mise": [
         "Walnoten de avond ervoor in water zetten",
@@ -199,7 +995,58 @@
         "Voeg linzen, miso en bouillon toe. Laat met een deksel 20 à 40 minuten zacht pruttelen tot de linzen gaar zijn; roer af en toe.",
         "Kook intussen de pasta. Schep de ragù erover en maak af met kruiden, een scheut olijfolie en edelgistvlokken."
       ],
-      "tip": "Kinderen kunnen de walnoten in de blender doen, groente afwegen en de kaasvlokken erover strooien. Voor kinderen vervang je de wijn door extra groentebouillon met een theelepel balsamicoazijn. Wat over is, vriest goed in."
+      "tip": "Kinderen kunnen de walnoten in de blender doen, groente afwegen en de kaasvlokken erover strooien. Voor kinderen vervang je de wijn door extra groentebouillon met een theelepel balsamicoazijn. Wat over is, vriest goed in.",
+      "igTrend": {
+        "name": "Rachel Ama",
+        "source": "rachel-ama",
+        "url": "https://www.instagram.com/reel/Df7svccO79s/",
+        "date": "2026-11-19",
+        "title": "this week’s winter dinner, smoked aubergine & walnut ragu 🔥",
+        "engagement": 27120,
+        "normal": 4423,
+        "ratio": 6.1,
+        "age": 16,
+        "kind": "uitschieter",
+        "growth": 4622,
+        "growthRatio": 1.0,
+        "extra": 22697,
+        "series": {
+          "values": [
+            4540,
+            3511,
+            24910,
+            13993,
+            16328,
+            3141,
+            19730,
+            2318,
+            3236,
+            1599,
+            2248,
+            42,
+            3334,
+            7583,
+            4825,
+            2116,
+            3201,
+            1234,
+            3269,
+            6562,
+            5558,
+            5180,
+            26157,
+            2364,
+            10474,
+            2091,
+            27120,
+            934,
+            2475,
+            6432
+          ],
+          "at": 26
+        }
+      },
+      "photoGamma": 0.37
     },
     {
       "slug": "kimchi-macaroni-uit-de-oven",
@@ -208,41 +1055,130 @@
       "category": "Hoofdgerecht",
       "minutes": 90,
       "servings": 8,
-      "tags": ["Aziatisch", "Seizoen", "Kindvriendelijk"],
+      "tags": [
+        "Aziatisch",
+        "Seizoen",
+        "Kindvriendelijk"
+      ],
       "tint": "persimmon",
       "glyph": "辛",
       "native": "",
       "roman": "",
-      "trend": { "source": "Koks", "text": "Macaroni met kaas hoort bij december; deze is Koreaans." },
+      "trend": {
+        "source": "Koks",
+        "text": "Macaroni met kaas hoort bij december; deze is Koreaans."
+      },
       "signal": {
         "source": "Proef-netwerk",
         "text": "Mac and cheese werd de afgelopen 30 dagen door 19 koks uit ons netwerk genoemd, tegen 3,5 in de periode ervoor, en Google meet het in Nederland als seizoenspiek. Deze versie met kimchi en gochujang komt van Andy Cooks."
       },
       "source": "andy-cooks",
-      "trendTerms": ["mac and cheese", "kimchi mac and cheese"],
+      "trendTerms": [
+        "mac and cheese",
+        "kimchi mac and cheese"
+      ],
       "signals": [
-        { "source": "Proef-netwerk", "metric": "listed", "value": 19, "unit": "koks", "period": "laatste 30 dagen", "geo": "world", "url": "https://www.saveur.com/sponsored-post/chashornli-mac-and-cheese-appenzeller/", "note": "mac and cheese: 19 koks (3,5 ervoor), Google: Seizoen in NL" }
+        {
+          "source": "Proef-netwerk",
+          "metric": "listed",
+          "value": 19,
+          "unit": "koks",
+          "period": "laatste 30 dagen",
+          "geo": "world",
+          "url": "https://www.saveur.com/sponsored-post/chashornli-mac-and-cheese-appenzeller/",
+          "note": "mac and cheese: 19 koks (3,5 ervoor), Google: Seizoen in NL"
+        }
       ],
       "links": [
-        { "label": "Andy Cooks · Kimchi Mac and Cheese", "url": "https://www.andy-cooks.com/blogs/recipes/kimchi-mac-and-cheese" },
-        { "label": "Saveur · Chäshörnli (Mac and Cheese) With Appenzeller", "url": "https://www.saveur.com/sponsored-post/chashornli-mac-and-cheese-appenzeller/" }
+        {
+          "label": "Andy Cooks · Kimchi Mac and Cheese",
+          "url": "https://www.andy-cooks.com/blogs/recipes/kimchi-mac-and-cheese"
+        },
+        {
+          "label": "Saveur · Chäshörnli (Mac and Cheese) With Appenzeller",
+          "url": "https://www.saveur.com/sponsored-post/chashornli-mac-and-cheese-appenzeller/"
+        }
       ],
       "photo": "https://cdn.shopify.com/s/files/1/0725/3911/1726/files/260420_Kimchi_Mac_and_Cheese-043.jpg?v=1778651523",
-      "photoCredit": { "label": "Andy Cooks", "url": "https://www.andy-cooks.com/blogs/recipes/kimchi-mac-and-cheese" },
-      "video": { "platform": "youtube", "id": "XDOqB4aheZ4", "url": "https://www.youtube.com/watch?v=XDOqB4aheZ4" },
+      "photoCredit": {
+        "label": "Andy Cooks",
+        "url": "https://www.andy-cooks.com/blogs/recipes/kimchi-mac-and-cheese"
+      },
+      "video": {
+        "platform": "youtube",
+        "id": "XDOqB4aheZ4",
+        "url": "https://www.youtube.com/watch?v=XDOqB4aheZ4"
+      },
       "ingredients": [
-        { "qty": 500, "unit": "g", "item": "macaroni" },
-        { "qty": 400, "unit": "g", "item": "kimchi, uitgelekt en fijngehakt" },
-        { "qty": 200, "unit": "ml", "item": "kimchivocht (uit de pot)" },
-        { "qty": 120, "unit": "g", "item": "ongezouten boter", "group": "Kaassaus" },
-        { "qty": 70, "unit": "g", "item": "bloem", "group": "Kaassaus" },
-        { "qty": 800, "unit": "ml", "item": "melk", "group": "Kaassaus" },
-        { "qty": 200, "unit": "g", "item": "belegen cheddar, geraspt", "group": "Kaassaus" },
-        { "qty": 350, "unit": "g", "item": "mozzarella, geraspt", "group": "Kaassaus" },
-        { "qty": 7, "unit": "g", "item": "gochugaru (Koreaans chilipoeder, 1 eetlepel)", "group": "Kaassaus" },
-        { "qty": 20, "unit": "g", "item": "gochujang (1 eetlepel)", "group": "Kaassaus" },
-        { "qty": null, "unit": "", "item": "zout en witte peper", "group": "Kaassaus" },
-        { "qty": 60, "unit": "g", "item": "panko", "group": "Bovenop" }
+        {
+          "qty": 500,
+          "unit": "g",
+          "item": "macaroni"
+        },
+        {
+          "qty": 400,
+          "unit": "g",
+          "item": "kimchi, uitgelekt en fijngehakt"
+        },
+        {
+          "qty": 200,
+          "unit": "ml",
+          "item": "kimchivocht (uit de pot)"
+        },
+        {
+          "qty": 120,
+          "unit": "g",
+          "item": "ongezouten boter",
+          "group": "Kaassaus"
+        },
+        {
+          "qty": 70,
+          "unit": "g",
+          "item": "bloem",
+          "group": "Kaassaus"
+        },
+        {
+          "qty": 800,
+          "unit": "ml",
+          "item": "melk",
+          "group": "Kaassaus"
+        },
+        {
+          "qty": 200,
+          "unit": "g",
+          "item": "belegen cheddar, geraspt",
+          "group": "Kaassaus"
+        },
+        {
+          "qty": 350,
+          "unit": "g",
+          "item": "mozzarella, geraspt",
+          "group": "Kaassaus"
+        },
+        {
+          "qty": 7,
+          "unit": "g",
+          "item": "gochugaru (Koreaans chilipoeder, 1 eetlepel)",
+          "group": "Kaassaus"
+        },
+        {
+          "qty": 20,
+          "unit": "g",
+          "item": "gochujang (1 eetlepel)",
+          "group": "Kaassaus"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "zout en witte peper",
+          "group": "Kaassaus"
+        },
+        {
+          "qty": 60,
+          "unit": "g",
+          "item": "panko",
+          "group": "Bovenop"
+        }
       ],
       "mise": [
         "Oven op 180 °C; ovenschaal klaar",
@@ -258,7 +1194,174 @@
         "Meng de macaroni met de gehakte kimchi en schep de kaassaus erdoor.",
         "Doe alles in de ovenschaal, strooi de rest van de kaas en de panko erover en bak 30 à 35 minuten tot het goudbruin is en bubbelt. Laat 8 à 10 minuten rusten voor je opschept."
       ],
-      "tip": "Kinderen kunnen kaas raspen en de panko erover strooien. Laat voor hen de gochugaru weg en neem de helft van de gochujang; jonge, milde kimchi is minder pittig. Wie de mak-kimchi uit Nº 01 nog heeft staan, kan die hier mooi opmaken."
+      "tip": "Kinderen kunnen kaas raspen en de panko erover strooien. Laat voor hen de gochugaru weg en neem de helft van de gochujang; jonge, milde kimchi is minder pittig. Wie de mak-kimchi uit Nº 01 nog heeft staan, kan die hier mooi opmaken.",
+      "spark": {
+        "term": "mac and cheese",
+        "geo": "NL",
+        "source": "Google Trends",
+        "asOf": "2026-11-22",
+        "start": "2025-11-30",
+        "weeks": [
+          84,
+          56,
+          64,
+          60,
+          52,
+          61,
+          53,
+          55,
+          58,
+          44,
+          51,
+          51,
+          47,
+          52,
+          51,
+          46,
+          47,
+          54,
+          42,
+          47,
+          48,
+          42,
+          43,
+          59,
+          40,
+          33,
+          43,
+          51,
+          53,
+          54,
+          48,
+          57,
+          39,
+          47,
+          47,
+          50,
+          38,
+          40,
+          51,
+          68,
+          64,
+          56,
+          65,
+          47,
+          52,
+          60,
+          55,
+          65,
+          69,
+          59,
+          57,
+          83
+        ],
+        "prev": [
+          57,
+          69,
+          62,
+          81,
+          62,
+          73,
+          87,
+          80,
+          63,
+          79,
+          68,
+          56,
+          55,
+          68,
+          51,
+          57,
+          53,
+          40,
+          37,
+          54,
+          25,
+          33,
+          50,
+          43,
+          37,
+          49,
+          38,
+          38,
+          36,
+          36,
+          39,
+          38,
+          44,
+          33,
+          45,
+          37,
+          28,
+          37,
+          41,
+          42,
+          55,
+          40,
+          63,
+          49,
+          57,
+          58,
+          40,
+          58,
+          53,
+          61,
+          70,
+          75
+        ],
+        "label": "Seizoen",
+        "text": "Elk najaar terug: nu anderhalf keer zo vaak gezocht als in het voorjaar.",
+        "yoy": 1.03,
+        "vsLow": 1.5,
+        "network": {
+          "sources": 19,
+          "days": 30,
+          "terms": [
+            "mac and cheese",
+            "kimchi mac and cheese"
+          ],
+          "posts": [
+            {
+              "name": "Just One Cookbook",
+              "title": "Japanese-Style Mac and Cheese for Your Thanksgiving Table!",
+              "url": "https://www.instagram.com/reel/DgEC0CZB2oU/",
+              "date": "2026-11-23"
+            },
+            {
+              "name": "I Am A Food Blog",
+              "title": "Tini’s Mac and Cheese Recipe",
+              "url": "https://iamafoodblog.com/tinis-mac-and-cheese/",
+              "date": "2026-11-19"
+            },
+            {
+              "name": "Sohla El-Waylly",
+              "title": "Have the best of Thanksgiving in one casserole with this Stuffing-Topped Jarlsberg® Mac and Cheese.",
+              "url": "https://www.instagram.com/reel/Df14X6rxtPD/",
+              "date": "2026-11-17"
+            },
+            {
+              "name": "Serious Eats",
+              "title": "3-Ingredient Stovetop Mac and Cheese Recipe",
+              "url": "https://www.seriouseats.com/ingredient-stovetop-mac-and-cheese-recipe",
+              "date": "2026-11-08"
+            },
+            {
+              "name": "Simply Recipes",
+              "title": "Easy Chicken Mac and Cheese",
+              "url": "https://www.simplyrecipes.com/recipes/easy_chicken_mac_and_cheese/",
+              "date": "2026-11-27"
+            },
+            {
+              "name": "Amy Bakes Bread",
+              "title": "Making mac and cheese for the holidays?!",
+              "url": "https://www.instagram.com/reel/DgJfhy_BuSC/",
+              "date": "2026-11-25"
+            }
+          ],
+          "of": 174
+        }
+      },
+      "photoGamma": 0.35
     },
     {
       "slug": "kerstkoekjes-met-swirl",
@@ -268,41 +1371,122 @@
       "minutes": 120,
       "servings": 20,
       "servingsLabel": "koekjes",
-      "tags": ["Kindvriendelijk", "Feestdagen"],
+      "tags": [
+        "Kindvriendelijk",
+        "Feestdagen"
+      ],
       "tint": "blush",
       "glyph": "渦",
       "native": "",
       "roman": "",
-      "trend": { "source": "Instagram", "text": "Koekjes voor in de kerstdoos, nu het december is." },
+      "trend": {
+        "source": "Instagram",
+        "text": "Koekjes voor in de kerstdoos, nu het december is."
+      },
       "signal": {
         "source": "Chelsweets",
         "text": "Chelsweets begon op 1 december een reeks koekjes voor de kerstdoos met deze swirl-koekjes; de reel haalde bijna 51.000 likes en reacties, ruim 6 keer zoveel als normaal voor het account. Christmas cookies is een seizoensstijger bij de koks die we volgen."
       },
       "source": "chelsweets",
-      "trendTerms": ["christmas cookies", "pinwheel cookies"],
+      "trendTerms": [
+        "christmas cookies",
+        "pinwheel cookies"
+      ],
       "signals": [
-        { "source": "Instagram", "metric": "likes", "value": 50791, "unit": "likes+reacties", "period": "2026-12-01 t/m 2026-12-05", "geo": "world", "url": "https://www.instagram.com/reel/DgaEUYavDSm/", "note": "6,1× het normale bereik van het account" },
-        { "source": "Proef-netwerk", "metric": "listed", "value": 12, "unit": "koks", "period": "laatste 30 dagen", "geo": "world", "url": "https://bromabakery.com/loaded-christmas-cookies/", "note": "christmas cookies: 12 koks (0,5 ervoor), Google: Seizoen wereldwijd" }
+        {
+          "source": "Instagram",
+          "metric": "likes",
+          "value": 50791,
+          "unit": "likes+reacties",
+          "period": "2026-12-01 t/m 2026-12-05",
+          "geo": "world",
+          "url": "https://www.instagram.com/reel/DgaEUYavDSm/",
+          "note": "6,1× het normale bereik van het account"
+        },
+        {
+          "source": "Proef-netwerk",
+          "metric": "listed",
+          "value": 12,
+          "unit": "koks",
+          "period": "laatste 30 dagen",
+          "geo": "world",
+          "url": "https://bromabakery.com/loaded-christmas-cookies/",
+          "note": "christmas cookies: 12 koks (0,5 ervoor), Google: Seizoen wereldwijd"
+        }
       ],
       "links": [
-        { "label": "Chelsweets op Instagram · Swirled Christmas cookies", "url": "https://www.instagram.com/reel/DgaEUYavDSm/" },
-        { "label": "Chelsweets · Swirled Christmas Cookies", "url": "https://chelsweets.com/swirled-christmas-cookies/" }
+        {
+          "label": "Chelsweets op Instagram · Swirled Christmas cookies",
+          "url": "https://www.instagram.com/reel/DgaEUYavDSm/"
+        },
+        {
+          "label": "Chelsweets · Swirled Christmas Cookies",
+          "url": "https://chelsweets.com/swirled-christmas-cookies/"
+        }
       ],
       "instagram": "https://www.instagram.com/reel/DgaEUYavDSm/",
       "photo": "https://chelsweets.com/wp-content/uploads/2024/12/6O4A5306-2.jpg",
-      "photoCredit": { "label": "Chelsweets", "url": "https://chelsweets.com/swirled-christmas-cookies/" },
+      "photoCredit": {
+        "label": "Chelsweets",
+        "url": "https://chelsweets.com/swirled-christmas-cookies/"
+      },
       "ingredients": [
-        { "qty": 226, "unit": "g", "item": "ongezouten boter, op kamertemperatuur" },
-        { "qty": 250, "unit": "g", "item": "kristalsuiker" },
-        { "qty": 1, "unit": "", "item": "groot ei, op kamertemperatuur" },
-        { "qty": 10, "unit": "ml", "item": "amandelaroma" },
-        { "qty": 5, "unit": "ml", "item": "vanille-extract" },
-        { "qty": 390, "unit": "g", "item": "bloem" },
-        { "qty": 3, "unit": "g", "item": "maïzena" },
-        { "qty": 4, "unit": "g", "item": "bakpoeder" },
-        { "qty": 6, "unit": "g", "item": "fijn zout" },
-        { "qty": null, "unit": "", "item": "rode en groene gelkleurstof" },
-        { "qty": 150, "unit": "g", "item": "kerstsprinkels (ca. 1 kopje)", "group": "Afwerking" }
+        {
+          "qty": 226,
+          "unit": "g",
+          "item": "ongezouten boter, op kamertemperatuur"
+        },
+        {
+          "qty": 250,
+          "unit": "g",
+          "item": "kristalsuiker"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "groot ei, op kamertemperatuur"
+        },
+        {
+          "qty": 10,
+          "unit": "ml",
+          "item": "amandelaroma"
+        },
+        {
+          "qty": 5,
+          "unit": "ml",
+          "item": "vanille-extract"
+        },
+        {
+          "qty": 390,
+          "unit": "g",
+          "item": "bloem"
+        },
+        {
+          "qty": 3,
+          "unit": "g",
+          "item": "maïzena"
+        },
+        {
+          "qty": 4,
+          "unit": "g",
+          "item": "bakpoeder"
+        },
+        {
+          "qty": 6,
+          "unit": "g",
+          "item": "fijn zout"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "rode en groene gelkleurstof"
+        },
+        {
+          "qty": 150,
+          "unit": "g",
+          "item": "kerstsprinkels (ca. 1 kopje)",
+          "group": "Afwerking"
+        }
       ],
       "mise": [
         "Boter en ei op kamertemperatuur",
@@ -319,7 +1503,260 @@
         "Rol de stam door de sprinkels tot hij helemaal bedekt is; maak hem iets vochtig als ze niet blijven plakken. Snijd in plakken van 8 mm en leg ze met 5 cm ruimte op de bakplaten. Wordt het deeg zacht, leg het dan 15 minuten in de koelkast.",
         "Bak één plaat tegelijk 12 à 14 minuten en draai hem halverwege. Haal ze eruit als de bovenkant gezet is en de randen nog niet bruin zijn. Laat 15 minuten op de plaat afkoelen en dan op een rooster."
       ],
-      "tip": "Kinderen kunnen het deeg kleuren, de lagen opstapelen en de stam door de sprinkels rollen. In een trommel blijven ze 5 dagen goed; ongebakken deeg kun je een maand invriezen."
+      "tip": "Kinderen kunnen het deeg kleuren, de lagen opstapelen en de stam door de sprinkels rollen. In een trommel blijven ze 5 dagen goed; ongebakken deeg kun je een maand invriezen.",
+      "spark": {
+        "term": "christmas cookies",
+        "geo": "world",
+        "source": "Google Trends",
+        "asOf": "2026-11-22",
+        "start": "2025-11-30",
+        "weeks": [
+          54,
+          73,
+          84,
+          74,
+          8,
+          3,
+          2,
+          2,
+          2,
+          2,
+          7,
+          8,
+          4,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          4,
+          5,
+          4,
+          2,
+          2,
+          2,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          3,
+          2,
+          2,
+          14,
+          2,
+          2,
+          3,
+          3,
+          5,
+          5,
+          4,
+          3,
+          4,
+          7,
+          6,
+          10,
+          14,
+          17,
+          22
+        ],
+        "prev": [
+          52,
+          72,
+          90,
+          64,
+          5,
+          3,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          4,
+          5,
+          7,
+          12,
+          19,
+          23,
+          26
+        ],
+        "label": "Seizoen",
+        "text": "Elk najaar terug: nu zeven keer zo vaak gezocht als in de zomer.",
+        "yoy": 0.79,
+        "vsLow": 7.4,
+        "network": {
+          "sources": 13,
+          "days": 30,
+          "terms": [
+            "christmas cookies",
+            "pinwheel cookies"
+          ],
+          "posts": [
+            {
+              "name": "Broma Bakery",
+              "title": "Loaded Christmas Cookies",
+              "url": "https://bromabakery.com/loaded-christmas-cookies/",
+              "date": "2026-12-04"
+            },
+            {
+              "name": "Teak & Thyme",
+              "title": "MATCHA PINWHEEL COOKIES 💚 soft yet crisp, buttery shortbread cookies with matcha and vanilla dough swirled into one.",
+              "url": "https://www.instagram.com/reel/DgdBrajtM02/",
+              "date": "2026-12-02"
+            },
+            {
+              "name": "Bon Appétit",
+              "title": "89 Christmas Cookies Full of Sparkly Holiday Cheer",
+              "url": "https://www.bonappetit.com/recipes/desserts/slideshow/cookies-cookies-cookies",
+              "date": "2026-12-01"
+            },
+            {
+              "name": "Constellation Inspiration",
+              "title": "✨ 41 days of christmas cookies ✨",
+              "url": "https://www.instagram.com/p/DgTBoB-E_Ig/",
+              "date": "2026-11-28"
+            },
+            {
+              "name": "Baker by Nature",
+              "title": "Christmas M&M Peanut Butter Cookies🎅🎄 Comment ‘cookies’ and I’ll send you this top-rated Christmas cookies recipe!",
+              "url": "https://www.instagram.com/reel/DggbTLAJWbO/",
+              "date": "2026-12-04"
+            },
+            {
+              "name": "Sugar Spun Run",
+              "title": "These Gingerbread Men are the ultimate Christmas cookies!",
+              "url": "https://www.instagram.com/reel/DgaOnaiB4uT/",
+              "date": "2026-12-01"
+            }
+          ],
+          "of": 174
+        }
+      },
+      "igTrend": {
+        "name": "Chelsweets",
+        "source": "chelsweets",
+        "url": "https://www.instagram.com/reel/DgaEUYavDSm/",
+        "date": "2026-12-01",
+        "title": "✨Day 1✨ of my cookies worthy of your Christmas cookie box series!!!!!",
+        "engagement": 50791,
+        "normal": 8326,
+        "ratio": 6.1,
+        "age": 4,
+        "kind": "uitschieter",
+        "extra": 42465,
+        "series": {
+          "values": [
+            31722,
+            8068,
+            2681,
+            5194,
+            11088,
+            15575,
+            8613,
+            3609,
+            19087,
+            16761,
+            8314,
+            3845,
+            5830,
+            21910,
+            5660,
+            10385,
+            40152,
+            4670,
+            13334,
+            10956,
+            38953,
+            2817,
+            29764,
+            14243,
+            9826,
+            4731,
+            50791,
+            4766,
+            2747,
+            3905
+          ],
+          "at": 26
+        }
+      },
+      "photoGamma": 0.6,
+      "photoSet": [
+        {
+          "w": 300,
+          "url": "https://chelsweets.com/wp-content/uploads/2025/04/6O4A5306-2-300x300.jpg"
+        },
+        {
+          "w": 500,
+          "url": "https://chelsweets.com/wp-content/uploads/2025/04/6O4A5306-2-500x500.jpg"
+        },
+        {
+          "w": 728,
+          "url": "https://chelsweets.com/wp-content/uploads/2025/04/6O4A5306-2-728x728.jpg"
+        },
+        {
+          "w": 768,
+          "url": "https://chelsweets.com/wp-content/uploads/2025/04/6O4A5306-2-768x768.jpg"
+        },
+        {
+          "w": 960,
+          "url": "https://chelsweets.com/wp-content/uploads/2025/04/6O4A5306-2-960x960.jpg"
+        },
+        {
+          "w": 1024,
+          "url": "https://chelsweets.com/wp-content/uploads/2025/04/6O4A5306-2-1024x1024.jpg"
+        },
+        {
+          "w": 1080,
+          "url": "https://chelsweets.com/wp-content/uploads/2025/04/6O4A5306-2-1080x1080.jpg"
+        },
+        {
+          "w": 1200,
+          "url": "https://chelsweets.com/wp-content/uploads/2024/12/6O4A5306-2-1200x900.jpg"
+        },
+        {
+          "w": 2048,
+          "url": "https://chelsweets.com/wp-content/uploads/2024/12/6O4A5306-2.jpg"
+        }
+      ]
     }
   ],
   "ferment": {
@@ -333,12 +1770,30 @@
     "teaser": "Radijsjes in pekel, na een paar dagen fris zuur en knapperig.",
     "yield": "1 pot van 1 liter, ca. 400 g radijs",
     "facts": [
-      { "label": "Pot", "value": "1 liter, glas" },
-      { "label": "Werk", "value": "15 min" },
-      { "label": "Aanrecht", "value": "meestal 3–7 dagen, 18–22 °C" },
-      { "label": "Klaar", "value": "als het fris zuur ruikt en de pH 4,6 of lager is" },
-      { "label": "Bewaren", "value": "koelkast, binnen 1 maand op" },
-      { "label": "Niveau", "value": "Beginner, met pH-strips" }
+      {
+        "label": "Pot",
+        "value": "1 liter, glas"
+      },
+      {
+        "label": "Werk",
+        "value": "15 min"
+      },
+      {
+        "label": "Aanrecht",
+        "value": "meestal 3–7 dagen, 18–22 °C"
+      },
+      {
+        "label": "Klaar",
+        "value": "als het fris zuur ruikt en de pH 4,6 of lager is"
+      },
+      {
+        "label": "Bewaren",
+        "value": "koelkast, binnen 1 maand op"
+      },
+      {
+        "label": "Niveau",
+        "value": "Beginner, met pH-strips"
+      }
     ],
     "usedIn": "yang-chun-noedelsoep",
     "science": [
@@ -347,17 +1802,63 @@
       "De rode kleur uit de schil lost op in de pekel, die daardoor roze wordt. De radijs zelf wordt bleker. Dat is normaal."
     ],
     "timeline": [
-      { "when": "Dag 0", "title": "Inleggen", "text": "Radijs in de pot, pekel erover, alles onder het vocht. Deksel losjes erop.", "now": true },
-      { "when": "Dag 1–3", "title": "Bubbels", "text": "De pekel wordt troebel en roze, er stijgen belletjes op. Elke dag even het deksel openen.", "now": false },
-      { "when": "Dag 3–7", "title": "Proeven en meten", "text": "Ruikt het fris zuur? Meet de pH: 4,6 of lager, dan mag hij de koelkast in.", "now": false },
-      { "when": "Week 2–4", "title": "In de koelkast", "text": "De smaak wordt zuurder en ronder. Binnen een maand op.", "now": false }
+      {
+        "when": "Dag 0",
+        "title": "Inleggen",
+        "text": "Radijs in de pot, pekel erover, alles onder het vocht. Deksel losjes erop.",
+        "now": true
+      },
+      {
+        "when": "Dag 1–3",
+        "title": "Bubbels",
+        "text": "De pekel wordt troebel en roze, er stijgen belletjes op. Elke dag even het deksel openen.",
+        "now": false
+      },
+      {
+        "when": "Dag 3–7",
+        "title": "Proeven en meten",
+        "text": "Ruikt het fris zuur? Meet de pH: 4,6 of lager, dan mag hij de koelkast in.",
+        "now": false
+      },
+      {
+        "when": "Week 2–4",
+        "title": "In de koelkast",
+        "text": "De smaak wordt zuurder en ronder. Binnen een maand op.",
+        "now": false
+      }
     ],
     "ingredients": [
-      { "qty": 400, "unit": "g", "item": "radijs, gewassen, steeltjes en worteltjes eraf, gehalveerd", "base": true, "key": "radijs" },
-      { "qty": 600, "unit": "ml", "item": "water (kraanwater mag; even laten staan of koken en afkoelen als het naar chloor ruikt)", "base": true, "key": "water" },
-      { "qty": 30, "unit": "g", "item": "zeezout zonder jodium of antiklontermiddel, gewogen", "salt": true, "key": "zout" },
-      { "qty": 2, "unit": "", "item": "tenen knoflook, gekneusd (mag weg)" },
-      { "qty": 1, "unit": "", "item": "plakje verse gember of een paar korrels zwarte peper (mag weg)" }
+      {
+        "qty": 400,
+        "unit": "g",
+        "item": "radijs, gewassen, steeltjes en worteltjes eraf, gehalveerd",
+        "base": true,
+        "key": "radijs"
+      },
+      {
+        "qty": 600,
+        "unit": "ml",
+        "item": "water (kraanwater mag; even laten staan of koken en afkoelen als het naar chloor ruikt)",
+        "base": true,
+        "key": "water"
+      },
+      {
+        "qty": 30,
+        "unit": "g",
+        "item": "zeezout zonder jodium of antiklontermiddel, gewogen",
+        "salt": true,
+        "key": "zout"
+      },
+      {
+        "qty": 2,
+        "unit": "",
+        "item": "tenen knoflook, gekneusd (mag weg)"
+      },
+      {
+        "qty": 1,
+        "unit": "",
+        "item": "plakje verse gember of een paar korrels zwarte peper (mag weg)"
+      }
     ],
     "steps": [
       "Was een glazen pot van 1 liter, het deksel en een klein schoteltje of gewicht in heet sop en spoel na met heel heet water. Gebruik geen koper, messing of zink.",
@@ -371,10 +1872,22 @@
     "bad": "Pluizige schimmel (groen, blauw, zwart, bruin of wit pluis), slijmerige radijs of slijmerig vocht, of een rotte geur in plaats van een zure: dan alles weggooien, niet wegscheppen. Ook weggooien als de pH boven 4,6 blijft. Bij twijfel weggooien.",
     "kids": "Kinderen kunnen de radijsjes wassen en halveren, het zout en water afwegen, de pekel roeren en elke dag de bubbels en de roze kleur bekijken. Laat ze zelf de pH-strip in het vocht dopen.",
     "sources": [
-      { "label": "UC Irvine SSIHI · How to lacto-ferment any vegetable", "url": "https://ssihi.uci.edu/files/2024/05/How-to-Lacto-Ferment-Any-Vegetable.pdf" },
-      { "label": "UC Master Food Preserver Program (Inyo-Mono) · Brine math made easy", "url": "https://ucanr.edu/sites/inyomonomfp/files/404267.pdf" },
-      { "label": "NCHFP · Containers, covers and weights", "url": "https://nchfp.uga.edu/how/ferment/general-information-on-fermenting/suitable-containers-covers-and-weights-for-fermenting-food/" },
-      { "label": "UC Davis · Troubleshooting fermented vegetables", "url": "https://ucfoodsafety.ucdavis.edu/sites/g/files/dgvnsk7366/files/media/documents/Troubleshooting%20fermented%20fruits%20and%20vegetables%20FINAL.pdf" }
+      {
+        "label": "UC Irvine SSIHI · How to lacto-ferment any vegetable",
+        "url": "https://ssihi.uci.edu/files/2024/05/How-to-Lacto-Ferment-Any-Vegetable.pdf"
+      },
+      {
+        "label": "UC Master Food Preserver Program (Inyo-Mono) · Brine math made easy",
+        "url": "https://ucanr.edu/sites/inyomonomfp/files/404267.pdf"
+      },
+      {
+        "label": "NCHFP · Containers, covers and weights",
+        "url": "https://nchfp.uga.edu/how/ferment/general-information-on-fermenting/suitable-containers-covers-and-weights-for-fermenting-food/"
+      },
+      {
+        "label": "UC Davis · Troubleshooting fermented vegetables",
+        "url": "https://ucfoodsafety.ucdavis.edu/sites/g/files/dgvnsk7366/files/media/documents/Troubleshooting%20fermented%20fruits%20and%20vegetables%20FINAL.pdf"
+      }
     ]
   }
 }
