@@ -4,10 +4,11 @@ Alles wat automatisch draait, per week, nieuwste eerst. Wordt na elke run bijgew
 
 ## Week 49 · zaterdag 5 december 2026
 
-**Samenvatting:** Nº 07 (2026-49): live om 07:29, in trek 5 van 5 (Instagram 4) · Nº 06 (2026-48): live om 21:18, in trek 5 van 5 (Instagram 4) · nieuwsbrief: verstuurd naar de lijst (za 07:29) · nieuwsbrief: al eerder verstuurd, niets gedaan (ma 21:19) · **1 mislukt** · 5 van 5 geplande runs te laat (max 23 u 35)
+**Samenvatting:** Nº 07 (2026-49): live om 07:29, in trek 5 van 5 (Instagram 4) · Nº 06 (2026-48): live om 21:18, in trek 5 van 5 (Instagram 4) · nieuwsbrief: verstuurd naar de lijst (za 07:29) · nieuwsbrief: al eerder verstuurd, niets gedaan (ma 21:19) · **1 mislukt** · 6 van 6 geplande runs te laat (max 23 u 35)
 
 | Wanneer | Wat | Te laat | Duur | Uitkomst | Details |
 |---|---|---|---|---|---|
+| za 05-12 14:35 | [Instagram dagelijks](https://github.com/Edial/proef/actions/runs/47525837319) | 9 u 06 | 43 min | ✓ gelukt | Instagram-accounts: 129/185 · nieuwe berichten: 31 · trending op Instagram: 185 · waarvan groeit: 17 · top: Kookmutsjes: • BUTTER CHICKEN POTATO BREAD •; Fitwaffle: Nutella Christmas cookie pie 😍; Ryan Nordheimer: friends(not)giving potluck 🥰🦃 |
 | za 05-12 07:29 | [Nieuwsbrief](https://github.com/Edial/proef/actions/runs/47489151992) |  | 54 s | ✓ gelukt | nieuwsbrief: verstuurd naar de lijst · onderwerp: 🍜 Noedelsoep in 15 minuten en kimchi-macaroni 🔥 |
 | za 05-12 07:06 | [Trends en foto's meten](https://github.com/Edial/proef/actions/runs/47487205100) |  | 22 min | ✓ gelukt | Nº 07 (2026-49) · in trek: 5 van 5 · Google: 3 · Instagram: 4 · labels: Seizoen+IG, Stabiel+IG, –+IG, Seizoen, Seizoen+IG · trendregel: ok · live: ja · concept binnen: 07:06 |
 | za 05-12 04:19 | [Bronnen ophalen](https://github.com/Edial/proef/actions/runs/47472643832) | 5 u 20 | 52 min | ✓ gelukt | Instagram-accounts: 133/185 · nieuwe berichten: 599 · bronnen: 238 · stijgers: 60 · met Google-label: 38 |
