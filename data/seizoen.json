@@ -12,7 +12,8 @@
     8,
     9
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "strawberries"
   },
   {
    "naam": "frambozen",
@@ -24,7 +25,8 @@
     9,
     10
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "raspberries"
   },
   {
    "naam": "kersen",
@@ -33,7 +35,8 @@
     6,
     7
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "cherries"
   },
   {
    "naam": "morellen",
@@ -41,7 +44,8 @@
    "oogst": [
     7
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "sour cherries"
   },
   {
    "naam": "bramen",
@@ -50,7 +54,8 @@
     7,
     8
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "blackberries"
   },
   {
    "naam": "blauwe bessen",
@@ -59,7 +64,8 @@
     7,
     8
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "blueberries"
   },
   {
    "naam": "mirabellen",
@@ -68,7 +74,8 @@
     8,
     9
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "mirabelle plums"
   },
   {
    "naam": "pruimen",
@@ -78,7 +85,8 @@
     9,
     10
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "plums"
   },
   {
    "naam": "reine-claudes",
@@ -87,7 +95,8 @@
     8,
     9
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "greengages"
   },
   {
    "naam": "peren",
@@ -104,7 +113,8 @@
     2,
     3,
     4
-   ]
+   ],
+   "en": "pears"
   },
   {
    "naam": "appels",
@@ -122,7 +132,8 @@
     3,
     4,
     5
-   ]
+   ],
+   "en": "apples"
   },
   {
    "naam": "hazelnoten",
@@ -142,7 +153,8 @@
     6,
     7,
     8
-   ]
+   ],
+   "en": "hazelnuts"
   },
   {
    "naam": "walnoten",
@@ -162,7 +174,8 @@
     6,
     7,
     8
-   ]
+   ],
+   "en": "walnuts"
   },
   {
    "naam": "tamme kastanjes",
@@ -175,7 +188,8 @@
     1,
     2
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "sweet chestnuts"
   },
   {
    "naam": "knoflook",
@@ -193,7 +207,8 @@
     12,
     1,
     2
-   ]
+   ],
+   "en": "garlic"
   },
   {
    "naam": "asperges",
@@ -203,7 +218,8 @@
     5,
     6
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "asparagus"
   },
   {
    "naam": "snijbiet",
@@ -219,7 +235,8 @@
     11,
     12
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "Swiss chard"
   },
   {
    "naam": "wortels",
@@ -238,7 +255,8 @@
    "bewaring": [
     1,
     2
-   ]
+   ],
+   "en": "carrots"
   },
   {
    "naam": "bleekselderij",
@@ -255,7 +273,8 @@
     1,
     2,
     3
-   ]
+   ],
+   "en": "celery"
   },
   {
    "naam": "kervel",
@@ -271,7 +290,8 @@
     5,
     6
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "chervil"
   },
   {
    "naam": "champignons",
@@ -290,7 +310,8 @@
     11,
     12
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "button mushrooms"
   },
   {
    "naam": "oesterzwammen",
@@ -309,7 +330,8 @@
     11,
     12
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "oyster mushrooms"
   },
   {
    "naam": "witlof",
@@ -323,7 +345,8 @@
     3,
     4
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "chicory"
   },
   {
    "naam": "Chinese kool",
@@ -337,7 +360,8 @@
     10,
     11
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "Chinese cabbage"
   },
   {
    "naam": "spruitjes",
@@ -351,7 +375,8 @@
     2,
     3
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "Brussels sprouts"
   },
   {
    "naam": "bloemkool",
@@ -365,7 +390,8 @@
     10,
     11
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "cauliflower"
   },
   {
    "naam": "boerenkool",
@@ -378,7 +404,8 @@
     2,
     3
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "kale"
   },
   {
    "naam": "paksoi",
@@ -394,7 +421,8 @@
     10,
     11
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "pak choi"
   },
   {
    "naam": "savooiekool",
@@ -411,7 +439,8 @@
     3,
     4
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "savoy cabbage"
   },
   {
    "naam": "waterkers",
@@ -425,7 +454,8 @@
     3,
     4
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "watercress"
   },
   {
    "naam": "sjalotten",
@@ -442,7 +472,8 @@
     1,
     2,
     3
-   ]
+   ],
+   "en": "shallots"
   },
   {
    "naam": "spinazie",
@@ -460,7 +491,8 @@
     5,
     6
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "spinach"
   },
   {
    "naam": "veldsla",
@@ -473,7 +505,8 @@
     2,
     3
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "lamb's lettuce"
   },
   {
    "naam": "knolraap",
@@ -491,7 +524,8 @@
     1,
     2,
     3
-   ]
+   ],
+   "en": "turnips"
   },
   {
    "naam": "uien",
@@ -508,7 +542,8 @@
     1,
     2,
     3
-   ]
+   ],
+   "en": "onions"
   },
   {
    "naam": "doperwten",
@@ -518,7 +553,8 @@
     6,
     7
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "peas"
   },
   {
    "naam": "peterseliewortel",
@@ -531,7 +567,8 @@
     2,
     3
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "parsley root"
   },
   {
    "naam": "prei",
@@ -546,7 +583,8 @@
     3,
     4
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "leeks"
   },
   {
    "naam": "peultjes",
@@ -556,7 +594,8 @@
     6,
     7
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "mangetout"
   },
   {
    "naam": "rammenas",
@@ -570,7 +609,8 @@
     2,
     3
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "black radish"
   },
   {
    "naam": "postelein",
@@ -584,7 +624,8 @@
     9,
     10
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "summer purslane"
   },
   {
    "naam": "winterpostelein",
@@ -596,7 +637,8 @@
     1,
     2
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "winter purslane"
   },
   {
    "naam": "radijs",
@@ -610,7 +652,8 @@
     9,
     10
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "radishes"
   },
   {
    "naam": "rucola",
@@ -625,7 +668,8 @@
     10,
     11
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "rocket"
   },
   {
    "naam": "koolraap",
@@ -639,7 +683,8 @@
     1,
     2,
     3
-   ]
+   ],
+   "en": "swede"
   },
   {
    "naam": "sla",
@@ -655,7 +700,8 @@
     11,
     12
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "lettuce"
   },
   {
    "naam": "mizuna",
@@ -669,7 +715,8 @@
     3,
     4
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "mizuna"
   },
   {
    "naam": "schorseneren",
@@ -682,7 +729,8 @@
     2,
     3
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "salsify"
   },
   {
    "naam": "aardpeer",
@@ -695,7 +743,8 @@
     2,
     3
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "Jerusalem artichokes"
   },
   {
    "naam": "artisjok",
@@ -706,7 +755,8 @@
     9,
     10
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "globe artichokes"
   },
   {
    "naam": "aubergine",
@@ -717,7 +767,8 @@
     9,
     10
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "aubergine"
   },
   {
    "naam": "bieten",
@@ -731,7 +782,8 @@
    "bewaring": [
     11,
     12
-   ]
+   ],
+   "en": "beetroot"
   },
   {
    "naam": "broccoli",
@@ -744,7 +796,8 @@
     10,
     11
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "broccoli"
   },
   {
    "naam": "andijvie",
@@ -757,7 +810,8 @@
     11,
     12
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "endive"
   },
   {
    "naam": "witte kool",
@@ -770,7 +824,8 @@
     11,
     12
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "white cabbage"
   },
   {
    "naam": "spitskool",
@@ -782,7 +837,8 @@
     9,
     10
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "pointed cabbage"
   },
   {
    "naam": "koolrabi",
@@ -793,7 +849,8 @@
     9,
     10
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "kohlrabi"
   },
   {
    "naam": "rodekool",
@@ -805,7 +862,8 @@
     11,
     12
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "red cabbage"
   },
   {
    "naam": "komkommer",
@@ -817,7 +875,8 @@
     9,
     10
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "cucumber"
   },
   {
    "naam": "courgette",
@@ -829,7 +888,8 @@
     9,
     10
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "courgette"
   },
   {
    "naam": "venkel",
@@ -840,7 +900,8 @@
     9,
     10
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "fennel"
   },
   {
    "naam": "sperziebonen",
@@ -851,7 +912,8 @@
     9,
     10
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "green beans"
   },
   {
    "naam": "maïs",
@@ -861,7 +923,8 @@
     9,
     10
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "sweetcorn"
   },
   {
    "naam": "paprika",
@@ -872,7 +935,8 @@
     9,
     10
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "peppers"
   },
   {
    "naam": "tomaten",
@@ -883,7 +947,8 @@
     9,
     10
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "tomatoes"
   },
   {
    "naam": "butternut",
@@ -895,7 +960,8 @@
    "bewaring": [
     11,
     12
-   ]
+   ],
+   "en": "butternut squash"
   },
   {
    "naam": "pompoen",
@@ -907,7 +973,8 @@
    ],
    "bewaring": [
     12
-   ]
+   ],
+   "en": "pumpkin"
   },
   {
    "naam": "kastanjepompoen",
@@ -919,7 +986,8 @@
    "bewaring": [
     11,
     12
-   ]
+   ],
+   "en": "kabocha squash"
   },
   {
    "naam": "pastinaak",
@@ -932,7 +1000,8 @@
     12,
     1,
     2
-   ]
+   ],
+   "en": "parsnips"
   },
   {
    "naam": "knolselderij",
@@ -945,7 +1014,8 @@
     11,
     12,
     1
-   ]
+   ],
+   "en": "celeriac"
   },
   {
    "naam": "radicchio",
@@ -955,7 +1025,8 @@
     10,
     11
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "radicchio"
   },
   {
    "naam": "romanesco",
@@ -964,7 +1035,8 @@
     9,
     10
    ],
-   "bewaring": []
+   "bewaring": [],
+   "en": "romanesco"
   }
  ],
  "vis": {
@@ -1042,7 +1114,12 @@
     "rating": "groen",
     "variant": "Zeeuwse mosselen (bodemcultuur Oosterschelde/Grevelingen, vaak MSC)",
     "note": "Op de VISwijzerposter (juli 2023) een 'Goede keus'; op hun best van september tot november.",
-    "url": "https://www.goodfish.nl/app/uploads/2023/08/VISwijzerposter-2023-A2.pdf"
+    "url": "https://www.goodfish.nl/app/uploads/2023/08/VISwijzerposter-2023-A2.pdf",
+    "en": {
+     "name": "Mussels",
+     "variant": "Zeeland mussels (bottom-cultured, Eastern Scheldt/Grevelingen, often MSC)",
+     "note": "A 'Good choice' on the VISwijzer poster (July 2023); at their best from September to November."
+    }
    },
    {
     "name": "Oesters (creuse)",
@@ -1060,7 +1137,12 @@
     "rating": "groen",
     "variant": "Zeeuwse creuses (Oosterschelde, kweek)",
     "note": "Poster 2023 noemt 'Mossel/Oester' een Goede keus; seizoensbron geeft algemeen september–april.",
-    "url": "https://www.goodfish.nl/app/uploads/2023/08/VISwijzerposter-2023-A2.pdf"
+    "url": "https://www.goodfish.nl/app/uploads/2023/08/VISwijzerposter-2023-A2.pdf",
+    "en": {
+     "name": "Pacific oysters",
+     "variant": "Zeeland creuses (Eastern Scheldt, farmed)",
+     "note": "The 2023 poster lists 'mussel/oyster' as a Good choice; the season source gives September–April."
+    }
    },
    {
     "name": "Zeeuwse platte oester",
@@ -1078,7 +1160,16 @@
     "rating": "groen",
     "variant": "Zeeuwse platte (bodemcultuur Oosterschelde, MSC)",
     "note": "Rating volgt de algemene 'Oester: Goede keus' van poster 2023; de soortpagina toont het eindoordeel niet leesbaar.",
-    "url": "https://www.goodfish.nl/app/uploads/2023/08/VISwijzerposter-2023-A2.pdf"
+    "url": "https://www.goodfish.nl/app/uploads/2023/08/VISwijzerposter-2023-A2.pdf",
+    "en": {
+     "name": "Zeeland flat oyster",
+     "variant": "Zeeland flat (bottom-cultured, Eastern Scheldt, MSC)",
+     "note": "Rating follows the general 'Oyster: Good choice' of the 2023 poster; the species page does not show a readable verdict."
+    },
+    "landen": [
+     "NL",
+     "BE"
+    ]
    },
    {
     "name": "Noordzeegarnalen",
@@ -1095,7 +1186,12 @@
     "rating": "groen",
     "variant": "Hollandse garnalen, Noordzee/Waddenzee, MSC",
     "note": "Poster 2023: 'Hollandse garnaal' Goede keus; MSC-gecertificeerd sinds 2017.",
-    "url": "https://www.goodfish.nl/app/uploads/2023/08/VISwijzerposter-2023-A2.pdf"
+    "url": "https://www.goodfish.nl/app/uploads/2023/08/VISwijzerposter-2023-A2.pdf",
+    "en": {
+     "name": "North Sea brown shrimp",
+     "variant": "Dutch brown shrimp, North Sea/Wadden Sea, MSC",
+     "note": "2023 poster: 'Dutch brown shrimp' Good choice; MSC certified since 2017."
+    }
    },
    {
     "name": "Noordzeekrab",
@@ -1111,7 +1207,12 @@
     "rating": "groen",
     "variant": "Noordzee, korven",
     "note": "Poster 2023: Goede keus. Maanden indicatief, niet met een bron bevestigd.",
-    "url": "https://www.goodfish.nl/app/uploads/2023/08/VISwijzerposter-2023-A2.pdf"
+    "url": "https://www.goodfish.nl/app/uploads/2023/08/VISwijzerposter-2023-A2.pdf",
+    "en": {
+     "name": "North Sea brown crab",
+     "variant": "North Sea, pots",
+     "note": "2023 poster: Good choice. Months are indicative, not confirmed by a source."
+    }
    },
    {
     "name": "Oosterscheldekreeft",
@@ -1125,7 +1226,16 @@
     "rating": null,
     "variant": "Oosterschelde, korven (seizoen ca. 30 maart–15 juli)",
     "note": "VISwijzer beoordeelt alleen Kanaal/Noorse kreeft, niet de Oosterschelde; vangsten zijn sinds 2024 ingestort.",
-    "url": "https://favorflav.com/en/new/about-the-oosterschelde-lobster-1/"
+    "url": "https://favorflav.com/en/new/about-the-oosterschelde-lobster-1/",
+    "en": {
+     "name": "Eastern Scheldt lobster",
+     "variant": "Eastern Scheldt, pots (season approx. 30 March–15 July)",
+     "note": "The VISwijzer only rates Channel/Norway lobster, not the Eastern Scheldt; catches have collapsed since 2024."
+    },
+    "landen": [
+     "NL",
+     "BE"
+    ]
    },
    {
     "name": "Haring (Hollandse Nieuwe)",
@@ -1138,7 +1248,12 @@
     "rating": "groen",
     "variant": "Noordzee, pelagische trawl, MSC",
     "note": "Poster 2023: Goede keus. Hollandse Nieuwe vanaf medio juni, vangst mei t/m 31 augustus.",
-    "url": "https://www.goodfish.nl/app/uploads/2023/08/VISwijzerposter-2023-A2.pdf"
+    "url": "https://www.goodfish.nl/app/uploads/2023/08/VISwijzerposter-2023-A2.pdf",
+    "en": {
+     "name": "Herring (Hollandse Nieuwe)",
+     "variant": "North Sea, pelagic trawl, MSC",
+     "note": "2023 poster: Good choice. Hollandse Nieuwe from mid-June, caught May to 31 August."
+    }
    },
    {
     "name": "Makreel",
@@ -1152,7 +1267,12 @@
     "rating": "rood",
     "variant": "Noordoost-Atlantische makreel",
     "note": "Sinds april 2025 rood door overbevissing; maanden indicatief, niet bevestigd.",
-    "url": "https://nos.nl/l/2562869"
+    "url": "https://nos.nl/l/2562869",
+    "en": {
+     "name": "Mackerel",
+     "variant": "North-east Atlantic mackerel",
+     "note": "Red since April 2025 due to overfishing; months indicative, not confirmed."
+    }
    },
    {
     "name": "Schol",
@@ -1167,7 +1287,12 @@
     "rating": "rood",
     "variant": "Noordzee, boomkor (gangbaar in NL)",
     "note": "Good Fish geeft schol en tong met boomkor 'RED', ook met MSC; kleur voor flyshoot/zegen niet te bevestigen.",
-    "url": "https://www.goodfish.nl/en/fishtype/european-plaice/"
+    "url": "https://www.goodfish.nl/en/fishtype/european-plaice/",
+    "en": {
+     "name": "Plaice",
+     "variant": "North Sea, beam trawl (common in NL)",
+     "note": "Good Fish rates beam-trawled plaice and sole 'RED', even with MSC; colour for flyshoot/seine could not be confirmed."
+    }
    },
    {
     "name": "Tong",
@@ -1184,7 +1309,12 @@
     "rating": "rood",
     "variant": "Noordzee, boomkor",
     "note": "Boomkortong is rood en sliptong 'vermijden'; kies volwassen zeetong, eventueel met kieuwnet gevangen (kleur onbevestigd).",
-    "url": "https://www.goodfish.nl/en/fishtype/common-sole/"
+    "url": "https://www.goodfish.nl/en/fishtype/common-sole/",
+    "en": {
+     "name": "Sole",
+     "variant": "North Sea, beam trawl",
+     "note": "Beam-trawled sole is red and small sole is 'avoid'; choose adult sole, possibly gillnet-caught (colour unconfirmed)."
+    }
    },
    {
     "name": "Kabeljauw",
@@ -1201,7 +1331,12 @@
     "rating": "rood",
     "variant": "Noordzee",
     "note": "Noordzeekabeljauw: vermijden (kies MSC of wijting als alternatief).",
-    "url": "https://www.goodfish.nl/en/fish-to-avoid/"
+    "url": "https://www.goodfish.nl/en/fish-to-avoid/",
+    "en": {
+     "name": "Cod",
+     "variant": "North Sea",
+     "note": "North Sea cod: avoid (choose MSC, or whiting as an alternative)."
+    }
    },
    {
     "name": "Wijting",
@@ -1219,7 +1354,12 @@
     "rating": "groen",
     "variant": "Noordzee",
     "note": "Poster 2023: Goede keus; Good Fish raadt wijting aan als alternatief voor kabeljauw.",
-    "url": "https://www.goodfish.nl/app/uploads/2023/08/VISwijzerposter-2023-A2.pdf"
+    "url": "https://www.goodfish.nl/app/uploads/2023/08/VISwijzerposter-2023-A2.pdf",
+    "en": {
+     "name": "Whiting",
+     "variant": "North Sea",
+     "note": "2023 poster: Good choice; Good Fish recommends whiting as an alternative to cod."
+    }
    },
    {
     "name": "Schelvis",
@@ -1238,7 +1378,12 @@
     "rating": "groen",
     "variant": "Noordzee",
     "note": "Poster 2023: Goede keus.",
-    "url": "https://www.goodfish.nl/app/uploads/2023/08/VISwijzerposter-2023-A2.pdf"
+    "url": "https://www.goodfish.nl/app/uploads/2023/08/VISwijzerposter-2023-A2.pdf",
+    "en": {
+     "name": "Haddock",
+     "variant": "North Sea",
+     "note": "2023 poster: Good choice."
+    }
    },
    {
     "name": "Tarbot",
@@ -1255,7 +1400,12 @@
     "rating": "groen",
     "variant": "Noordzee (wild)",
     "note": "Poster 2023: Goede keus; de volledige VISwijzer beoordeelt kieuwnet en boomkor apart (kleuren niet te bevestigen).",
-    "url": "https://www.goodfish.nl/app/uploads/2023/08/VISwijzerposter-2023-A2.pdf"
+    "url": "https://www.goodfish.nl/app/uploads/2023/08/VISwijzerposter-2023-A2.pdf",
+    "en": {
+     "name": "Turbot",
+     "variant": "North Sea (wild)",
+     "note": "2023 poster: Good choice; the full VISwijzer rates gillnet and beam trawl separately (colours could not be confirmed)."
+    }
    },
    {
     "name": "Griet",
@@ -1271,7 +1421,12 @@
     "rating": null,
     "variant": "Noordzee",
     "note": "Staat op de VISwijzer, maar de kleur kon niet worden bevestigd.",
-    "url": "https://www.goodfish.nl/en/search/"
+    "url": "https://www.goodfish.nl/en/search/",
+    "en": {
+     "name": "Brill",
+     "variant": "North Sea",
+     "note": "Listed in the VISwijzer, but the colour could not be confirmed."
+    }
    },
    {
     "name": "Schar",
@@ -1290,7 +1445,12 @@
     "rating": null,
     "variant": "Noordzee",
     "note": "Staat op de VISwijzer, maar de kleur kon niet worden bevestigd.",
-    "url": "https://www.goodfish.nl/en/search/"
+    "url": "https://www.goodfish.nl/en/search/",
+    "en": {
+     "name": "Dab",
+     "variant": "North Sea",
+     "note": "Listed in the VISwijzer, but the colour could not be confirmed."
+    }
    },
    {
     "name": "Grauwe poon",
@@ -1306,7 +1466,12 @@
     "rating": "rood",
     "variant": "Noordzee",
     "note": "Poster 2023: vermijden, bestand niet duurzaam; kies Engelse poon met flyshoot. Maanden komen van rode poon (VLAM).",
-    "url": "https://www.goodfish.nl/app/uploads/2023/08/VISwijzerposter-2023-A2.pdf"
+    "url": "https://www.goodfish.nl/app/uploads/2023/08/VISwijzerposter-2023-A2.pdf",
+    "en": {
+     "name": "Grey gurnard",
+     "variant": "North Sea",
+     "note": "2023 poster: avoid, stock not sustainable; choose flyshoot-caught red gurnard. Months come from red gurnard (VLAM)."
+    }
    },
    {
     "name": "Zeebaars",
@@ -1324,8 +1489,110 @@
     "rating": "rood",
     "variant": "Wild Noordzee / kweek zonder keurmerk",
     "note": "Poster 2023: vermijden; kies zeebaars met ASC- of BIO-keurmerk.",
-    "url": "https://www.goodfish.nl/app/uploads/2023/08/VISwijzerposter-2023-A2.pdf"
+    "url": "https://www.goodfish.nl/app/uploads/2023/08/VISwijzerposter-2023-A2.pdf",
+    "en": {
+     "name": "Sea bass",
+     "variant": "Wild North Sea / farmed without a label",
+     "note": "2023 poster: avoid; choose sea bass with an ASC or organic label."
+    }
    }
-  ]
+  ],
+  "aboutEn": "Colour from the Good Fish VISwijzer (Netherlands; poster July 2023, mackerel April 2025). Green is a good choice, red better not, grey is unconfirmed. The current colour is on goodfish.nl."
+ },
+ "landen": {
+  "uitleg": "Welke seizoensdata een land ziet. 'nl': de volledige Nederlandse kalender met VISwijzer-kleur. 'nwe': zelfde klimaat (Köppen Cfb) en zelfde visbestanden (Noordoost-Atlantisch, FAO-gebied 27): zelfde kalender, met de kleur van Good Fish (NL) en een link naar de eigen visgids. 'indicatie': ander klimaat of andere zee: alleen groente en fruit als indicatie (Noordwest-Europa), geen vis, wel een link naar de eigen visgids. Een land dat hier niet staat: 'indicatie' op het noordelijk halfrond, niets op het zuidelijk halfrond (daar is het seizoen omgekeerd). Een vis met 'landen' toon je alleen in die landen (lokale vangst).",
+  "NL": {
+   "nl": "Nederland",
+   "en": "Netherlands",
+   "mode": "nl",
+   "gids": {
+    "label": "Good Fish VISwijzer",
+    "url": "https://www.goodfish.nl/"
+   },
+   "enThe": "the Netherlands"
+  },
+  "BE": {
+   "nl": "België",
+   "en": "Belgium",
+   "mode": "nwe",
+   "gids": {
+    "label": "ILVO Vis- en zeevruchtengids",
+    "url": "https://ilvo.vlaanderen.be/en/news/nieuwe-vis-en-zeevruchtengids-is-uit"
+   }
+  },
+  "LU": {
+   "nl": "Luxemburg",
+   "en": "Luxembourg",
+   "mode": "nwe",
+   "gids": {
+    "label": "Greenpeace guide poisson",
+    "url": "https://www.greenpeace.org/luxembourg/fr/guide-consommation-responsable-poisson/"
+   }
+  },
+  "GB": {
+   "nl": "Verenigd Koninkrijk",
+   "en": "United Kingdom",
+   "mode": "nwe",
+   "gids": {
+    "label": "MCS Good Fish Guide",
+    "url": "https://www.mcsuk.org/goodfishguide/"
+   },
+   "enThe": "the United Kingdom"
+  },
+  "IE": {
+   "nl": "Ierland",
+   "en": "Ireland",
+   "mode": "nwe",
+   "gids": {
+    "label": "MCS Good Fish Guide",
+    "url": "https://www.mcsuk.org/goodfishguide/"
+   }
+  },
+  "DE": {
+   "nl": "Duitsland",
+   "en": "Germany",
+   "mode": "nwe",
+   "gids": {
+    "label": "WWF Fischratgeber",
+    "url": "https://www.wwf.de/fileadmin/fm-wwf/Publikationen-PDF/Meere/WWF-Fischratgeber.pdf"
+   }
+  },
+  "FR": {
+   "nl": "Frankrijk",
+   "en": "France",
+   "mode": "nwe",
+   "gids": {
+    "label": "Ethic Ocean · Guide des espèces",
+    "url": "https://www.ethic-ocean.org/"
+   }
+  },
+  "DK": {
+   "nl": "Denemarken",
+   "en": "Denmark",
+   "mode": "nwe",
+   "gids": {
+    "label": "Good Fish VISwijzer",
+    "url": "https://www.goodfish.nl/en/"
+   }
+  },
+  "US": {
+   "nl": "Verenigde Staten",
+   "en": "United States",
+   "mode": "indicatie",
+   "gids": {
+    "label": "Seafood Watch",
+    "url": "https://www.seafoodwatch.org/"
+   },
+   "enThe": "the United States"
+  },
+  "CA": {
+   "nl": "Canada",
+   "en": "Canada",
+   "mode": "indicatie",
+   "gids": {
+    "label": "Ocean Wise",
+    "url": "https://seafood.ocean.org/"
+   }
+  }
  }
 }

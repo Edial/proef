@@ -1,0 +1,464 @@
+{
+ "intro": "December starts with warm bowls and an oven dish full of kimchi mac and cheese. There's a noodle soup for weeknights, potato pockets to fold together and a log of cookie dough that kids get to decorate.",
+ "recipes": {
+  "aardappelpakketjes-gehakt": {
+   "title": "Potato pockets with beef",
+   "dek": "A soft dough of mashed potato, chives and mozzarella, folded around spicy minced beef with pepper and half a slice of cheese. They go golden brown in the frying pan or the oven.",
+   "trend": {
+    "text": "A Dutch recipe that is still being viewed more every week."
+   },
+   "signal": {
+    "text": "Kookmutsjes posted these pockets on 5 November. The reel is at almost 910,000 likes and comments and is still growing by more than 100,000 a week. Mashed potato is a seasonal riser this month among the cooks we follow. The full recipe, in grams, is on their own site."
+   },
+   "spark": {
+    "text": "Back every autumn: now searched one and a half times as often as in spring."
+   },
+   "ingredients": [
+    {
+     "item": "olive oil",
+     "group": "Filling"
+    },
+    {
+     "item": "minced beef",
+     "group": "Filling"
+    },
+    {
+     "item": "paprika",
+     "group": "Filling"
+    },
+    {
+     "item": "mild cayenne pepper",
+     "group": "Filling"
+    },
+    {
+     "item": "garlic powder",
+     "group": "Filling"
+    },
+    {
+     "item": "yellow onion, finely chopped (half an onion)",
+     "group": "Filling"
+    },
+    {
+     "item": "red pepper, finely chopped (half a pepper)",
+     "group": "Filling"
+    },
+    {
+     "item": "beef stock cube (half a cube)",
+     "group": "Filling"
+    },
+    {
+     "item": "tomato sauce (passata)",
+     "group": "Filling"
+    },
+    {
+     "item": "floury potatoes, weighed peeled",
+     "group": "Dough"
+    },
+    {
+     "item": "large egg",
+     "group": "Dough"
+    },
+    {
+     "item": "salt",
+     "group": "Dough"
+    },
+    {
+     "item": "chives, finely snipped",
+     "group": "Dough"
+    },
+    {
+     "item": "grated mozzarella",
+     "group": "Dough"
+    },
+    {
+     "item": "flour, plus extra for dusting",
+     "group": "Dough"
+    },
+    {
+     "item": "slices of young Gouda, halved",
+     "group": "To finish"
+    },
+    {
+     "item": "neutral oil for frying",
+     "group": "To finish"
+    }
+   ],
+   "mise": [
+    "Peel and dice the potatoes",
+    "Finely chop the onion and pepper, snip the chives",
+    "Spices together in one small bowl",
+    "Baking paper and extra flour ready"
+   ],
+   "steps": [
+    "Heat the olive oil in a large frying pan over medium-high heat. Fry the mince with the paprika, cayenne pepper and garlic powder for 4 minutes until crumbly.",
+    "Add the onion and pepper, crumble the stock cube over it and fry for 5 minutes. Stir in the tomato sauce, simmer for 4 to 5 minutes and let the filling cool completely.",
+    "Boil the diced potatoes in plenty of unsalted water for 15 to 20 minutes until tender. Drain well and mash while hot to a smooth purée. Let cool.",
+    "Mix the egg, salt, chives, mozzarella and flour into the mash and knead into a smooth dough.",
+    "Divide the dough into 15 pieces of about 55 g and roll them into balls. Roll them out on a floured work surface into 14 cm rounds.",
+    "Place half a slice of cheese and a generous spoonful of filling on one half of each round. Fold over and press the edges firmly. Put the pockets on baking paper.",
+    "Fry them in batches in a frying pan with a thin layer of oil over medium-low heat for 3 to 4 minutes per side until golden. Or brush with oil and bake for 10 to 15 minutes in an oven at 180 °C, turning halfway."
+   ],
+   "tip": "Kids can mash the potatoes, roll the balls and press the pockets shut. Halve the cayenne pepper or leave it out. You can freeze unbaked pockets between sheets of baking paper."
+  },
+  "yang-chun-noedelsoep": {
+   "title": "Yang chun noodle soup",
+   "dek": "Shanghai's 'plain' noodle soup: a splash of soy sauce, a spoonful of lard and spring onion in the bowl, hot stock poured over and thin noodles in. Ready in fifteen minutes and much fuller in flavour than you'd expect.",
+   "trend": {
+    "text": "A quick soup for cold weeknights."
+   },
+   "signal": {
+    "text": "The Woks of Life posted this soup on Instagram on 1 December; the reel got more than 67,000 likes and comments, almost 54 times the account's usual. The recipe, with quantities, is on their own site."
+   },
+   "spark": {
+    "text": "Searched as often as last year."
+   },
+   "ingredients": [
+    {
+     "item": "thin wheat noodles (dried), or 4 portions fresh"
+    },
+    {
+     "item": "chicken stock, preferably homemade"
+    },
+    {
+     "item": "lard (or 4 tablespoons sesame oil or neutral oil)",
+     "group": "Divide between the bowls"
+    },
+    {
+     "item": "light soy sauce",
+     "group": "Divide between the bowls"
+    },
+    {
+     "item": "dark soy sauce",
+     "group": "Divide between the bowls"
+    },
+    {
+     "item": "sugar",
+     "group": "Divide between the bowls"
+    },
+    {
+     "item": "spring onions, very finely sliced",
+     "group": "Divide between the bowls"
+    },
+    {
+     "item": "salt to taste"
+    }
+   ],
+   "mise": [
+    "Slice the spring onion very finely",
+    "Set out 4 deep bowls",
+    "Put a large pan of water on for the noodles"
+   ],
+   "steps": [
+    "Cook the noodles according to the packet.",
+    "Meanwhile, bring the stock to the boil.",
+    "Divide the lard, light and dark soy sauce and the sugar between the bowls. Pour about 600 ml of hot stock into each bowl and stir until the lard has melted.",
+    "Drain the noodles and divide them between the bowls. Sprinkle with spring onion, taste and season with salt. Eat straight away."
+   ],
+   "tip": "Kids can measure out the sauces and sprinkle on the spring onion. Give them half the light soy sauce and top up with stock. Lovely with a small dish of pickled radishes (the Ferment of the week) on the side."
+  },
+  "ragu-gerookte-aubergine-walnoot": {
+   "title": "Smoky aubergine and walnut ragù",
+   "dek": "A vegan ragù that tastes just as rich as one with mince: charred aubergine for smokiness, soft walnuts and lentils for bite, and miso for depth. Over pasta, with a little olive oil.",
+   "trend": {
+    "text": "A wintry vegan pasta sauce that lots of people are saving right now."
+   },
+   "signal": {
+    "text": "Rachel Ama posted this ragù on Instagram on 19 November as her 'winter dinner' of the week; the reel got more than 27,000 likes and comments, over 6 times her account's usual. The recipe is free on her own site."
+   },
+   "ingredients": [
+    {
+     "item": "walnuts (a generous handful), soaked overnight"
+    },
+    {
+     "item": "large aubergine"
+    },
+    {
+     "item": "large carrot, finely diced"
+    },
+    {
+     "item": "onion, finely diced"
+    },
+    {
+     "item": "celery stick, finely diced"
+    },
+    {
+     "item": "garlic cloves, finely chopped"
+    },
+    {
+     "item": "bay leaves"
+    },
+    {
+     "item": "tomato purée (2 heaped tablespoons)"
+    },
+    {
+     "item": "vegan red wine"
+    },
+    {
+     "item": "passata"
+    },
+    {
+     "item": "dried (beluga) lentils"
+    },
+    {
+     "item": "vegetable stock"
+    },
+    {
+     "item": "brown miso (or 1 tablespoon soy sauce)"
+    },
+    {
+     "item": "olive oil, plus extra to serve"
+    },
+    {
+     "item": "pasta",
+     "group": "To serve"
+    },
+    {
+     "item": "salt, black pepper, fresh herbs and nutritional yeast flakes",
+     "group": "To serve"
+    }
+   ],
+   "mise": [
+    "Put the walnuts in water the night before",
+    "Finely dice the onion, carrot and celery",
+    "Finely chop the garlic, rinse the lentils"
+   ],
+   "steps": [
+    "Drain the soaked walnuts, cover with fresh water, bring to the boil and simmer gently for at least 30 minutes until soft. Drain and pulse in the blender into small crumbs.",
+    "Prick the aubergine a few times and char it all over on a gas flame or under a hot grill until the skin is completely black. Leave it covered in a bowl until you can handle it, peel off the skin and chop the flesh finely into a paste.",
+    "Fry the onion, carrot and celery in the olive oil until the onion browns. Briefly fry the garlic and bay leaves with them.",
+    "Pour in the wine, bring to the boil and reduce by half.",
+    "Stir in the tomato purée, aubergine paste, walnut crumbs and passata and season with salt and pepper.",
+    "Add the lentils, miso and stock. Simmer gently with a lid for 20 to 40 minutes until the lentils are tender, stirring now and then.",
+    "Meanwhile, cook the pasta. Spoon the ragù over it and finish with herbs, a splash of olive oil and nutritional yeast flakes."
+   ],
+   "tip": "Kids can put the walnuts in the blender, weigh the vegetables and sprinkle the 'cheese' flakes on top. For kids, replace the wine with extra vegetable stock and a teaspoon of balsamic vinegar. Leftovers freeze well."
+  },
+  "kimchi-macaroni-uit-de-oven": {
+   "title": "Baked kimchi mac and cheese",
+   "dek": "Mac and cheese, but with chopped kimchi stirred through and kimchi juice and gochujang in the cheese sauce. Topped with panko, it goes into the oven until golden and bubbling.",
+   "trend": {
+    "text": "Mac and cheese belongs to December; this one is Korean."
+   },
+   "signal": {
+    "text": "Mac and cheese was mentioned by 19 cooks in our network over the last 30 days, against 3.5 in the period before, and Google measures it as a seasonal peak in the Netherlands. This version with kimchi and gochujang comes from Andy Cooks."
+   },
+   "spark": {
+    "text": "Back every autumn: now searched one and a half times as often as in spring."
+   },
+   "ingredients": [
+    {
+     "item": "macaroni"
+    },
+    {
+     "item": "kimchi, drained and finely chopped"
+    },
+    {
+     "item": "kimchi juice (from the jar)"
+    },
+    {
+     "item": "unsalted butter",
+     "group": "Cheese sauce"
+    },
+    {
+     "item": "flour",
+     "group": "Cheese sauce"
+    },
+    {
+     "item": "milk",
+     "group": "Cheese sauce"
+    },
+    {
+     "item": "mature cheddar, grated",
+     "group": "Cheese sauce"
+    },
+    {
+     "item": "mozzarella, grated",
+     "group": "Cheese sauce"
+    },
+    {
+     "item": "gochugaru (Korean chilli powder, 1 tablespoon)",
+     "group": "Cheese sauce"
+    },
+    {
+     "item": "gochujang (1 tablespoon)",
+     "group": "Cheese sauce"
+    },
+    {
+     "item": "salt and white pepper",
+     "group": "Cheese sauce"
+    },
+    {
+     "item": "panko",
+     "group": "Topping"
+    }
+   ],
+   "mise": [
+    "Oven at 180 °C; oven dish ready",
+    "Drain the kimchi (keep the juice) and chop finely",
+    "Grate the cheddar and mozzarella"
+   ],
+   "steps": [
+    "Cook the macaroni in plenty of salted water until al dente and drain.",
+    "Melt the butter in a pan over medium-high heat. Stir in the flour and cook for 2 to 3 minutes until light golden.",
+    "Whisk in the milk a splash at a time to make a smooth, thickened sauce.",
+    "Turn the heat down a little and stir in about three quarters of the cheddar and mozzarella in batches until the sauce is smooth.",
+    "Stir in the kimchi juice, gochugaru and gochujang, season with salt and white pepper and turn off the heat.",
+    "Mix the macaroni with the chopped kimchi and fold in the cheese sauce.",
+    "Tip everything into the oven dish, sprinkle with the rest of the cheese and the panko and bake for 30 to 35 minutes until golden and bubbling. Let it rest for 8 to 10 minutes before serving."
+   ],
+   "tip": "Kids can grate the cheese and sprinkle on the panko. Leave out the gochugaru for them and use half the gochujang; young, mild kimchi is less spicy. If you still have the mak kimchi from Nº 01, this is a great way to use it up."
+  },
+  "kerstkoekjes-met-swirl": {
+   "title": "Christmas swirl cookies in red and green",
+   "dek": "Three layers of butter cookie dough, red, white and green, rolled into a log and coated in Christmas sprinkles. Sliced, they become spiral cookies with a hint of almond.",
+   "trend": {
+    "text": "Cookies for the Christmas tin, now that it's December."
+   },
+   "signal": {
+    "text": "Chelsweets started a series of Christmas cookie box recipes on 1 December with these swirl cookies; the reel got almost 51,000 likes and comments, more than 6 times the account's usual. Christmas cookies is a seasonal riser among the cooks we follow."
+   },
+   "spark": {
+    "text": "Back every autumn: now searched seven times as often as in summer."
+   },
+   "ingredients": [
+    {
+     "item": "unsalted butter, at room temperature"
+    },
+    {
+     "item": "granulated sugar"
+    },
+    {
+     "item": "large egg, at room temperature"
+    },
+    {
+     "item": "almond extract"
+    },
+    {
+     "item": "vanilla extract"
+    },
+    {
+     "item": "flour"
+    },
+    {
+     "item": "cornflour"
+    },
+    {
+     "item": "baking powder"
+    },
+    {
+     "item": "fine salt"
+    },
+    {
+     "item": "red and green gel food colouring"
+    },
+    {
+     "item": "Christmas sprinkles (about 1 cup)",
+     "group": "To finish"
+    }
+   ],
+   "mise": [
+    "Butter and egg at room temperature",
+    "Weigh the dry ingredients together",
+    "Two baking trays lined with baking paper"
+   ],
+   "steps": [
+    "Beat the butter and sugar for a few minutes on medium-high until paler. Mix in the egg, almond extract and vanilla.",
+    "On low speed, mix in the flour, cornflour, baking powder and salt until it just comes together.",
+    "Divide the dough into three equal parts of about 305 g. Leave one white, colour one red and one green with gel colouring. Press each part flat into a rectangle about 8 mm thick, wrap and chill for 30 minutes to firm up.",
+    "Preheat the oven to 175 °C.",
+    "Roll each part out between baking paper into a sheet of about 18 × 30 cm. Stack green, white and red on top of each other and roll gently over them so the layers stick together.",
+    "Trim the edges straight, cut one long side at an angle and, using the baking paper, roll the sheet up tightly into a log.",
+    "Roll the log in the sprinkles until fully covered; moisten it slightly if they don't stick. Cut into 8 mm slices and place them 5 cm apart on the trays. If the dough gets soft, chill it for 15 minutes.",
+    "Bake one tray at a time for 12 to 14 minutes, turning it halfway. Take them out when the tops are set and the edges are not yet brown. Cool for 15 minutes on the tray, then on a rack."
+   ],
+   "tip": "Kids can colour the dough, stack the layers and roll the log in the sprinkles. They keep well in a tin for 5 days; you can freeze unbaked dough for a month."
+  }
+ },
+ "ferment": {
+  "title": "Pickled radishes",
+  "lede": "Pink radishes spend a few days under a salty brine. They turn fresh and sour while staying crunchy, and the brine turns a pretty pink. Lovely next to a bowl of noodle soup or on a sandwich.",
+  "teaser": "Radishes in brine: fresh, sour and crunchy after a few days.",
+  "yield": "1 jar of 1 litre, about 400 g radishes",
+  "facts": [
+   {
+    "label": "Jar",
+    "value": "1 litre, glass"
+   },
+   {
+    "label": "Work",
+    "value": "15 min"
+   },
+   {
+    "label": "Counter",
+    "value": "usually 3–7 days, 18–22 °C"
+   },
+   {
+    "label": "Ready",
+    "value": "when it smells fresh and sour and the pH is 4.6 or lower"
+   },
+   {
+    "label": "Storage",
+    "value": "fridge, eat within 1 month"
+   },
+   {
+    "label": "Level",
+    "value": "Beginner, with pH strips"
+   }
+  ],
+  "science": [
+   "The brine is 5% salt to water (50 g per litre). That stops spoilage bacteria, while the lactic acid bacteria on the radishes cope with it fine. They turn the sugars in the radish into lactic acid.",
+   "Radish is not very acidic by nature. That's why you measure the acidity with a pH strip before the jar goes into the fridge: only at a pH of 4.6 or lower is it acidic enough to be safe.",
+   "The red colour from the skin dissolves into the brine, which turns pink. The radishes themselves get paler. That's normal."
+  ],
+  "timeline": [
+   {
+    "when": "Day 0",
+    "title": "Pack the jar",
+    "text": "Radishes in the jar, brine over them, everything under the liquid. Lid on loosely."
+   },
+   {
+    "when": "Day 1–3",
+    "title": "Bubbles",
+    "text": "The brine turns cloudy and pink, and bubbles rise. Open the lid briefly every day."
+   },
+   {
+    "when": "Day 3–7",
+    "title": "Taste and measure",
+    "text": "Does it smell fresh and sour? Measure the pH: 4.6 or lower and it can go into the fridge."
+   },
+   {
+    "when": "Week 2–4",
+    "title": "In the fridge",
+    "text": "The flavour gets more sour and rounder. Eat within a month."
+   }
+  ],
+  "ingredients": [
+   {
+    "item": "radishes, washed, stalks and roots removed, halved"
+   },
+   {
+    "item": "water (tap water is fine; let it stand or boil and cool it if it smells of chlorine)"
+   },
+   {
+    "item": "sea salt without iodine or anti-caking agent, weighed"
+   },
+   {
+    "item": "garlic cloves, crushed (optional)"
+   },
+   {
+    "item": "slice of fresh ginger or a few black peppercorns (optional)"
+   }
+  ],
+  "steps": [
+   "Wash a 1 litre glass jar, the lid and a small saucer or weight in hot soapy water and rinse with very hot water. Don't use copper, brass or zinc.",
+   "Dissolve {zout} salt in the water: that's the brine.",
+   "Put the radishes in the jar with the garlic and ginger. Pour the brine over until everything is covered and put the saucer or weight on top. Leave 5 cm of space to the rim and screw the lid on loosely.",
+   "Leave the jar on the counter at 18–22 °C, out of the sun. Open the lid briefly every day to let gas escape and check that everything is still under the liquid. If not, top up with brine of 50 g salt per litre of water.",
+   "If it smells fresh and sour after a few days, measure the pH with a strip. If it's 4.6 or lower, put the jar in the fridge. If it stays higher, wait another day or two and measure again.",
+   "Eat the radishes within a month. Always take them out with a clean spoon."
+  ],
+  "ok": "Small bubbles, cloudy pink liquid, a fresh sour smell and a pH of 4.6 or lower. A flat white film on the liquid (kahm yeast) is harmless: skim it off and make sure everything is under the brine. Pale radishes and pink brine are normal.",
+  "bad": "Fuzzy mould (green, blue, black, brown or white fuzz), slimy radishes or slimy liquid, or a rotten smell instead of a sour one: throw everything away, don't skim it off. Also throw it away if the pH stays above 4.6. When in doubt, throw it out.",
+  "kids": "Kids can wash and halve the radishes, weigh the salt and water, stir the brine and check the bubbles and pink colour every day. Let them dip the pH strip into the liquid themselves."
+ }
+}
