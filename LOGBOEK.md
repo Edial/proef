@@ -2,6 +2,14 @@
 
 Alles wat automatisch draait, per week, nieuwste eerst. Wordt na elke run bijgewerkt door de Action *Logboek* (`scripts/runlog.py`); de losse runs staan in `logs/runs/`. Tijden in Nederlandse tijd. *Te laat* = hoeveel later dan gepland GitHub de run startte. De controle staat er alleen in als hij faalde.
 
+## Week 50 · zaterdag 12 december 2026
+
+**Samenvatting:** 1 van 1 geplande runs te laat (max 11 u 25)
+
+| Wanneer | Wat | Te laat | Duur | Uitkomst | Details |
+|---|---|---|---|---|---|
+| ma 07-12 16:54 | [Instagram dagelijks](https://github.com/Edial/proef/actions/runs/47859862220) | 11 u 25 | 40 min | ✓ gelukt | Instagram-accounts: 117/185 · nieuwe berichten: 161 · trending op Instagram: 187 · waarvan groeit: 16 · top: Kookmutsjes: • BUTTER CHICKEN POTATO BREAD •; Fitwaffle: Nutella Christmas cookie pie 😍; Ryan Nordheimer: friends(not)giving potluck 🥰🦃 |
+
 ## Week 49 · zaterdag 5 december 2026
 
 **Samenvatting:** Nº 07 (2026-49): live om 07:29, in trek 5 van 5 (Instagram 4) · Nº 06 (2026-48): live om 21:18, in trek 5 van 5 (Instagram 4) · nieuwsbrief: verstuurd naar de lijst (za 07:29) · nieuwsbrief: al eerder verstuurd, niets gedaan (ma 21:19) · **1 mislukt** · 7 van 7 geplande runs te laat (max 23 u 35)
