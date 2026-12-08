@@ -4,10 +4,11 @@ Alles wat automatisch draait, per week, nieuwste eerst. Wordt na elke run bijgew
 
 ## Week 50 · zaterdag 12 december 2026
 
-**Samenvatting:** 1 van 1 geplande runs te laat (max 11 u 25)
+**Samenvatting:** 2 van 2 geplande runs te laat (max 11 u 25)
 
 | Wanneer | Wat | Te laat | Duur | Uitkomst | Details |
 |---|---|---|---|---|---|
+| di 08-12 16:45 | [Instagram dagelijks](https://github.com/Edial/proef/actions/runs/48097475989) | 11 u 16 | 48 min | ✓ gelukt | Instagram-accounts: 145/185 · nieuwe berichten: 141 · trending op Instagram: 189 · waarvan groeit: 18 · top: Kookmutsjes: • BUTTER CHICKEN POTATO BREAD •; Ryan Nordheimer: friends(not)giving potluck 🥰🦃; Fitwaffle: Nutella Christmas cookie pie 😍 |
 | ma 07-12 16:54 | [Instagram dagelijks](https://github.com/Edial/proef/actions/runs/47859862220) | 11 u 25 | 40 min | ✓ gelukt | Instagram-accounts: 117/185 · nieuwe berichten: 161 · trending op Instagram: 187 · waarvan groeit: 16 · top: Kookmutsjes: • BUTTER CHICKEN POTATO BREAD •; Fitwaffle: Nutella Christmas cookie pie 😍; Ryan Nordheimer: friends(not)giving potluck 🥰🦃 |
 
 ## Week 49 · zaterdag 5 december 2026
