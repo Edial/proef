@@ -1,0 +1,19 @@
+{
+ "workflow": "Instagram dagelijks",
+ "uitkomst": "success",
+ "aanleiding": "schedule",
+ "start": "2026-12-09T18:10:44+00:00",
+ "eind": "2026-12-09T19:05:18+00:00",
+ "duur_s": 3274,
+ "gepland": "2026-12-09T04:30:00+00:00",
+ "te_laat_min": 821,
+ "run": "https://github.com/Edial/proef/actions/runs/48370636978",
+ "run_id": 48370636978,
+ "details": {
+  "instagram_accounts": "163/185",
+  "berichten_nieuw": 185,
+  "trending": 188,
+  "groeit": 18,
+  "top": "Kookmutsjes: • BUTTER CHICKEN POTATO BREAD •; Ryan Nordheimer: friends(not)giving potluck 🥰🦃; Fitwaffle: Nutella Christmas cookie pie 😍"
+ }
+}
