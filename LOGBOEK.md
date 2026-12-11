@@ -4,10 +4,11 @@ Alles wat automatisch draait, per week, nieuwste eerst. Wordt na elke run bijgew
 
 ## Week 50 · zaterdag 12 december 2026
 
-**Samenvatting:** 4 van 4 geplande runs te laat (max 15 u 28)
+**Samenvatting:** 5 van 5 geplande runs te laat (max 16 u 41)
 
 | Wanneer | Wat | Te laat | Duur | Uitkomst | Details |
 |---|---|---|---|---|---|
+| vr 11-12 22:10 | [Instagram dagelijks](https://github.com/Edial/proef/actions/runs/48876463156) | 16 u 41 | 50 min | ✓ gelukt | Instagram-accounts: 150/185 · nieuwe berichten: 113 · trending op Instagram: 213 · waarvan groeit: 19 · top: Kookmutsjes: • BUTTER CHICKEN POTATO BREAD •; Ryan Nordheimer: friends(not)giving potluck 🥰🦃; Fitwaffle: Nutella Christmas cookie pie 😍 |
 | do 10-12 20:57 | [Instagram dagelijks](https://github.com/Edial/proef/actions/runs/48634278238) | 15 u 28 | 1 u 00 | ✓ gelukt | Instagram-accounts: 184/185 · nieuwe berichten: 211 · trending op Instagram: 208 · waarvan groeit: 19 · top: Kookmutsjes: • BUTTER CHICKEN POTATO BREAD •; Ryan Nordheimer: friends(not)giving potluck 🥰🦃; Fitwaffle: Nutella Christmas cookie pie 😍 |
 | wo 09-12 19:10 | [Instagram dagelijks](https://github.com/Edial/proef/actions/runs/48370636978) | 13 u 41 | 54 min | ✓ gelukt | Instagram-accounts: 163/185 · nieuwe berichten: 185 · trending op Instagram: 188 · waarvan groeit: 18 · top: Kookmutsjes: • BUTTER CHICKEN POTATO BREAD •; Ryan Nordheimer: friends(not)giving potluck 🥰🦃; Fitwaffle: Nutella Christmas cookie pie 😍 |
 | di 08-12 16:45 | [Instagram dagelijks](https://github.com/Edial/proef/actions/runs/48097475989) | 11 u 16 | 48 min | ✓ gelukt | Instagram-accounts: 145/185 · nieuwe berichten: 141 · trending op Instagram: 189 · waarvan groeit: 18 · top: Kookmutsjes: • BUTTER CHICKEN POTATO BREAD •; Ryan Nordheimer: friends(not)giving potluck 🥰🦃; Fitwaffle: Nutella Christmas cookie pie 😍 |
