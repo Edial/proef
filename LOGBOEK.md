@@ -4,10 +4,11 @@ Alles wat automatisch draait, per week, nieuwste eerst. Wordt na elke run bijgew
 
 ## Week 50 · zaterdag 12 december 2026
 
-**Samenvatting:** Nº 08 (2026-50): live om 07:27, in trek 5 van 5 (Instagram 4) · nieuwsbrief: verstuurd naar de lijst (za 07:28) · 6 van 6 geplande runs te laat (max 16 u 41)
+**Samenvatting:** Nº 08 (2026-50): live om 07:27, in trek 5 van 5 (Instagram 4) · nieuwsbrief: verstuurd naar de lijst (za 07:28) · 7 van 7 geplande runs te laat (max 16 u 41)
 
 | Wanneer | Wat | Te laat | Duur | Uitkomst | Details |
 |---|---|---|---|---|---|
+| za 12-12 20:56 | [Instagram dagelijks](https://github.com/Edial/proef/actions/runs/49019127382) | 15 u 26 | 1 u 01 | ✓ gelukt | Instagram-accounts: 184/185 · nieuwe berichten: 109 · trending op Instagram: 204 · waarvan groeit: 18 · top: Kookmutsjes: • BUTTER CHICKEN POTATO BREAD •; Kookmutsjes: • KAAS-PESTOBROODJES UIT DE PAN •; The Banana Diaries: The easiest NO BAKE Biscoff Cheesecake!! |
 | za 12-12 12:42 | [Bronnen ophalen](https://github.com/Edial/proef/actions/runs/48970051223) | 13 u 42 | 43 min | ✓ gelukt | Instagram-accounts: 112/185 · nieuwe berichten: 563 · bronnen: 238 · stijgers: 60 · met Google-label: 39 |
 | za 12-12 07:27 | [Nieuwsbrief](https://github.com/Edial/proef/actions/runs/48941650716) |  | 58 s | ✓ gelukt | nieuwsbrief: verstuurd naar de lijst · onderwerp: 🧀 Kaas-pestobroodjes uit de pan en ijsbeerkoekjes ❄️ |
 | za 12-12 07:12 | [Trends en foto's meten](https://github.com/Edial/proef/actions/runs/48940267200) |  | 15 min | ✓ gelukt | Nº 08 (2026-50) · in trek: 5 van 5 · Google: 2 · Instagram: 4 · labels: Dalend+IG, Stabiel+IG, Stabiel+IG, Seizoen, Seizoen+IG · trendregel: ok · live: ja · concept binnen: 07:11 |
