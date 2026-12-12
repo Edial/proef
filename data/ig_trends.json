@@ -1,24 +1,24 @@
 {
- "generated": "2026-12-11",
- "hits": 213,
- "makers": 68,
+ "generated": "2026-12-12",
+ "hits": 198,
+ "makers": 71,
  "themes": [
   {
    "label": "koekjes",
-   "makers": 21,
-   "posts": 34,
-   "likes": 1201241,
+   "makers": 20,
+   "posts": 30,
+   "likes": 1001237,
    "names": [
     "The Banana Diaries",
-    "Fitwaffle",
-    "The Little Blog of Vegan"
+    "The Little Blog of Vegan",
+    "Justine Snacks"
    ]
   },
   {
    "label": "saus en dip",
    "makers": 20,
    "posts": 30,
-   "likes": 800426,
+   "likes": 800630,
    "names": [
     "Ryan Nordheimer",
     "Kookmutsjes",
@@ -26,10 +26,21 @@
    ]
   },
   {
+   "label": "chocolade",
+   "makers": 17,
+   "posts": 25,
+   "likes": 565004,
+   "names": [
+    "The Banana Diaries",
+    "Butternut Bakery",
+    "Life, Love and Sugar"
+   ]
+  },
+  {
    "label": "chili en pittig",
-   "makers": 18,
-   "posts": 26,
-   "likes": 466526,
+   "makers": 17,
+   "posts": 24,
+   "likes": 465221,
    "names": [
     "Ryan Nordheimer",
     "Butternut Bakery",
@@ -38,9 +49,9 @@
   },
   {
    "label": "kaas",
-   "makers": 16,
-   "posts": 33,
-   "likes": 1891245,
+   "makers": 15,
+   "posts": 29,
+   "likes": 1888971,
    "names": [
     "Kookmutsjes",
     "The Banana Diaries",
@@ -49,42 +60,20 @@
   },
   {
    "label": "taart en pie",
-   "makers": 16,
-   "posts": 27,
-   "likes": 1267571,
+   "makers": 15,
+   "posts": 26,
+   "likes": 1011054,
    "names": [
     "The Banana Diaries",
     "Ryan Nordheimer",
-    "Fitwaffle"
-   ]
-  },
-  {
-   "label": "wraps en broodjes",
-   "makers": 16,
-   "posts": 23,
-   "likes": 1062339,
-   "names": [
-    "Kookmutsjes",
-    "Rachel Ama",
-    "Bon Appétit"
-   ]
-  },
-  {
-   "label": "chocolade",
-   "makers": 15,
-   "posts": 25,
-   "likes": 547092,
-   "names": [
-    "The Banana Diaries",
-    "Butternut Bakery",
-    "Life, Love and Sugar"
+    "The Little Blog of Vegan"
    ]
   },
   {
    "label": "kip",
    "makers": 14,
-   "posts": 22,
-   "likes": 1261763,
+   "posts": 21,
+   "likes": 1263947,
    "names": [
     "Kookmutsjes",
     "Ryan Nordheimer",
@@ -92,10 +81,21 @@
    ]
   },
   {
+   "label": "wraps en broodjes",
+   "makers": 14,
+   "posts": 20,
+   "likes": 1054567,
+   "names": [
+    "Kookmutsjes",
+    "Rachel Ama",
+    "Bon Appétit"
+   ]
+  },
+  {
    "label": "cake",
    "makers": 13,
    "posts": 25,
-   "likes": 502015,
+   "likes": 496736,
    "names": [
     "Lauren Dozier",
     "Nigella Lawson",
@@ -104,9 +104,9 @@
   },
   {
    "label": "ontbijt",
-   "makers": 11,
-   "posts": 13,
-   "likes": 233287,
+   "makers": 10,
+   "posts": 12,
+   "likes": 223633,
    "names": [
     "Ryan Nordheimer",
     "Kalejunkie",
@@ -116,8 +116,8 @@
   {
    "label": "aardappel",
    "makers": 9,
-   "posts": 15,
-   "likes": 1303661,
+   "posts": 14,
+   "likes": 1296251,
    "names": [
     "Kookmutsjes",
     "Ryan Nordheimer",
@@ -128,7 +128,7 @@
    "label": "rundvlees",
    "makers": 9,
    "posts": 10,
-   "likes": 1008072,
+   "likes": 1008205,
    "names": [
     "Kookmutsjes",
     "Olive Magazine",
