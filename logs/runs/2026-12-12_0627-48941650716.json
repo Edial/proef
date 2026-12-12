@@ -1,0 +1,16 @@
+{
+ "workflow": "Nieuwsbrief",
+ "uitkomst": "success",
+ "aanleiding": "workflow_run",
+ "start": "2026-12-12T06:27:35+00:00",
+ "eind": "2026-12-12T06:28:33+00:00",
+ "duur_s": 58,
+ "gepland": null,
+ "te_laat_min": null,
+ "run": "https://github.com/Edial/proef/actions/runs/48941650716",
+ "run_id": 48941650716,
+ "details": {
+  "onderwerp": "🧀 Kaas-pestobroodjes uit de pan en ijsbeerkoekjes ❄️",
+  "nieuwsbrief": "verstuurd naar de lijst"
+ }
+}
