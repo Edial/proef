@@ -1,0 +1,229 @@
+{
+  "intro": "December has begun: rolls come out of the frying pan and polar bears out of the oven. There are also sprouts with sausage and apple, crispy chicken with a fresh salad piled on top, and a pot pie under a roof of puff pastry.",
+  "recipes": {
+    "kaas-pestobroodjes-uit-de-pan": {
+      "title": "Cheese and pesto pan rolls",
+      "dek": "Soft yeasted dough folded around a slice of cheese and a spoonful of green pesto. They turn golden in the frying pan, no oven needed.",
+      "trend": { "text": "A Dutch recipe that lots of people are watching this week." },
+      "signal": { "text": "Kookmutsjes posted these rolls on 6 December. Within a few days the reel passed 250,000 likes and comments, 27 times the account's usual reach. The full recipe, in grams, is on their own site." },
+      "ingredients": [
+        { "item": "milk, lukewarm", "group": "Dough" },
+        { "item": "water, lukewarm", "group": "Dough" },
+        { "item": "granulated sugar", "group": "Dough" },
+        { "item": "instant yeast (or 20 g fresh yeast)", "group": "Dough" },
+        { "item": "plain flour", "group": "Dough" },
+        { "item": "salt", "group": "Dough" },
+        { "item": "slices of cheese", "group": "Filling" },
+        { "item": "green pesto", "group": "Filling" },
+        { "item": "neutral oil, for greasing and frying", "group": "Filling" }
+      ],
+      "mise": [
+        "Warm the milk and water until lukewarm",
+        "Weigh out the flour and salt",
+        "Set out the cheese slices and pesto",
+        "Line a rack with baking paper"
+      ],
+      "steps": [
+        "Stir the lukewarm milk, water, sugar and yeast together in a large bowl. Leave for 5 minutes.",
+        "Add the flour and salt and knead for 10 to 12 minutes, by hand or with a mixer, until smooth. Cover and leave to rise for about 1 hour, until doubled in size.",
+        "Divide the dough into 8 pieces of about 80 g and roll them into balls.",
+        "Press each ball into a circle on a lightly oiled worktop. Lay a slice of cheese on the left half and spread a spoonful of pesto on it.",
+        "Fold in the top and bottom, then the left side, and fold the right side over it. Press the edges firmly closed and place the roll on the baking paper. Repeat with the rest.",
+        "Heat a frying pan over a medium-high heat and grease it lightly. Cook the rolls for 3 to 4 minutes per side, until golden and cooked through. Eat warm."
+      ],
+      "tip": "Children can roll the balls, press them flat, add the cheese and pesto and fold the parcels shut. No pesto? A thin layer of tomato purée with oregano works too."
+    },
+    "krokante-kip-caesar-stapel": {
+      "title": "Crispy chicken with Caesar salad on top",
+      "dek": "Thin chicken breast in a panko crust, with a four-ingredient white sauce and a pile of Caesar salad on top.",
+      "trend": { "text": "Posted on 1 December, and growing fast since." },
+      "signal": { "text": "Pinch of Yum posted the reel about this white sauce on 1 December, the same day the recipe went up on the site. The post is still gaining about 22,000 likes and comments a week and has passed 41,000." },
+      "ingredients": [
+        { "item": "Greek yoghurt", "group": "White sauce" },
+        { "item": "mayonnaise", "group": "White sauce" },
+        { "item": "garlic clove, grated", "group": "White sauce" },
+        { "item": "brine from a jar of gherkins or pepperoncini (or from this week's carrot sticks)", "group": "White sauce" },
+        { "item": "thin chicken breast (slices or escalopes)", "group": "Chicken" },
+        { "item": "plain flour", "group": "Chicken" },
+        { "item": "eggs", "group": "Chicken" },
+        { "item": "water", "group": "Chicken" },
+        { "item": "panko", "group": "Chicken" },
+        { "item": "dried breadcrumbs (or more panko)", "group": "Chicken" },
+        { "item": "garlic powder", "group": "Chicken" },
+        { "item": "salt, divided", "group": "Chicken" },
+        { "item": "olive or sunflower oil, for frying", "group": "Chicken" },
+        { "item": "head of romaine lettuce (about 250 g), shredded", "group": "Salad" },
+        { "item": "Caesar dressing", "group": "Salad" },
+        { "item": "croutons", "group": "Salad" },
+        { "item": "Parmesan, freshly grated", "group": "Salad" }
+      ],
+      "mise": [
+        "Three shallow plates: flour, egg, panko",
+        "Pat the chicken dry, flatten if needed",
+        "Shred the lettuce, grate the Parmesan",
+        "Rack or plate with kitchen paper ready"
+      ],
+      "steps": [
+        "Stir the yoghurt, mayonnaise, garlic and brine until smooth. Season with a pinch of salt.",
+        "Mix the flour with 3 g salt on the first plate. Beat the eggs with the water on the second. Mix the panko, breadcrumbs, garlic powder and 5 g salt on the third.",
+        "Pat the chicken dry. If it is thick, slice it in half horizontally or pound it flat. Dip each piece in the flour, then the egg, and press it firmly into the panko on both sides.",
+        "Pour 1 to 2 cm of oil into a large frying pan and heat over a medium-high heat. Fry the chicken one or two pieces at a time for a few minutes per side, until golden and cooked through (74 °C inside). Drain on kitchen paper.",
+        "Toss the lettuce with the dressing and croutons; break large croutons up a little first.",
+        "Put a piece of chicken on each plate, spoon over some white sauce and pile the salad on top. Grate over more Parmesan."
+      ],
+      "tip": "Children can dip the chicken in flour, egg and panko (wash hands afterwards!) and stir the sauce. Let them build their own stack; anyone who doesn't fancy salad can dip the chicken in the sauce."
+    },
+    "spruitjes-worst-appel-salie": {
+      "title": "Sprouts with sausage, apple and crispy sage",
+      "dek": "Briefly boiled sprouts, fried with crumbled sausage, onion and sweet apple, with a splash of Worcestershire sauce and crispy sage leaves on top.",
+      "trend": { "text": "Jamie's first Christmas side dish of the year, widely watched." },
+      "signal": { "text": "Jamie Oliver is sharing a theme every week until Christmas and started on 29 November with side dishes: his sprouts with sausage and apple. The reel is still gaining more than 15,000 likes and comments a week. The recipe is free on his site." },
+      "ingredients": [
+        { "item": "Brussels sprouts" },
+        { "item": "fresh coarse sausages (about 140 g)" },
+        { "item": "fresh sage (half a bunch)" },
+        { "item": "unsalted butter" },
+        { "item": "onion" },
+        { "item": "sweet eating apple" },
+        { "item": "Worcestershire sauce" }
+      ],
+      "mise": [
+        "Large pan of salted water on to boil",
+        "Trim the sprouts, halve the big ones",
+        "Onion in thin rings, apple in small dice",
+        "Pick the sage leaves"
+      ],
+      "steps": [
+        "Boil the sprouts for 5 minutes in plenty of salted water. Drain and leave to steam dry in the colander.",
+        "Melt the butter in a large frying pan over a medium-low heat. Fry half the sage leaves for 3 minutes until crisp, then lift them into a small bowl.",
+        "Squeeze the sausage meat out of the skins into the same pan and break it up with a spoon. Fry for 3 to 5 minutes until golden and crisp.",
+        "Finely chop the rest of the sage. Add the onion and chopped sage to the pan and cook for 5 minutes over a medium-high heat, until the onion has softened.",
+        "Stir in the apple and the sprouts, sprinkle over the Worcestershire sauce and toss until everything is hot.",
+        "Tip onto a platter and scatter over the crispy sage."
+      ],
+      "tip": "Children can trim the sprouts (pulling off the outer leaves) and squeeze the sausage meat out of the skins. Unsure about sprouts? Halve them, so they catch more of the sausage and apple."
+    },
+    "kip-pot-pie-bladerdeeg": {
+      "title": "Chicken pot pie under a puff pastry roof",
+      "dek": "Chicken, carrot, celery and peas in a creamy sauce, all in one pan. Squares of puff pastry go on top like roof tiles, then everything goes in the oven.",
+      "trend": { "text": "Back every autumn, and many cooks are making it now." },
+      "signal": { "text": "Pot pie was made by 10 cooks in our network over the last 30 days, up from 2 the month before. Worldwide it is now searched three times as often as in summer. This version from I Am A Food Blog lays loose squares of puff pastry on the filling, so there is nothing to roll out or fit." },
+      "ingredients": [
+        { "item": "sheet of fresh puff pastry (about 275 g), cold" },
+        { "item": "unsalted butter" },
+        { "item": "carrot, diced (about 2 large)" },
+        { "item": "celery, diced (about 3 sticks)" },
+        { "item": "onion, diced (1 large)" },
+        { "item": "plain flour" },
+        { "item": "garlic powder" },
+        { "item": "salt, plus more to taste" },
+        { "item": "freshly ground black pepper" },
+        { "item": "whole milk" },
+        { "item": "chicken stock powder" },
+        { "item": "frozen peas" },
+        { "item": "cooked shredded chicken (from about 700 g chicken thighs or 1 large roast chicken)" },
+        { "item": "egg, for brushing" },
+        { "item": "water or cream, for brushing" }
+      ],
+      "mise": [
+        "Oven to 220 °C; ovenproof casserole or deep pan",
+        "Puff pastry in 4 × 5 cm squares, kept cold",
+        "Dice the carrot, celery and onion",
+        "Measure the milk and stir in the stock powder"
+      ],
+      "steps": [
+        "Cut the cold puff pastry with a sharp knife into rectangles of about 4 by 5 cm. Lay them side by side on baking paper and keep them in the fridge while you make the filling.",
+        "Melt the butter in a large ovenproof pan over a medium heat. Cook the carrot, celery and onion for 4 to 5 minutes until slightly softened.",
+        "Sprinkle over the flour, garlic powder, salt and pepper and stir for 2 minutes, until no flour is visible and the vegetables are coated in a golden paste.",
+        "Pour in the milk with the stock powder in a thin stream, stirring all the time. Bring to a gentle simmer and stir for about 5 minutes, until the sauce is thick and glossy.",
+        "Stir in the chicken and peas and heat through for 3 to 4 minutes. Taste and season with salt.",
+        "Turn off the heat and lay the pastry squares over the whole filling, overlapping like roof tiles. Beat the egg with the water or cream and brush the top of the pastry.",
+        "Put the pan on a baking tray and bake for 20 to 25 minutes, until the pastry is golden and the filling is bubbling. Leave to stand for 5 to 10 minutes before serving."
+      ],
+      "tip": "Children can pull the cooked chicken apart, weigh the peas and lay the pastry squares like roof tiles. Leftovers? Reheat in the oven the next day so the pastry crisps up again."
+    },
+    "ijsbeerkoekjes": {
+      "title": "Polar bear cookies",
+      "dek": "Round cream cheese cookies with ears, a layer of buttercream and sugar for a white coat. A chocolate chip makes the nose.",
+      "trend": { "text": "From the Christmas cookie box Chelsweets is showing now." },
+      "signal": { "text": "On 22 November Chelsweets showed her 2026 Christmas cookie box: twelve cookies and more than 42,000 likes and comments, five times her usual reach. Christmas cookies are a seasonal riser among the cooks we follow this month: 12 cooks, up from less than 1 the month before." },
+      "ingredients": [
+        { "item": "unsalted butter, at room temperature", "group": "Cookies" },
+        { "item": "full-fat cream cheese, at room temperature", "group": "Cookies" },
+        { "item": "granulated sugar", "group": "Cookies" },
+        { "item": "large egg, at room temperature", "group": "Cookies" },
+        { "item": "vanilla extract", "group": "Cookies" },
+        { "item": "plain flour", "group": "Cookies" },
+        { "item": "cornflour", "group": "Cookies" },
+        { "item": "baking powder", "group": "Cookies" },
+        { "item": "fine salt", "group": "Cookies" },
+        { "item": "unsalted butter, at room temperature", "group": "Buttercream" },
+        { "item": "vanilla extract", "group": "Buttercream" },
+        { "item": "fine salt", "group": "Buttercream" },
+        { "item": "icing sugar", "group": "Buttercream" },
+        { "item": "double cream, at room temperature", "group": "Buttercream" },
+        { "item": "coarse white sanding sugar (or granulated sugar)", "group": "Decoration" },
+        { "item": "large dark chocolate chips", "group": "Decoration" },
+        { "item": "round black and pink or red sprinkles", "group": "Decoration" }
+      ],
+      "mise": [
+        "Butter, cream cheese, egg and cream at room temperature",
+        "Flour, cornflour, baking powder and salt mixed",
+        "Lined baking trays; 6 cm round cutter",
+        "Small cap or 1 cm cutter for the ears"
+      ],
+      "steps": [
+        "Beat 170 g butter and the cream cheese until smooth. Beat in the sugar until the mixture is paler, then the egg and vanilla.",
+        "Mix in the flour mixture in two goes on low speed, just until no flour is visible. The dough will be sticky. Divide it into two flat slabs, wrap them and chill for 2 hours in the fridge (or 30 minutes in the freezer).",
+        "Preheat the oven to 175 °C. Roll out one slab on a floured worktop to 8 mm thick and cut out 6 cm circles. Place them 2 to 3 cm apart on the tray.",
+        "Cut small 1 cm circles from the scraps for the ears; you need two per bear. Use the same cap to cut a small bite out of each so they sit snugly against the big circle, and press two onto the top of each cookie.",
+        "Bake one tray at a time for 12 to 14 minutes, until the cookies are cooked but the edges are not yet brown. Cool for 15 minutes on the tray, then completely on a rack. Repeat with the second slab and the scraps (chill them again first).",
+        "For the buttercream, beat 226 g butter for 30 seconds until smooth and mix in the vanilla and salt. Mix in the icing sugar and cream on low speed. Too thick? Add a tablespoon of cream. Too thin? Add some icing sugar. Spoon into a piping bag and snip a 1 cm opening.",
+        "Pipe a thin layer of buttercream on a cooled cookie and press the top into the sanding sugar. Pipe a small oval near the bottom for the muzzle, press in a chocolate chip for the nose and make eyes with black sprinkles and ears with pink ones."
+      ],
+      "tip": "Children can cut out the circles and ears, dip the cookies in sugar and give every bear its own face. Make the dough a day ahead to keep baking day short."
+    }
+  },
+  "ferment": {
+    "title": "Carrot sticks with ginger",
+    "lede": "Winter carrots cut into sticks go under a salty brine with slices of ginger for a week or two. They turn fresh and sour and stay crunchy. Good as a snack or on a sandwich, and the sour brine makes the white sauce for this week's crispy chicken.",
+    "teaser": "Carrot sticks with ginger in brine, fresh, sour and crunchy after two weeks.",
+    "yield": "1 jar of 1 litre, about 500 g carrots",
+    "facts": [
+      { "label": "Jar", "value": "1 litre, glass" },
+      { "label": "Work", "value": "20 min" },
+      { "label": "Counter", "value": "10–14 days, 20–22 °C" },
+      { "label": "Ready", "value": "when it smells fresh and sour and the pH is 4.6 or lower" },
+      { "label": "Storage", "value": "fridge, eat within 1 month" },
+      { "label": "Level", "value": "Beginner, with pH strips" }
+    ],
+    "science": [
+      "The salt is 2.5% of the carrots and water together. That holds back spoilage bacteria, while the lactic acid bacteria that live on the carrots cope with it well. They turn the sugars in the carrots into lactic acid, which makes the sticks sour and keeps them safe.",
+      "Carrots are naturally low in acid. That is why you check with a pH strip before the jar goes into the fridge: only at a pH of 4.6 or lower is it acidic enough to be safe.",
+      "Sticks rather than grated carrot: they stay crunchier and ferment more calmly. If it still doesn't smell sour after 3 weeks, something has gone wrong and you throw it all away."
+    ],
+    "timeline": [
+      { "when": "Day 0", "title": "Pack the jar", "text": "Carrots and ginger upright in the jar, brine over the top, everything under the liquid. Lid on loosely." },
+      { "when": "Days 2–5", "title": "Bubbles", "text": "The brine turns cloudy and bubbles rise. Open the lid briefly every day to let the gas out." },
+      { "when": "Days 10–14", "title": "Taste and test", "text": "Does it smell fresh and sour? Then test the pH. At 4.6 or lower the jar can go, closed, into the fridge." },
+      { "when": "After that", "title": "Fridge", "text": "Eat within a month. The brine is good in sauces and dressings." }
+    ],
+    "ingredients": [
+      { "item": "winter carrots, peeled, cut into sticks about 1 cm thick and a little shorter than the jar" },
+      { "item": "water (tap water is fine; let it stand, or boil and cool it, if it smells of chlorine)" },
+      { "item": "sea salt without iodine or anti-caking agent" },
+      { "item": "fresh ginger, thinly sliced" }
+    ],
+    "steps": [
+      "Wash a 1 litre glass jar, its lid and a small saucer or weight in hot soapy water and rinse with very hot water. Don't use copper, brass or zinc.",
+      "Dissolve {zout} salt in the water: this is the brine. Weigh the salt, don't guess.",
+      "Stand the carrot sticks upright and tightly packed in the jar, with the ginger slices in between. Leave 5 cm of space at the top.",
+      "Pour over the brine until everything is covered. Put the saucer or weight on top so nothing pokes above the liquid. If you run short, dissolve 25 g salt in 1 litre of water and top up with that.",
+      "Rest the lid loosely on the jar so gas can escape, and stand it on a plate on the counter at 20–22 °C, out of the sun.",
+      "Check every day that everything is still under the brine and let the gas out. After 10 to 14 days it smells fresh and sour: test it with a pH strip. At 4.6 or lower, screw the lid shut and put the jar in the fridge."
+    ],
+    "ok": "Small bubbles, cloudy liquid, a fresh sour smell and a pH of 4.6 or lower. A flat white film on the liquid (kahm yeast) is harmless: skim it off and make sure everything is under the brine. Slightly softer carrots that smell clean and sour are safe.",
+    "bad": "Fuzzy mould (green, blue, black, brown or white fuzz), slimy carrots or slimy liquid, or a rotten smell instead of a sour one: throw it all away, don't skim it. Also throw it away if the pH stays above 4.6 or it doesn't smell sour after 3 weeks. If in doubt, throw it out.",
+    "kids": "Children can wash the carrots, weigh the salt and water, stir the brine and fit the sticks into the jar like a puzzle. Let them count the bubbles every day and dip the pH strip in the liquid themselves at the end."
+  }
+}
