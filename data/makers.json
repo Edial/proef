@@ -56,6 +56,13 @@
    "country": "CA",
    "affiliation": "blog"
   },
+  "jamie-oliver": {
+   "name": "Jamie Oliver",
+   "site": "https://www.jamieoliver.com",
+   "instagram": "jamieoliver",
+   "country": "GB",
+   "affiliation": "UK"
+  },
   "just-one-cookbook": {
    "name": "Just One Cookbook",
    "person": "Namiko Hirasawa Chen",
@@ -124,6 +131,12 @@
    "country": "US",
    "affiliation": "blog"
   },
+  "pinch-of-yum": {
+   "name": "Pinch of Yum",
+   "site": "https://pinchofyum.com",
+   "instagram": "pinchofyum",
+   "country": "US"
+  },
   "rachel-ama": {
    "name": "Rachel Ama",
    "site": "https://www.rachelama.com",
@@ -169,6 +182,11 @@
   }
  },
  "recipes": {
+  "kaas-pestobroodjes-uit-de-pan": "kookmutsjes",
+  "krokante-kip-caesar-stapel": "pinch-of-yum",
+  "spruitjes-worst-appel-salie": "jamie-oliver",
+  "kip-pot-pie-bladerdeeg": "i-am-a-food-blog",
+  "ijsbeerkoekjes": "chelsweets",
   "aardappelpakketjes-gehakt": "kookmutsjes",
   "yang-chun-noedelsoep": "the-woks-of-life",
   "ragu-gerookte-aubergine-walnoot": "rachel-ama",

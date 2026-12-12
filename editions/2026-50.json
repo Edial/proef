@@ -5,18 +5,50 @@
   "week": 50,
   "date": "2026-12-12",
   "intro": "De decembermaand is begonnen: er komen broodjes uit de koekenpan en ijsberen uit de oven. Verder staan er spruitjes met worst en appel op tafel, krokante kip met een frisse salade erop en een pot pie onder een dak van bladerdeeg.",
-  "cover": { "color": "moss" },
+  "cover": {
+    "color": "moss"
+  },
   "mail": {
     "subject": "🧀 Kaas-pestobroodjes uit de pan en ijsbeerkoekjes ❄️",
     "preview": "Plus krokante kip met caesarsalade, spruitjes met worst en appel, en kip-pot pie onder bladerdeeg."
   },
   "watch": [
-    { "term": "leek mushroom butter bean pie", "source": "Food52", "url": "https://www.instagram.com/reel/Df0Hw99GWrH/", "note": "trending op Instagram (5,4×), maar de receptpagina op food52.com weigerde onze tools; niet gekozen" },
-    { "term": "spice bag", "source": "Bon Appétit", "url": "https://www.bonappetit.com/story/irish-spice-bags-are-taking-over-the-world", "note": "trending op Instagram (9,6×); alleen een verhaal, geen recept" },
-    { "term": "seattle teriyaki", "source": "Bon Appétit", "url": "https://www.instagram.com/reel/DggKqTeue7F/", "note": "trending op Instagram (19,1×); alleen een verhaal, geen recept" },
-    { "term": "biscoff cheesecake", "source": "The Banana Diaries", "url": "https://www.instagram.com/reel/DgIbZzIR95q/", "note": "trending op Instagram (10,7×), zoet; we kozen een koekje" },
-    { "term": "french onion mac and cheese", "source": "Ryan Nordheimer", "url": "https://www.instagram.com/reel/DgFwV8qxwnS/", "note": "grootste hit (21×), maar de recepten staan achter een betaalmuur op Substack" },
-    { "term": "christmas cookies", "source": "Sally's Baking Addiction", "url": "https://www.instagram.com/p/DgTN1K7lErE/", "note": "trending op Instagram (5,5×), maar de site weigerde onze tools" }
+    {
+      "term": "leek mushroom butter bean pie",
+      "source": "Food52",
+      "url": "https://www.instagram.com/reel/Df0Hw99GWrH/",
+      "note": "trending op Instagram (5,4×), maar de receptpagina op food52.com weigerde onze tools; niet gekozen"
+    },
+    {
+      "term": "spice bag",
+      "source": "Bon Appétit",
+      "url": "https://www.bonappetit.com/story/irish-spice-bags-are-taking-over-the-world",
+      "note": "trending op Instagram (9,6×); alleen een verhaal, geen recept"
+    },
+    {
+      "term": "seattle teriyaki",
+      "source": "Bon Appétit",
+      "url": "https://www.instagram.com/reel/DggKqTeue7F/",
+      "note": "trending op Instagram (19,1×); alleen een verhaal, geen recept"
+    },
+    {
+      "term": "biscoff cheesecake",
+      "source": "The Banana Diaries",
+      "url": "https://www.instagram.com/reel/DgIbZzIR95q/",
+      "note": "trending op Instagram (10,7×), zoet; we kozen een koekje"
+    },
+    {
+      "term": "french onion mac and cheese",
+      "source": "Ryan Nordheimer",
+      "url": "https://www.instagram.com/reel/DgFwV8qxwnS/",
+      "note": "grootste hit (21×), maar de recepten staan achter een betaalmuur op Substack"
+    },
+    {
+      "term": "christmas cookies",
+      "source": "Sally's Baking Addiction",
+      "url": "https://www.instagram.com/p/DgTN1K7lErE/",
+      "note": "trending op Instagram (5,5×), maar de site weigerde onze tools"
+    }
   ],
   "recipes": [
     {
@@ -27,38 +59,111 @@
       "minutes": 110,
       "servings": 8,
       "servingsLabel": "broodjes",
-      "tags": ["Kindvriendelijk", "Vegetarisch", "Zonder oven"],
+      "tags": [
+        "Kindvriendelijk",
+        "Vegetarisch",
+        "Zonder oven"
+      ],
       "tint": "mustard",
       "glyph": "包",
       "native": "",
       "roman": "",
-      "trend": { "source": "Instagram", "text": "Een Nederlands recept dat deze week veel bekeken wordt." },
+      "trend": {
+        "source": "Instagram",
+        "text": "Een Nederlands recept dat deze week veel bekeken wordt."
+      },
       "signal": {
         "source": "Kookmutsjes",
         "text": "Kookmutsjes zette deze broodjes op 6 december online. De reel haalde in een paar dagen ruim 250.000 likes en reacties, 27 keer zoveel als normaal voor het account. Het hele recept staat met grammen op hun eigen site."
       },
       "source": "kookmutsjes",
-      "trendTerms": ["pesto broodjes", "pesto rolls"],
+      "trendTerms": [
+        "pesto broodjes",
+        "pesto rolls"
+      ],
       "signals": [
-        { "source": "Instagram", "metric": "likes", "value": 250145, "unit": "likes+reacties", "period": "2026-12-06 t/m 2026-12-11", "geo": "world", "url": "https://www.instagram.com/reel/Dgm4nGWPdhu/", "note": "27,4× het normale bereik van Kookmutsjes" }
+        {
+          "source": "Instagram",
+          "metric": "likes",
+          "value": 250145,
+          "unit": "likes+reacties",
+          "period": "2026-12-06 t/m 2026-12-11",
+          "geo": "world",
+          "url": "https://www.instagram.com/reel/Dgm4nGWPdhu/",
+          "note": "27,4× het normale bereik van Kookmutsjes"
+        }
       ],
       "links": [
-        { "label": "Kookmutsjes op Instagram · Kaas-pestobroodjes uit de pan", "url": "https://www.instagram.com/reel/Dgm4nGWPdhu/" },
-        { "label": "Kookmutsjes · Kaas-Pestobroodjes uit de Pan", "url": "https://kookmutsjes.com/recept/kaas-pestobroodjes-uit-de-pan/" }
+        {
+          "label": "Kookmutsjes op Instagram · Kaas-pestobroodjes uit de pan",
+          "url": "https://www.instagram.com/reel/Dgm4nGWPdhu/"
+        },
+        {
+          "label": "Kookmutsjes · Kaas-Pestobroodjes uit de Pan",
+          "url": "https://kookmutsjes.com/recept/kaas-pestobroodjes-uit-de-pan/"
+        }
       ],
       "instagram": "https://www.instagram.com/reel/Dgm4nGWPdhu/",
       "photo": "https://kookmutsjes.com/wp-content/uploads/2026/12/kaas-pestobroodjes-uit-de-pan.jpg",
-      "photoCredit": { "label": "Kookmutsjes", "url": "https://kookmutsjes.com/recept/kaas-pestobroodjes-uit-de-pan/" },
+      "photoCredit": {
+        "label": "Kookmutsjes",
+        "url": "https://kookmutsjes.com/recept/kaas-pestobroodjes-uit-de-pan/"
+      },
       "ingredients": [
-        { "qty": 125, "unit": "ml", "item": "melk, lauwwarm", "group": "Deeg" },
-        { "qty": 125, "unit": "ml", "item": "water, lauwwarm", "group": "Deeg" },
-        { "qty": 10, "unit": "g", "item": "kristalsuiker", "group": "Deeg" },
-        { "qty": 7, "unit": "g", "item": "gedroogde gist (of 20 g verse gist)", "group": "Deeg" },
-        { "qty": 350, "unit": "g", "item": "patentbloem", "group": "Deeg" },
-        { "qty": 5, "unit": "g", "item": "zout", "group": "Deeg" },
-        { "qty": 8, "unit": "", "item": "plakjes kaas", "group": "Vulling" },
-        { "qty": 75, "unit": "g", "item": "groene pesto", "group": "Vulling" },
-        { "qty": null, "unit": "", "item": "neutrale olie, om in te vetten en te bakken", "group": "Vulling" }
+        {
+          "qty": 125,
+          "unit": "ml",
+          "item": "melk, lauwwarm",
+          "group": "Deeg"
+        },
+        {
+          "qty": 125,
+          "unit": "ml",
+          "item": "water, lauwwarm",
+          "group": "Deeg"
+        },
+        {
+          "qty": 10,
+          "unit": "g",
+          "item": "kristalsuiker",
+          "group": "Deeg"
+        },
+        {
+          "qty": 7,
+          "unit": "g",
+          "item": "gedroogde gist (of 20 g verse gist)",
+          "group": "Deeg"
+        },
+        {
+          "qty": 350,
+          "unit": "g",
+          "item": "patentbloem",
+          "group": "Deeg"
+        },
+        {
+          "qty": 5,
+          "unit": "g",
+          "item": "zout",
+          "group": "Deeg"
+        },
+        {
+          "qty": 8,
+          "unit": "",
+          "item": "plakjes kaas",
+          "group": "Vulling"
+        },
+        {
+          "qty": 75,
+          "unit": "g",
+          "item": "groene pesto",
+          "group": "Vulling"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "neutrale olie, om in te vetten en te bakken",
+          "group": "Vulling"
+        }
       ],
       "mise": [
         "Melk en water lauwwarm maken",
@@ -74,7 +179,207 @@
         "Vouw de boven- en onderkant naar binnen, dan de linkerkant, en sla de rechterkant eroverheen. Druk de randen goed dicht en leg het broodje op het bakpapier. Herhaal met de rest.",
         "Verhit een koekenpan op middelhoog vuur en vet hem licht in. Bak de broodjes 3 tot 4 minuten per kant, tot ze goudbruin en gaar zijn. Eet ze warm."
       ],
-      "tip": "Kinderen kunnen de bollen draaien, plat drukken, de kaas en pesto erop leggen en de pakketjes dichtvouwen. Geen pesto in huis? Een dun laagje tomatenpuree met oregano werkt ook."
+      "tip": "Kinderen kunnen de bollen draaien, plat drukken, de kaas en pesto erop leggen en de pakketjes dichtvouwen. Geen pesto in huis? Een dun laagje tomatenpuree met oregano werkt ook.",
+      "spark": {
+        "term": "pesto rolls",
+        "geo": "world",
+        "source": "Google Trends",
+        "asOf": "2026-11-29",
+        "start": "2025-12-07",
+        "weeks": [
+          35,
+          24,
+          58,
+          37,
+          27,
+          19,
+          30,
+          20,
+          26,
+          31,
+          31,
+          17,
+          35,
+          27,
+          29,
+          0,
+          19,
+          23,
+          32,
+          29,
+          26,
+          28,
+          31,
+          34,
+          22,
+          36,
+          38,
+          31,
+          27,
+          29,
+          0,
+          0,
+          29,
+          31,
+          26,
+          0,
+          31,
+          0,
+          33,
+          38,
+          22,
+          0,
+          21,
+          32,
+          19,
+          42,
+          28,
+          33,
+          0,
+          28,
+          23,
+          27
+        ],
+        "prev": [
+          30,
+          38,
+          31,
+          25,
+          28,
+          24,
+          21,
+          0,
+          0,
+          25,
+          33,
+          29,
+          22,
+          0,
+          0,
+          29,
+          24,
+          35,
+          26,
+          26,
+          0,
+          29,
+          29,
+          30,
+          0,
+          21,
+          19,
+          26,
+          27,
+          20,
+          0,
+          33,
+          38,
+          31,
+          25,
+          0,
+          0,
+          0,
+          32,
+          40,
+          24,
+          30,
+          20,
+          21,
+          33,
+          28,
+          27,
+          22,
+          24,
+          25,
+          24,
+          28
+        ],
+        "label": "Dalend",
+        "text": "Een kwart minder gezocht dan vorig jaar.",
+        "yoy": 0.77,
+        "vsLow": 1.3,
+        "network": {
+          "sources": 0,
+          "days": 30,
+          "terms": [
+            "pesto broodjes",
+            "pesto rolls"
+          ],
+          "posts": [],
+          "of": 174
+        }
+      },
+      "igTrend": {
+        "name": "Kookmutsjes",
+        "source": "kookmutsjes",
+        "url": "https://www.instagram.com/reel/Dgm4nGWPdhu/",
+        "date": "2026-12-06",
+        "title": "• KAAS-PESTOBROODJES UIT DE PAN •",
+        "engagement": 250145,
+        "normal": 9146,
+        "ratio": 27.4,
+        "age": 6,
+        "kind": "uitschieter",
+        "extra": 240999,
+        "series": {
+          "values": [
+            6283,
+            27102,
+            3017,
+            51658,
+            50180,
+            10089,
+            8144,
+            7028,
+            63963,
+            9005,
+            784080,
+            8370,
+            3169,
+            15654,
+            18141,
+            2882,
+            6666,
+            4352,
+            16972,
+            7171,
+            9146,
+            5776,
+            6363,
+            1391,
+            8206,
+            250145,
+            5457,
+            2480,
+            9764,
+            6825
+          ],
+          "at": 25
+        }
+      },
+      "photoGamma": 0.94,
+      "photoSet": [
+        {
+          "w": 300,
+          "url": "https://kookmutsjes.com/wp-content/uploads/2026/12/kaas-pestobroodjes-uit-de-pan-300x200.jpg"
+        },
+        {
+          "w": 768,
+          "url": "https://kookmutsjes.com/wp-content/uploads/2026/12/kaas-pestobroodjes-uit-de-pan-768x512.jpg"
+        },
+        {
+          "w": 1024,
+          "url": "https://kookmutsjes.com/wp-content/uploads/2026/12/kaas-pestobroodjes-uit-de-pan-1024x683.jpg"
+        },
+        {
+          "w": 1536,
+          "url": "https://kookmutsjes.com/wp-content/uploads/2026/12/kaas-pestobroodjes-uit-de-pan-1536x1025.jpg"
+        },
+        {
+          "w": 1802,
+          "url": "https://kookmutsjes.com/wp-content/uploads/2026/12/kaas-pestobroodjes-uit-de-pan.jpg"
+        }
+      ]
     },
     {
       "slug": "krokante-kip-caesar-stapel",
@@ -83,47 +388,163 @@
       "category": "Hoofdgerecht",
       "minutes": 40,
       "servings": 4,
-      "tags": ["Kindvriendelijk", "Weinig werk"],
+      "tags": [
+        "Kindvriendelijk",
+        "Weinig werk"
+      ],
       "tint": "sky",
       "glyph": "鶏",
       "native": "",
       "roman": "",
-      "trend": { "source": "Instagram", "text": "Op 1 december verschenen, sindsdien snel gegroeid." },
+      "trend": {
+        "source": "Instagram",
+        "text": "Op 1 december verschenen, sindsdien snel gegroeid."
+      },
       "signal": {
         "source": "Pinch of Yum",
         "text": "Pinch of Yum plaatste de reel over deze witte saus op 1 december, dezelfde dag dat het recept op de site kwam. De post groeit nog met ongeveer 22.000 likes en reacties per week en staat op ruim 41.000."
       },
       "source": "pinch-of-yum",
-      "trendTerms": ["crispy chicken caesar", "chicken caesar salad"],
+      "trendTerms": [
+        "crispy chicken caesar",
+        "chicken caesar salad"
+      ],
       "signals": [
-        { "source": "Instagram", "metric": "likes", "value": 41192, "unit": "likes+reacties", "period": "2026-12-01 t/m 2026-12-11", "geo": "world", "url": "https://www.instagram.com/reel/DgafR2LADNI/", "note": "groeit +21.969 per week" }
+        {
+          "source": "Instagram",
+          "metric": "likes",
+          "value": 41192,
+          "unit": "likes+reacties",
+          "period": "2026-12-01 t/m 2026-12-11",
+          "geo": "world",
+          "url": "https://www.instagram.com/reel/DgafR2LADNI/",
+          "note": "groeit +21.969 per week"
+        }
       ],
       "links": [
-        { "label": "Pinch of Yum op Instagram · 4 ingredient white sauce", "url": "https://www.instagram.com/reel/DgafR2LADNI/" },
-        { "label": "Pinch of Yum · Crispy Chicken Caesar Stacks", "url": "https://pinchofyum.com/crispy-chicken-caesar-stacks" }
+        {
+          "label": "Pinch of Yum op Instagram · 4 ingredient white sauce",
+          "url": "https://www.instagram.com/reel/DgafR2LADNI/"
+        },
+        {
+          "label": "Pinch of Yum · Crispy Chicken Caesar Stacks",
+          "url": "https://pinchofyum.com/crispy-chicken-caesar-stacks"
+        }
       ],
       "instagram": "https://www.instagram.com/reel/DgafR2LADNI/",
       "photo": "https://pinchofyum.com/tachyon/Chicken-Caesar-Stacks-3-scaled.jpg",
-      "photoCredit": { "label": "Pinch of Yum", "url": "https://pinchofyum.com/crispy-chicken-caesar-stacks" },
-      "video": { "platform": "youtube", "id": "vo8rCumRmXg", "url": "https://www.youtube.com/watch?v=vo8rCumRmXg" },
+      "photoCredit": {
+        "label": "Pinch of Yum",
+        "url": "https://pinchofyum.com/crispy-chicken-caesar-stacks"
+      },
+      "video": {
+        "platform": "youtube",
+        "id": "vo8rCumRmXg",
+        "url": "https://www.youtube.com/watch?v=vo8rCumRmXg"
+      },
       "ingredients": [
-        { "qty": 60, "unit": "g", "item": "Griekse yoghurt", "group": "Witte saus" },
-        { "qty": 55, "unit": "g", "item": "mayonaise", "group": "Witte saus" },
-        { "qty": 1, "unit": "", "item": "teentje knoflook, geraspt", "group": "Witte saus" },
-        { "qty": 20, "unit": "ml", "item": "vocht uit een pot augurken of peperoni (of uit de wortelstaafjes van deze week)", "group": "Witte saus" },
-        { "qty": 450, "unit": "g", "item": "dunne kipfilet (plakken of schnitzels)", "group": "Kip" },
-        { "qty": 65, "unit": "g", "item": "bloem", "group": "Kip" },
-        { "qty": 2, "unit": "", "item": "eieren", "group": "Kip" },
-        { "qty": 15, "unit": "ml", "item": "water", "group": "Kip" },
-        { "qty": 100, "unit": "g", "item": "panko", "group": "Kip" },
-        { "qty": 55, "unit": "g", "item": "paneermeel (of extra panko)", "group": "Kip" },
-        { "qty": 3, "unit": "g", "item": "knoflookpoeder", "group": "Kip" },
-        { "qty": 8, "unit": "g", "item": "zout, verdeeld", "group": "Kip" },
-        { "qty": null, "unit": "", "item": "olijfolie of zonnebloemolie om te bakken", "group": "Kip" },
-        { "qty": 1, "unit": "", "item": "krop romainesla (ca. 250 g), in reepjes", "group": "Salade" },
-        { "qty": 60, "unit": "ml", "item": "caesardressing", "group": "Salade" },
-        { "qty": 40, "unit": "g", "item": "croutons", "group": "Salade" },
-        { "qty": 30, "unit": "g", "item": "Parmezaanse kaas, vers geraspt", "group": "Salade" }
+        {
+          "qty": 60,
+          "unit": "g",
+          "item": "Griekse yoghurt",
+          "group": "Witte saus"
+        },
+        {
+          "qty": 55,
+          "unit": "g",
+          "item": "mayonaise",
+          "group": "Witte saus"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "teentje knoflook, geraspt",
+          "group": "Witte saus"
+        },
+        {
+          "qty": 20,
+          "unit": "ml",
+          "item": "vocht uit een pot augurken of peperoni (of uit de wortelstaafjes van deze week)",
+          "group": "Witte saus"
+        },
+        {
+          "qty": 450,
+          "unit": "g",
+          "item": "dunne kipfilet (plakken of schnitzels)",
+          "group": "Kip"
+        },
+        {
+          "qty": 65,
+          "unit": "g",
+          "item": "bloem",
+          "group": "Kip"
+        },
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "eieren",
+          "group": "Kip"
+        },
+        {
+          "qty": 15,
+          "unit": "ml",
+          "item": "water",
+          "group": "Kip"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "item": "panko",
+          "group": "Kip"
+        },
+        {
+          "qty": 55,
+          "unit": "g",
+          "item": "paneermeel (of extra panko)",
+          "group": "Kip"
+        },
+        {
+          "qty": 3,
+          "unit": "g",
+          "item": "knoflookpoeder",
+          "group": "Kip"
+        },
+        {
+          "qty": 8,
+          "unit": "g",
+          "item": "zout, verdeeld",
+          "group": "Kip"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "olijfolie of zonnebloemolie om te bakken",
+          "group": "Kip"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "krop romainesla (ca. 250 g), in reepjes",
+          "group": "Salade"
+        },
+        {
+          "qty": 60,
+          "unit": "ml",
+          "item": "caesardressing",
+          "group": "Salade"
+        },
+        {
+          "qty": 40,
+          "unit": "g",
+          "item": "croutons",
+          "group": "Salade"
+        },
+        {
+          "qty": 30,
+          "unit": "g",
+          "item": "Parmezaanse kaas, vers geraspt",
+          "group": "Salade"
+        }
       ],
       "mise": [
         "Drie diepe borden: bloem, ei, panko",
@@ -139,7 +560,206 @@
         "Hussel de sla met de dressing en de croutons; maak grote croutons eerst wat kleiner.",
         "Leg op elk bord een stuk kip, schep er wat witte saus op en stapel de salade erbovenop. Rasp er Parmezaan over."
       ],
-      "tip": "Kinderen kunnen de kip door de bloem, het ei en de panko halen (handen wassen na!) en de saus roeren. Laat ze hun eigen stapel bouwen; wie geen sla wil, dipt de kip in de saus."
+      "tip": "Kinderen kunnen de kip door de bloem, het ei en de panko halen (handen wassen na!) en de saus roeren. Laat ze hun eigen stapel bouwen; wie geen sla wil, dipt de kip in de saus.",
+      "spark": {
+        "term": "crispy chicken caesar",
+        "geo": "world",
+        "source": "Google Trends",
+        "asOf": "2026-11-29",
+        "start": "2025-12-07",
+        "weeks": [
+          46,
+          54,
+          38,
+          60,
+          62,
+          54,
+          66,
+          66,
+          45,
+          56,
+          64,
+          82,
+          88,
+          51,
+          77,
+          84,
+          65,
+          70,
+          53,
+          74,
+          93,
+          54,
+          91,
+          83,
+          87,
+          84,
+          82,
+          72,
+          54,
+          68,
+          65,
+          70,
+          83,
+          100,
+          66,
+          75,
+          60,
+          65,
+          85,
+          66,
+          58,
+          74,
+          62,
+          68,
+          70,
+          56,
+          67,
+          56,
+          71,
+          50,
+          49,
+          61
+        ],
+        "prev": [
+          31,
+          0,
+          0,
+          41,
+          0,
+          0,
+          40,
+          40,
+          28,
+          34,
+          32,
+          40,
+          43,
+          50,
+          53,
+          41,
+          0,
+          40,
+          29,
+          29,
+          43,
+          56,
+          49,
+          44,
+          42,
+          44,
+          31,
+          33,
+          31,
+          29,
+          43,
+          52,
+          53,
+          70,
+          100,
+          69,
+          56,
+          54,
+          43,
+          55,
+          58,
+          49,
+          68,
+          41,
+          47,
+          42,
+          46,
+          73,
+          61,
+          55,
+          37,
+          51
+        ],
+        "label": "Stabiel",
+        "text": "Iets vaker gezocht dan vorig jaar.",
+        "yoy": 1.13,
+        "vsLow": 1.0,
+        "network": {
+          "sources": 3,
+          "days": 30,
+          "terms": [
+            "crispy chicken caesar",
+            "chicken caesar salad"
+          ],
+          "posts": [
+            {
+              "name": "Epicurious",
+              "title": "Sheet-Pan Chicken Caesar Salad",
+              "url": "https://www.epicurious.com/recipes/food/views/ba-syn-sheet-pan-chicken-caesar-salad",
+              "date": "2026-11-23"
+            },
+            {
+              "name": "Bon Appétit",
+              "title": "Sheet-Pan Chicken Caesar Salad",
+              "url": "https://www.bonappetit.com/recipe/sheet-pan-chicken-caesar-salad",
+              "date": "2026-11-23"
+            },
+            {
+              "name": "Pinch of Yum",
+              "title": "Crispy Chicken Caesar Stacks",
+              "url": "https://pinchofyum.com/crispy-chicken-caesar-stacks",
+              "date": "2026-12-01"
+            }
+          ],
+          "of": 174
+        }
+      },
+      "igTrend": {
+        "name": "Pinch of Yum",
+        "source": "pinch-of-yum",
+        "url": "https://www.instagram.com/reel/DgafR2LADNI/",
+        "date": "2026-12-01",
+        "title": "That 4 ingredient white sauce has changed me 😮‍💨👌🏼 white sauce on everything from here on out.",
+        "engagement": 41192,
+        "normal": 9219,
+        "ratio": 4.5,
+        "age": 11,
+        "kind": "groeit",
+        "growth": 21969,
+        "growthRatio": 2.4,
+        "extra": 21969,
+        "series": {
+          "values": [
+            5077,
+            7403,
+            22568,
+            8380,
+            3515,
+            2567,
+            11191,
+            45306,
+            42472,
+            4100,
+            46437,
+            19250,
+            14832,
+            13540,
+            4443,
+            5217,
+            2503,
+            7585,
+            2512,
+            5570,
+            6547,
+            1578,
+            6251,
+            7725,
+            6237,
+            24480,
+            2685,
+            41192,
+            2358,
+            5613
+          ],
+          "at": 27
+        }
+      },
+      "photoGamma": 0.79
     },
     {
       "slug": "spruitjes-worst-appel-salie",
@@ -148,36 +768,92 @@
       "category": "Bijgerecht",
       "minutes": 30,
       "servings": 6,
-      "tags": ["Kindvriendelijk", "Seizoen", "Weinig werk"],
+      "tags": [
+        "Kindvriendelijk",
+        "Seizoen",
+        "Weinig werk"
+      ],
       "tint": "sage",
       "glyph": "菜",
       "native": "",
       "roman": "",
-      "trend": { "source": "Instagram", "text": "Jamie's eerste kerstbijgerecht van dit jaar, veel bekeken." },
+      "trend": {
+        "source": "Instagram",
+        "text": "Jamie's eerste kerstbijgerecht van dit jaar, veel bekeken."
+      },
       "signal": {
         "source": "Jamie Oliver",
         "text": "Jamie Oliver deelt tot Kerst elke week een thema, en begon op 29 november met bijgerechten: zijn spruitjes met worst en appel. De reel groeit nog met ruim 15.000 likes en reacties per week. Het recept staat gratis op zijn site."
       },
       "source": "jamie-oliver",
-      "trendTerms": ["brussels sprouts", "brussels sprouts with sausage"],
+      "trendTerms": [
+        "brussels sprouts",
+        "brussels sprouts with sausage"
+      ],
       "signals": [
-        { "source": "Instagram", "metric": "likes", "value": 28555, "unit": "likes+reacties", "period": "2026-11-29 t/m 2026-12-11", "geo": "world", "url": "https://www.instagram.com/reel/DgUy7aTN4c9/", "note": "groeit +15.496 per week" }
+        {
+          "source": "Instagram",
+          "metric": "likes",
+          "value": 28555,
+          "unit": "likes+reacties",
+          "period": "2026-11-29 t/m 2026-12-11",
+          "geo": "world",
+          "url": "https://www.instagram.com/reel/DgUy7aTN4c9/",
+          "note": "groeit +15.496 per week"
+        }
       ],
       "links": [
-        { "label": "Jamie Oliver op Instagram · Brussels sprouts", "url": "https://www.instagram.com/reel/DgUy7aTN4c9/" },
-        { "label": "Jamie Oliver · Best-ever Brussels sprouts", "url": "https://www.jamieoliver.com/recipes/vegetables/best-ever-brussels-sprouts/" }
+        {
+          "label": "Jamie Oliver op Instagram · Brussels sprouts",
+          "url": "https://www.instagram.com/reel/DgUy7aTN4c9/"
+        },
+        {
+          "label": "Jamie Oliver · Best-ever Brussels sprouts",
+          "url": "https://www.jamieoliver.com/recipes/vegetables/best-ever-brussels-sprouts/"
+        }
       ],
       "instagram": "https://www.instagram.com/reel/DgUy7aTN4c9/",
       "photo": "https://cdn.sanity.io/images/cq7w2e71/production/c7c5a7f698fbdcb08fa671e997b0b84b95b5cdff-956x1276.jpg",
-      "photoCredit": { "label": "Jamie Oliver", "url": "https://www.jamieoliver.com/recipes/vegetables/best-ever-brussels-sprouts/" },
+      "photoCredit": {
+        "label": "Jamie Oliver",
+        "url": "https://www.jamieoliver.com/recipes/vegetables/best-ever-brussels-sprouts/"
+      },
       "ingredients": [
-        { "qty": 800, "unit": "g", "item": "spruitjes" },
-        { "qty": 2, "unit": "", "item": "verse grove worstjes of saucijzen (ca. 140 g)" },
-        { "qty": 15, "unit": "g", "item": "verse salie (een half bosje)" },
-        { "qty": 20, "unit": "g", "item": "ongezouten roomboter" },
-        { "qty": 1, "unit": "", "item": "ui" },
-        { "qty": 1, "unit": "", "item": "zoete handappel" },
-        { "qty": 15, "unit": "ml", "item": "worcestersaus" }
+        {
+          "qty": 800,
+          "unit": "g",
+          "item": "spruitjes"
+        },
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "verse grove worstjes of saucijzen (ca. 140 g)"
+        },
+        {
+          "qty": 15,
+          "unit": "g",
+          "item": "verse salie (een half bosje)"
+        },
+        {
+          "qty": 20,
+          "unit": "g",
+          "item": "ongezouten roomboter"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "ui"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "zoete handappel"
+        },
+        {
+          "qty": 15,
+          "unit": "ml",
+          "item": "worcestersaus"
+        }
       ],
       "mise": [
         "Grote pan water met zout aan de kook",
@@ -193,7 +869,224 @@
         "Schep de appel en de spruitjes erdoor, sprenkel de worcestersaus erover en hussel tot alles goed warm is.",
         "Schep op een schaal en strooi de krokante salie erover."
       ],
-      "tip": "Kinderen kunnen de spruitjes schoonmaken (de buitenste blaadjes eraf trekken) en het worstvlees uit het velletje knijpen. Wie spruitjes spannend vindt: halveer ze, dan vangen ze meer van de worst en de appel."
+      "tip": "Kinderen kunnen de spruitjes schoonmaken (de buitenste blaadjes eraf trekken) en het worstvlees uit het velletje knijpen. Wie spruitjes spannend vindt: halveer ze, dan vangen ze meer van de worst en de appel.",
+      "spark": {
+        "term": "brussels sprouts",
+        "geo": "world",
+        "source": "Google Trends",
+        "asOf": "2026-11-29",
+        "start": "2025-12-07",
+        "weeks": [
+          20,
+          24,
+          40,
+          21,
+          22,
+          23,
+          22,
+          26,
+          40,
+          73,
+          100,
+          54,
+          16,
+          15,
+          19,
+          18,
+          24,
+          26,
+          22,
+          19,
+          20,
+          21,
+          21,
+          20,
+          21,
+          20,
+          29,
+          30,
+          30,
+          16,
+          17,
+          26,
+          26,
+          42,
+          48,
+          37,
+          27,
+          18,
+          45,
+          36,
+          57,
+          23,
+          10,
+          11,
+          12,
+          10,
+          11,
+          11,
+          13,
+          16,
+          31,
+          13
+        ],
+        "prev": [
+          14,
+          18,
+          36,
+          16,
+          12,
+          12,
+          11,
+          11,
+          11,
+          11,
+          10,
+          10,
+          11,
+          11,
+          11,
+          10,
+          12,
+          9,
+          10,
+          10,
+          10,
+          8,
+          9,
+          8,
+          8,
+          7,
+          8,
+          8,
+          7,
+          7,
+          8,
+          8,
+          8,
+          8,
+          9,
+          9,
+          9,
+          9,
+          10,
+          10,
+          10,
+          11,
+          12,
+          13,
+          13,
+          13,
+          12,
+          14,
+          16,
+          21,
+          34,
+          19
+        ],
+        "label": "Stabiel",
+        "text": "Iets minder gezocht dan vorig jaar.",
+        "yoy": 0.81,
+        "vsLow": 1.6,
+        "network": {
+          "sources": 9,
+          "days": 30,
+          "terms": [
+            "brussels sprouts",
+            "brussels sprouts with sausage"
+          ],
+          "posts": [
+            {
+              "name": "Deb Perelman",
+              "title": "A forever favorite side dish, these balsamic-braised brussels sprouts from suzannegoin are perfect in every way — shallots, garlic, crisped",
+              "url": "https://www.instagram.com/p/Df-JSE4FUJN/",
+              "date": "2026-11-20"
+            },
+            {
+              "name": "Carolina Gelen",
+              "title": "SHREDDED BRUSSELS SPROUTS & SQUASH SALAD WITH eatlittlesesame HUMMUS VINAIGRETTE — everyone needs a crisp, refreshing salad on their Thanksg",
+              "url": "https://www.instagram.com/reel/Df5OSOWJJzo/",
+              "date": "2026-11-18"
+            },
+            {
+              "name": "Bon Appétit",
+              "title": "Brussels sprouts are already a Thanksgiving favorite, but add a crispy, golden Parmesan skirt and you've got a whole new situation.",
+              "url": "https://www.instagram.com/reel/Df0a-UVD3gq/",
+              "date": "2026-11-16"
+            },
+            {
+              "name": "Rasa Malaysia",
+              "title": "HONEY BALSAMIC BRUSSELS SPROUTS – Tender Brussels sprouts tossed with honey and balsamic vinegar for a delicious sweet and tangy finish.",
+              "url": "https://www.instagram.com/p/DgSGeVzFKAm/",
+              "date": "2026-11-28"
+            },
+            {
+              "name": "Simply Recipes",
+              "title": "The Crispy Parmesan Brussels Sprouts I Can’t Stop Eating",
+              "url": "https://www.simplyrecipes.com/crispy-parmesan-brussels-sprouts-recipe-8770008",
+              "date": "2026-11-27"
+            },
+            {
+              "name": "Food & Wine",
+              "title": "Sesame Chicken Stir-Fry with Brussels Sprouts",
+              "url": "https://www.foodandwine.com/sesame-chicken-stir-fry-with-brussels-11825017",
+              "date": "2026-11-24"
+            }
+          ],
+          "of": 174
+        }
+      },
+      "igTrend": {
+        "name": "Jamie Oliver",
+        "source": "jamie-oliver",
+        "url": "https://www.instagram.com/reel/DgUy7aTN4c9/",
+        "date": "2026-11-29",
+        "title": "Each week before Christmas I'm going to set a theme and share with you lovely lot some of my favourite festive recipes.....this week I'm kic",
+        "engagement": 28555,
+        "normal": 7152,
+        "ratio": 4.0,
+        "age": 13,
+        "kind": "groeit",
+        "growth": 15496,
+        "growthRatio": 2.2,
+        "extra": 15496,
+        "series": {
+          "values": [
+            41759,
+            12544,
+            4915,
+            10739,
+            14389,
+            7808,
+            6379,
+            3132,
+            9537,
+            11798,
+            2246,
+            8845,
+            6481,
+            22275,
+            7802,
+            12466,
+            6496,
+            9188,
+            9281,
+            10719,
+            3446,
+            157079,
+            28555,
+            5593,
+            22541,
+            3949,
+            7726,
+            7033,
+            7354,
+            11249
+          ],
+          "at": 22
+        }
+      },
+      "photoGamma": 0.35
     },
     {
       "slug": "kip-pot-pie-bladerdeeg",
@@ -202,43 +1095,131 @@
       "category": "Hoofdgerecht",
       "minutes": 75,
       "servings": 8,
-      "tags": ["Kindvriendelijk", "Seizoen", "Oven doet het werk"],
+      "tags": [
+        "Kindvriendelijk",
+        "Seizoen",
+        "Oven doet het werk"
+      ],
       "tint": "persimmon",
       "glyph": "焼",
       "native": "",
       "roman": "",
-      "trend": { "source": "Koks die we volgen", "text": "Elk najaar terug, nu door veel koks gemaakt." },
+      "trend": {
+        "source": "Koks die we volgen",
+        "text": "Elk najaar terug, nu door veel koks gemaakt."
+      },
       "signal": {
         "source": "Proef-netwerk",
         "text": "Pot pie werd de afgelopen 30 dagen door 10 koks uit ons netwerk gemaakt, tegen 2 in de maand ervoor. Wereldwijd wordt er nu drie keer zo vaak op gezocht als in de zomer. Deze versie van I Am A Food Blog legt losse blokjes bladerdeeg op de vulling, zodat je niets hoeft uit te rollen of te passen."
       },
       "source": "i-am-a-food-blog",
-      "trendTerms": ["pot pie", "chicken pot pie"],
+      "trendTerms": [
+        "pot pie",
+        "chicken pot pie"
+      ],
       "signals": [
-        { "source": "Proef-netwerk", "metric": "listed", "value": 10, "unit": "koks", "period": "laatste 30 dagen", "geo": "world", "url": "https://iamafoodblog.com/puff-pastry-chicken-pot-pie/", "note": "pot pie: 10 koks (2 ervoor), Google: Seizoen wereldwijd" }
+        {
+          "source": "Proef-netwerk",
+          "metric": "listed",
+          "value": 10,
+          "unit": "koks",
+          "period": "laatste 30 dagen",
+          "geo": "world",
+          "url": "https://iamafoodblog.com/puff-pastry-chicken-pot-pie/",
+          "note": "pot pie: 10 koks (2 ervoor), Google: Seizoen wereldwijd"
+        }
       ],
       "links": [
-        { "label": "I Am A Food Blog · Puff Pastry Chicken Pot Pie", "url": "https://iamafoodblog.com/puff-pastry-chicken-pot-pie/" },
-        { "label": "A Couple Cooks · Healthy Chicken Pot Pie", "url": "https://www.acouplecooks.com/healthy-chicken-pot-pie/" }
+        {
+          "label": "I Am A Food Blog · Puff Pastry Chicken Pot Pie",
+          "url": "https://iamafoodblog.com/puff-pastry-chicken-pot-pie/"
+        },
+        {
+          "label": "A Couple Cooks · Healthy Chicken Pot Pie",
+          "url": "https://www.acouplecooks.com/healthy-chicken-pot-pie/"
+        }
       ],
       "photo": "https://iamafoodblog.b-cdn.net/wp-content/uploads/2026/11/puff-pastry-chicken-pot-pie-1098.jpg",
-      "photoCredit": { "label": "I Am A Food Blog", "url": "https://iamafoodblog.com/puff-pastry-chicken-pot-pie/" },
+      "photoCredit": {
+        "label": "I Am A Food Blog",
+        "url": "https://iamafoodblog.com/puff-pastry-chicken-pot-pie/"
+      },
       "ingredients": [
-        { "qty": 1, "unit": "", "item": "rol vers bladerdeeg (ca. 275 g), koud" },
-        { "qty": 115, "unit": "g", "item": "ongezouten roomboter" },
-        { "qty": 130, "unit": "g", "item": "wortel, in blokjes (ca. 2 grote)" },
-        { "qty": 120, "unit": "g", "item": "bleekselderij, in blokjes (ca. 3 stengels)" },
-        { "qty": 160, "unit": "g", "item": "ui, in blokjes (1 grote)" },
-        { "qty": 65, "unit": "g", "item": "bloem" },
-        { "qty": 3, "unit": "g", "item": "knoflookpoeder" },
-        { "qty": 3, "unit": "g", "item": "zout, plus meer naar smaak" },
-        { "qty": 1, "unit": "g", "item": "versgemalen zwarte peper" },
-        { "qty": 720, "unit": "ml", "item": "volle melk" },
-        { "qty": 9, "unit": "g", "item": "kippenbouillonpoeder" },
-        { "qty": 280, "unit": "g", "item": "diepvriesdoperwten" },
-        { "qty": 560, "unit": "g", "item": "gare kip in draadjes (van ca. 700 g kippendijen of 1 grote gegrilde kip)" },
-        { "qty": 1, "unit": "", "item": "ei, om te bestrijken" },
-        { "qty": 15, "unit": "ml", "item": "water of room, om te bestrijken" }
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "rol vers bladerdeeg (ca. 275 g), koud"
+        },
+        {
+          "qty": 115,
+          "unit": "g",
+          "item": "ongezouten roomboter"
+        },
+        {
+          "qty": 130,
+          "unit": "g",
+          "item": "wortel, in blokjes (ca. 2 grote)"
+        },
+        {
+          "qty": 120,
+          "unit": "g",
+          "item": "bleekselderij, in blokjes (ca. 3 stengels)"
+        },
+        {
+          "qty": 160,
+          "unit": "g",
+          "item": "ui, in blokjes (1 grote)"
+        },
+        {
+          "qty": 65,
+          "unit": "g",
+          "item": "bloem"
+        },
+        {
+          "qty": 3,
+          "unit": "g",
+          "item": "knoflookpoeder"
+        },
+        {
+          "qty": 3,
+          "unit": "g",
+          "item": "zout, plus meer naar smaak"
+        },
+        {
+          "qty": 1,
+          "unit": "g",
+          "item": "versgemalen zwarte peper"
+        },
+        {
+          "qty": 720,
+          "unit": "ml",
+          "item": "volle melk"
+        },
+        {
+          "qty": 9,
+          "unit": "g",
+          "item": "kippenbouillonpoeder"
+        },
+        {
+          "qty": 280,
+          "unit": "g",
+          "item": "diepvriesdoperwten"
+        },
+        {
+          "qty": 560,
+          "unit": "g",
+          "item": "gare kip in draadjes (van ca. 700 g kippendijen of 1 grote gegrilde kip)"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "ei, om te bestrijken"
+        },
+        {
+          "qty": 15,
+          "unit": "ml",
+          "item": "water of room, om te bestrijken"
+        }
       ],
       "mise": [
         "Oven op 220 °C; ovenvaste braadpan of hapjespan",
@@ -255,7 +1236,230 @@
         "Zet het vuur uit en leg de blokjes bladerdeeg dakpansgewijs over de hele vulling. Klop het ei los met het water of de room en bestrijk de bovenkant van het deeg.",
         "Zet de pan op een bakplaat en bak 20 tot 25 minuten, tot het bladerdeeg goudbruin is en de vulling borrelt. Laat 5 tot 10 minuten staan voor je opschept."
       ],
-      "tip": "Kinderen kunnen de gare kip uit elkaar plukken, de doperwten afwegen en de blokjes bladerdeeg als dakpannen neerleggen. Restje? Morgen opwarmen in de oven, dan wordt het deeg weer krokant."
+      "tip": "Kinderen kunnen de gare kip uit elkaar plukken, de doperwten afwegen en de blokjes bladerdeeg als dakpannen neerleggen. Restje? Morgen opwarmen in de oven, dan wordt het deeg weer krokant.",
+      "spark": {
+        "term": "pot pie",
+        "geo": "world",
+        "source": "Google Trends",
+        "asOf": "2026-11-29",
+        "start": "2025-12-07",
+        "weeks": [
+          72,
+          72,
+          67,
+          76,
+          65,
+          63,
+          75,
+          69,
+          57,
+          50,
+          51,
+          49,
+          45,
+          46,
+          42,
+          37,
+          37,
+          36,
+          36,
+          32,
+          36,
+          37,
+          35,
+          31,
+          31,
+          32,
+          29,
+          28,
+          30,
+          26,
+          30,
+          32,
+          35,
+          32,
+          32,
+          35,
+          36,
+          41,
+          46,
+          43,
+          56,
+          68,
+          71,
+          67,
+          76,
+          73,
+          70,
+          75,
+          84,
+          77,
+          81,
+          89
+        ],
+        "prev": [
+          65,
+          56,
+          60,
+          59,
+          70,
+          63,
+          63,
+          53,
+          54,
+          53,
+          59,
+          41,
+          40,
+          44,
+          37,
+          37,
+          37,
+          34,
+          33,
+          30,
+          30,
+          30,
+          29,
+          30,
+          31,
+          28,
+          28,
+          27,
+          27,
+          24,
+          27,
+          27,
+          31,
+          28,
+          33,
+          33,
+          37,
+          37,
+          39,
+          48,
+          47,
+          54,
+          55,
+          60,
+          68,
+          72,
+          75,
+          73,
+          78,
+          77,
+          84,
+          100
+        ],
+        "label": "Seizoen",
+        "text": "Elk najaar terug: nu drie keer zo vaak gezocht als in de zomer.",
+        "yoy": 0.98,
+        "vsLow": 2.8,
+        "network": {
+          "sources": 8,
+          "days": 30,
+          "terms": [
+            "pot pie",
+            "chicken pot pie"
+          ],
+          "posts": [
+            {
+              "name": "Keukenliefde",
+              "title": "ROMIGE CHICKEN POT PIE ✨",
+              "url": "https://www.instagram.com/reel/Df2hiRhsBH0/",
+              "date": "2026-11-17"
+            },
+            {
+              "name": "Food52",
+              "title": "The Vegetarian Pot Pie You'll Want to Make This Holiday Season",
+              "url": "https://www.youtube.com/shorts/639dKd5xAtE",
+              "date": "2026-11-16"
+            },
+            {
+              "name": "I Am A Food Blog",
+              "title": "Puff Pastry Chicken Pot Pie",
+              "url": "https://iamafoodblog.com/puff-pastry-chicken-pot-pie/",
+              "date": "2026-11-14"
+            },
+            {
+              "name": "A Couple Cooks",
+              "title": "Healthy Chicken Pot Pie (with Olive Oil Crust)",
+              "url": "https://www.acouplecooks.com/healthy-chicken-pot-pie/",
+              "date": "2026-12-02"
+            },
+            {
+              "name": "Olivia Tiedemann",
+              "title": "Thanksgiving leftovers pot pie 🫡",
+              "url": "https://www.instagram.com/reel/DgTHvlcPN-_/",
+              "date": "2026-11-28"
+            },
+            {
+              "name": "Sugar Spun Run",
+              "title": "My favorite turkey pot pie recipe is made easily and completely from scratch with seasonal veggies and flavors.",
+              "url": "https://www.instagram.com/p/DgNsyrRpeZ0/",
+              "date": "2026-11-26"
+            }
+          ],
+          "of": 174
+        }
+      },
+      "photoGamma": 0.78,
+      "photoSet": [
+        {
+          "w": 480,
+          "url": "https://iamafoodblog.b-cdn.net/wp-content/uploads/2026/11/puff-pastry-chicken-pot-pie-1098-480x600.jpg"
+        },
+        {
+          "w": 819,
+          "url": "https://iamafoodblog.b-cdn.net/wp-content/uploads/2026/11/puff-pastry-chicken-pot-pie-1098-819x1024.jpg"
+        },
+        {
+          "w": 1229,
+          "url": "https://iamafoodblog.b-cdn.net/wp-content/uploads/2026/11/puff-pastry-chicken-pot-pie-1098-1229x1536.webp"
+        },
+        {
+          "w": 1450,
+          "url": "https://iamafoodblog.b-cdn.net/wp-content/uploads/2026/11/puff-pastry-chicken-pot-pie-1098.jpg"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://iamafoodblog.b-cdn.net/wp-content/uploads/2026/11/puff-pastry-chicken-pot-pie-1094.webp",
+          "w": 1450,
+          "h": 1813,
+          "thumb": "https://iamafoodblog.b-cdn.net/wp-content/uploads/2026/11/puff-pastry-chicken-pot-pie-1094-150x150.webp"
+        },
+        {
+          "url": "https://iamafoodblog.b-cdn.net/wp-content/uploads/2026/11/puff-pastry-chicken-pot-pie-1070.webp",
+          "w": 1450,
+          "h": 1812,
+          "thumb": "https://iamafoodblog.b-cdn.net/wp-content/uploads/2026/11/puff-pastry-chicken-pot-pie-1070-150x150.webp"
+        },
+        {
+          "url": "https://iamafoodblog.b-cdn.net/wp-content/uploads/2026/11/puff-pastry-chicken-pot-pie-1051.webp",
+          "w": 1450,
+          "h": 1160,
+          "thumb": "https://iamafoodblog.b-cdn.net/wp-content/uploads/2026/11/puff-pastry-chicken-pot-pie-1051-150x150.webp"
+        },
+        {
+          "url": "https://iamafoodblog.b-cdn.net/wp-content/uploads/2026/11/puff-pastry-chicken-pot-pie-1050.webp",
+          "w": 1450,
+          "h": 1160,
+          "thumb": "https://iamafoodblog.b-cdn.net/wp-content/uploads/2026/11/puff-pastry-chicken-pot-pie-1050-150x150.webp"
+        },
+        {
+          "url": "https://iamafoodblog.b-cdn.net/wp-content/uploads/2026/11/puff-pastry-chicken-pot-pie-1059.webp",
+          "w": 1450,
+          "h": 1160,
+          "thumb": "https://iamafoodblog.b-cdn.net/wp-content/uploads/2026/11/puff-pastry-chicken-pot-pie-1059-150x150.webp"
+        },
+        {
+          "url": "https://iamafoodblog.b-cdn.net/wp-content/uploads/2026/11/puff-pastry-chicken-pot-pie-1096w.webp",
+          "w": 2500,
+          "h": 1667,
+          "thumb": "https://iamafoodblog.b-cdn.net/wp-content/uploads/2026/11/puff-pastry-chicken-pot-pie-1096w-150x150.webp"
+        }
+      ]
     },
     {
       "slug": "ijsbeerkoekjes",
@@ -265,48 +1469,172 @@
       "minutes": 125,
       "servings": 30,
       "servingsLabel": "koekjes",
-      "tags": ["Kindvriendelijk", "Feestdagen"],
+      "tags": [
+        "Kindvriendelijk",
+        "Feestdagen"
+      ],
       "tint": "blush",
       "glyph": "熊",
       "native": "シロクマ",
       "roman": "shirokuma",
-      "trend": { "source": "Instagram", "text": "Uit de kerstkoekjesdoos die Chelsweets nu laat zien." },
+      "trend": {
+        "source": "Instagram",
+        "text": "Uit de kerstkoekjesdoos die Chelsweets nu laat zien."
+      },
       "signal": {
         "source": "Chelsweets",
         "text": "Chelsweets liet op 22 november haar kerstkoekjesdoos van 2026 zien: twaalf koekjes, ruim 42.000 likes en reacties, vijf keer zoveel als normaal. Kerstkoekjes zijn deze maand een seizoensstijger bij de koks die we volgen: 12 koks, tegen nog geen 1 de maand ervoor."
       },
       "source": "chelsweets",
-      "trendTerms": ["christmas cookies", "polar bear cookies"],
+      "trendTerms": [
+        "christmas cookies",
+        "polar bear cookies"
+      ],
       "signals": [
-        { "source": "Instagram", "metric": "likes", "value": 42684, "unit": "likes+reacties", "period": "2026-11-22 t/m 2026-12-11", "geo": "world", "url": "https://www.instagram.com/reel/DgDRHy6hK9n/", "note": "5,1× het normale bereik van Chelsweets" },
-        { "source": "Proef-netwerk", "metric": "listed", "value": 12, "unit": "koks", "period": "laatste 30 dagen", "geo": "world", "url": "https://chelsweets.com/2026-christmas-cookie-boxes/", "note": "christmas cookies: 12 koks (0,5 ervoor), Google: Seizoen wereldwijd" }
+        {
+          "source": "Instagram",
+          "metric": "likes",
+          "value": 42684,
+          "unit": "likes+reacties",
+          "period": "2026-11-22 t/m 2026-12-11",
+          "geo": "world",
+          "url": "https://www.instagram.com/reel/DgDRHy6hK9n/",
+          "note": "5,1× het normale bereik van Chelsweets"
+        },
+        {
+          "source": "Proef-netwerk",
+          "metric": "listed",
+          "value": 12,
+          "unit": "koks",
+          "period": "laatste 30 dagen",
+          "geo": "world",
+          "url": "https://chelsweets.com/2026-christmas-cookie-boxes/",
+          "note": "christmas cookies: 12 koks (0,5 ervoor), Google: Seizoen wereldwijd"
+        }
       ],
       "links": [
-        { "label": "Chelsweets op Instagram · Christmas Cookie Box", "url": "https://www.instagram.com/reel/DgDRHy6hK9n/" },
-        { "label": "Chelsweets · 2026 Christmas Cookie Boxes", "url": "https://chelsweets.com/2026-christmas-cookie-boxes/" },
-        { "label": "Chelsweets · Polar Bear Cookies", "url": "https://chelsweets.com/polar-bear-cookies/" }
+        {
+          "label": "Chelsweets op Instagram · Christmas Cookie Box",
+          "url": "https://www.instagram.com/reel/DgDRHy6hK9n/"
+        },
+        {
+          "label": "Chelsweets · 2026 Christmas Cookie Boxes",
+          "url": "https://chelsweets.com/2026-christmas-cookie-boxes/"
+        },
+        {
+          "label": "Chelsweets · Polar Bear Cookies",
+          "url": "https://chelsweets.com/polar-bear-cookies/"
+        }
       ],
       "instagram": "https://www.instagram.com/reel/DgDRHy6hK9n/",
       "photo": "https://chelsweets.com/wp-content/uploads/2023/12/polar-bear-cookies-7-2.jpg",
-      "photoCredit": { "label": "Chelsweets", "url": "https://chelsweets.com/polar-bear-cookies/" },
+      "photoCredit": {
+        "label": "Chelsweets",
+        "url": "https://chelsweets.com/polar-bear-cookies/"
+      },
       "ingredients": [
-        { "qty": 170, "unit": "g", "item": "ongezouten roomboter, op kamertemperatuur", "group": "Koekjes" },
-        { "qty": 113, "unit": "g", "item": "volle roomkaas, op kamertemperatuur", "group": "Koekjes" },
-        { "qty": 300, "unit": "g", "item": "kristalsuiker", "group": "Koekjes" },
-        { "qty": 1, "unit": "", "item": "groot ei, op kamertemperatuur", "group": "Koekjes" },
-        { "qty": 8, "unit": "g", "item": "vanille-extract", "group": "Koekjes" },
-        { "qty": 375, "unit": "g", "item": "bloem", "group": "Koekjes" },
-        { "qty": 8, "unit": "g", "item": "maizena", "group": "Koekjes" },
-        { "qty": 2, "unit": "g", "item": "bakpoeder", "group": "Koekjes" },
-        { "qty": 3, "unit": "g", "item": "fijn zout", "group": "Koekjes" },
-        { "qty": 226, "unit": "g", "item": "ongezouten roomboter, op kamertemperatuur", "group": "Botercrème" },
-        { "qty": 12, "unit": "g", "item": "vanille-extract", "group": "Botercrème" },
-        { "qty": 3, "unit": "g", "item": "fijn zout", "group": "Botercrème" },
-        { "qty": 454, "unit": "g", "item": "poedersuiker", "group": "Botercrème" },
-        { "qty": 60, "unit": "ml", "item": "slagroom, op kamertemperatuur", "group": "Botercrème" },
-        { "qty": 200, "unit": "g", "item": "grove witte suiker (of gewone kristalsuiker)", "group": "Versiering" },
-        { "qty": 30, "unit": "", "item": "grote pure chocoladedruppels", "group": "Versiering" },
-        { "qty": null, "unit": "", "item": "ronde zwarte en roze of rode sprinkles", "group": "Versiering" }
+        {
+          "qty": 170,
+          "unit": "g",
+          "item": "ongezouten roomboter, op kamertemperatuur",
+          "group": "Koekjes"
+        },
+        {
+          "qty": 113,
+          "unit": "g",
+          "item": "volle roomkaas, op kamertemperatuur",
+          "group": "Koekjes"
+        },
+        {
+          "qty": 300,
+          "unit": "g",
+          "item": "kristalsuiker",
+          "group": "Koekjes"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "groot ei, op kamertemperatuur",
+          "group": "Koekjes"
+        },
+        {
+          "qty": 8,
+          "unit": "g",
+          "item": "vanille-extract",
+          "group": "Koekjes"
+        },
+        {
+          "qty": 375,
+          "unit": "g",
+          "item": "bloem",
+          "group": "Koekjes"
+        },
+        {
+          "qty": 8,
+          "unit": "g",
+          "item": "maizena",
+          "group": "Koekjes"
+        },
+        {
+          "qty": 2,
+          "unit": "g",
+          "item": "bakpoeder",
+          "group": "Koekjes"
+        },
+        {
+          "qty": 3,
+          "unit": "g",
+          "item": "fijn zout",
+          "group": "Koekjes"
+        },
+        {
+          "qty": 226,
+          "unit": "g",
+          "item": "ongezouten roomboter, op kamertemperatuur",
+          "group": "Botercrème"
+        },
+        {
+          "qty": 12,
+          "unit": "g",
+          "item": "vanille-extract",
+          "group": "Botercrème"
+        },
+        {
+          "qty": 3,
+          "unit": "g",
+          "item": "fijn zout",
+          "group": "Botercrème"
+        },
+        {
+          "qty": 454,
+          "unit": "g",
+          "item": "poedersuiker",
+          "group": "Botercrème"
+        },
+        {
+          "qty": 60,
+          "unit": "ml",
+          "item": "slagroom, op kamertemperatuur",
+          "group": "Botercrème"
+        },
+        {
+          "qty": 200,
+          "unit": "g",
+          "item": "grove witte suiker (of gewone kristalsuiker)",
+          "group": "Versiering"
+        },
+        {
+          "qty": 30,
+          "unit": "",
+          "item": "grote pure chocoladedruppels",
+          "group": "Versiering"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "ronde zwarte en roze of rode sprinkles",
+          "group": "Versiering"
+        }
       ],
       "mise": [
         "Boter, roomkaas, ei en room op kamertemperatuur",
@@ -323,7 +1651,276 @@
         "Klop voor de botercrème 226 g boter 30 seconden glad en meng de vanille en het zout erdoor. Meng de poedersuiker en de room er op lage snelheid door. Te dik? Een eetlepel room erbij. Te dun? Wat poedersuiker. Doe de crème in een spuitzak en knip er een opening van 1 cm in.",
         "Spuit een dun laagje crème op een afgekoeld koekje en druk het met de bovenkant in de grove suiker. Spuit onderaan een klein ovaaltje als snuit, druk er een chocoladedruppel in als neus en maak ogen met zwarte en oortjes met roze sprinkles."
       ],
-      "tip": "Kinderen kunnen de rondjes en oortjes uitsteken, de koekjes in de suiker dopen en elke beer een eigen gezicht geven. Maak het deeg een dag van tevoren, dan is de bakdag korter."
+      "tip": "Kinderen kunnen de rondjes en oortjes uitsteken, de koekjes in de suiker dopen en elke beer een eigen gezicht geven. Maak het deeg een dag van tevoren, dan is de bakdag korter.",
+      "spark": {
+        "term": "christmas cookies",
+        "geo": "world",
+        "source": "Google Trends",
+        "asOf": "2026-11-29",
+        "start": "2025-12-07",
+        "weeks": [
+          67,
+          80,
+          69,
+          7,
+          3,
+          2,
+          2,
+          2,
+          2,
+          7,
+          7,
+          4,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          2,
+          4,
+          5,
+          4,
+          2,
+          2,
+          2,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          3,
+          2,
+          2,
+          14,
+          2,
+          2,
+          2,
+          3,
+          4,
+          5,
+          3,
+          3,
+          3,
+          6,
+          6,
+          10,
+          13,
+          15,
+          19,
+          41
+        ],
+        "prev": [
+          69,
+          84,
+          61,
+          5,
+          3,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          4,
+          5,
+          6,
+          11,
+          17,
+          22,
+          24,
+          51
+        ],
+        "label": "Seizoen",
+        "text": "Elk najaar terug: nu tien keer zo vaak gezocht als in de zomer.",
+        "yoy": 0.77,
+        "vsLow": 10.4,
+        "network": {
+          "sources": 15,
+          "days": 30,
+          "terms": [
+            "christmas cookies",
+            "polar bear cookies"
+          ],
+          "posts": [
+            {
+              "name": "Broma Bakery",
+              "title": "Loaded Christmas Cookies",
+              "url": "https://bromabakery.com/loaded-christmas-cookies/",
+              "date": "2026-12-04"
+            },
+            {
+              "name": "Bon Appétit",
+              "title": "89 Christmas Cookies Full of Sparkly Holiday Cheer",
+              "url": "https://www.bonappetit.com/recipes/desserts/slideshow/cookies-cookies-cookies",
+              "date": "2026-12-01"
+            },
+            {
+              "name": "Constellation Inspiration",
+              "title": "✨ 41 days of christmas cookies ✨",
+              "url": "https://www.instagram.com/p/DgTBoB-E_Ig/",
+              "date": "2026-11-28"
+            },
+            {
+              "name": "Natasha's Kitchen",
+              "title": "If I could only make a few Christmas cookies, these would be it 🍪",
+              "url": "https://www.instagram.com/p/Dgu9UQpCIrG/",
+              "date": "2026-12-09"
+            },
+            {
+              "name": "Amy Bakes Bread",
+              "title": "Give me a tray full of Christmas cookies, and I’m reaching for the brown butter shortbread first!",
+              "url": "https://www.instagram.com/reel/DgtZ6repI3n/",
+              "date": "2026-12-09"
+            },
+            {
+              "name": "Sugar Spun Run",
+              "title": "Burned out on Christmas cookies?",
+              "url": "https://www.instagram.com/p/Dgr9pG-pVjB/",
+              "date": "2026-12-08"
+            }
+          ],
+          "of": 174
+        }
+      },
+      "igTrend": {
+        "name": "Chelsweets",
+        "source": "chelsweets",
+        "url": "https://www.instagram.com/reel/DgDRHy6hK9n/",
+        "date": "2026-11-22",
+        "title": "This year’s Christmas Cookie Box 🤗🎄🎅 Absolutely love how these turned out!!",
+        "engagement": 42684,
+        "normal": 8346,
+        "ratio": 5.1,
+        "age": 20,
+        "kind": "uitschieter",
+        "growth": 5772,
+        "growthRatio": 0.7,
+        "extra": 34338,
+        "series": {
+          "values": [
+            43550,
+            2239,
+            31860,
+            8078,
+            2696,
+            5225,
+            11147,
+            15597,
+            8633,
+            3659,
+            19113,
+            16801,
+            8366,
+            3903,
+            5918,
+            22321,
+            5752,
+            10828,
+            43022,
+            5258,
+            13996,
+            12241,
+            42684,
+            2999,
+            33130,
+            16873,
+            10956,
+            5124,
+            65836,
+            6715
+          ],
+          "at": 22
+        }
+      },
+      "photoGamma": 0.66,
+      "photoSet": [
+        {
+          "w": 300,
+          "url": "https://chelsweets.com/wp-content/uploads/2023/12/polar-bear-cookies-7-2-300x300.jpg"
+        },
+        {
+          "w": 500,
+          "url": "https://chelsweets.com/wp-content/uploads/2023/12/polar-bear-cookies-7-2-500x500.jpg"
+        },
+        {
+          "w": 768,
+          "url": "https://chelsweets.com/wp-content/uploads/2023/12/polar-bear-cookies-7-2-768x768.jpg"
+        },
+        {
+          "w": 1024,
+          "url": "https://chelsweets.com/wp-content/uploads/2023/12/polar-bear-cookies-7-2-1024x1024.jpg"
+        },
+        {
+          "w": 1536,
+          "url": "https://chelsweets.com/wp-content/uploads/2023/12/polar-bear-cookies-7-2-1536x1536.jpg"
+        },
+        {
+          "w": 2048,
+          "url": "https://chelsweets.com/wp-content/uploads/2023/12/polar-bear-cookies-7-2.jpg"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://chelsweets.com/wp-content/uploads/2026/12/polar-bear-cookies-7-edited.jpg",
+          "w": 3648,
+          "h": 4865,
+          "thumb": "https://chelsweets.com/wp-content/uploads/2026/12/polar-bear-cookies-7-edited-225x300.jpg"
+        },
+        {
+          "url": "https://chelsweets.com/wp-content/uploads/2025/04/polar-bear-cookies-baked-vert-edited.jpg",
+          "w": 1536,
+          "h": 1152,
+          "thumb": "https://chelsweets.com/wp-content/uploads/2025/04/polar-bear-cookies-baked-vert-edited-150x113.jpg"
+        },
+        {
+          "url": "https://chelsweets.com/wp-content/uploads/2023/12/polar-bear-cookies7.jpg",
+          "w": 5472,
+          "h": 3648,
+          "thumb": "https://chelsweets.com/wp-content/uploads/2023/12/polar-bear-cookies7-150x100.jpg"
+        },
+        {
+          "url": "https://chelsweets.com/wp-content/uploads/2023/12/polar-bear-cookies-1.jpg",
+          "w": 5472,
+          "h": 3648,
+          "thumb": "https://chelsweets.com/wp-content/uploads/2023/12/polar-bear-cookies-1-150x100.jpg"
+        }
+      ]
     }
   ],
   "ferment": {
@@ -337,12 +1934,30 @@
     "teaser": "Wortelstaafjes met gember in pekel, na twee weken fris zuur en knapperig.",
     "yield": "1 pot van 1 liter, ca. 500 g wortel",
     "facts": [
-      { "label": "Pot", "value": "1 liter, glas" },
-      { "label": "Werk", "value": "20 min" },
-      { "label": "Aanrecht", "value": "10–14 dagen, 20–22 °C" },
-      { "label": "Klaar", "value": "als het fris zuur ruikt en de pH 4,6 of lager is" },
-      { "label": "Bewaren", "value": "koelkast, binnen 1 maand op" },
-      { "label": "Niveau", "value": "Beginner, met pH-strips" }
+      {
+        "label": "Pot",
+        "value": "1 liter, glas"
+      },
+      {
+        "label": "Werk",
+        "value": "20 min"
+      },
+      {
+        "label": "Aanrecht",
+        "value": "10–14 dagen, 20–22 °C"
+      },
+      {
+        "label": "Klaar",
+        "value": "als het fris zuur ruikt en de pH 4,6 of lager is"
+      },
+      {
+        "label": "Bewaren",
+        "value": "koelkast, binnen 1 maand op"
+      },
+      {
+        "label": "Niveau",
+        "value": "Beginner, met pH-strips"
+      }
     ],
     "usedIn": "krokante-kip-caesar-stapel",
     "science": [
@@ -351,16 +1966,58 @@
       "Staafjes in plaats van geraspte wortel: ze blijven knapperiger en fermenteren rustiger. Ruikt het na 3 weken nog niet zuur, dan is er iets misgegaan en gooi je alles weg."
     ],
     "timeline": [
-      { "when": "Dag 0", "title": "Inleggen", "text": "Wortel en gember rechtop in de pot, pekel erover, alles onder het vocht. Deksel losjes erop.", "now": true },
-      { "when": "Dag 2–5", "title": "Bubbels", "text": "De pekel wordt troebel en er stijgen belletjes op. Elke dag even het deksel openen zodat het gas weg kan.", "now": false },
-      { "when": "Dag 10–14", "title": "Proeven en meten", "text": "Ruikt het fris zuur? Meet dan de pH. Bij 4,6 of lager mag de pot dicht in de koelkast.", "now": false },
-      { "when": "Daarna", "title": "Koelkast", "text": "Binnen een maand opeten. Het vocht is lekker in sauzen en dressings.", "now": false }
+      {
+        "when": "Dag 0",
+        "title": "Inleggen",
+        "text": "Wortel en gember rechtop in de pot, pekel erover, alles onder het vocht. Deksel losjes erop.",
+        "now": true
+      },
+      {
+        "when": "Dag 2–5",
+        "title": "Bubbels",
+        "text": "De pekel wordt troebel en er stijgen belletjes op. Elke dag even het deksel openen zodat het gas weg kan.",
+        "now": false
+      },
+      {
+        "when": "Dag 10–14",
+        "title": "Proeven en meten",
+        "text": "Ruikt het fris zuur? Meet dan de pH. Bij 4,6 of lager mag de pot dicht in de koelkast.",
+        "now": false
+      },
+      {
+        "when": "Daarna",
+        "title": "Koelkast",
+        "text": "Binnen een maand opeten. Het vocht is lekker in sauzen en dressings.",
+        "now": false
+      }
     ],
     "ingredients": [
-      { "qty": 500, "unit": "g", "item": "winterpeen, geschild, in staafjes van ca. 1 cm dik en iets korter dan de pot", "base": true, "key": "wortel" },
-      { "qty": 500, "unit": "ml", "item": "water (kraanwater mag; even laten staan of koken en afkoelen als het naar chloor ruikt)", "base": true, "key": "water" },
-      { "qty": 25, "unit": "g", "item": "zeezout zonder jodium en zonder antiklontermiddel", "salt": true, "key": "zout" },
-      { "qty": 20, "unit": "g", "item": "verse gember, in dunne plakjes" }
+      {
+        "qty": 500,
+        "unit": "g",
+        "item": "winterpeen, geschild, in staafjes van ca. 1 cm dik en iets korter dan de pot",
+        "base": true,
+        "key": "wortel"
+      },
+      {
+        "qty": 500,
+        "unit": "ml",
+        "item": "water (kraanwater mag; even laten staan of koken en afkoelen als het naar chloor ruikt)",
+        "base": true,
+        "key": "water"
+      },
+      {
+        "qty": 25,
+        "unit": "g",
+        "item": "zeezout zonder jodium en zonder antiklontermiddel",
+        "salt": true,
+        "key": "zout"
+      },
+      {
+        "qty": 20,
+        "unit": "g",
+        "item": "verse gember, in dunne plakjes"
+      }
     ],
     "steps": [
       "Was een glazen pot van 1 liter, het deksel en een klein schoteltje of gewicht in heet sop en spoel na met heel heet water. Gebruik geen koper, messing of zink.",
@@ -374,10 +2031,22 @@
     "bad": "Pluizige schimmel (groen, blauw, zwart, bruin of wit pluis), slijmerige wortel of slijmerig vocht, of een rotte geur in plaats van een zure: dan alles weggooien, niet wegscheppen. Ook weggooien als de pH boven 4,6 blijft of het na 3 weken niet zuur ruikt. Bij twijfel weggooien.",
     "kids": "Kinderen kunnen de wortels wassen, het zout en water afwegen, de pekel roeren en de staafjes in de pot puzzelen. Laat ze elke dag de bubbels tellen en aan het eind zelf de pH-strip in het vocht dopen.",
     "sources": [
-      { "label": "University of Illinois Extension · Fermenting", "url": "https://extension.illinois.edu/food-preservation/fermenting" },
-      { "label": "University of Illinois Extension · Lacto-fermentation handout", "url": "https://extension.illinois.edu/sites/default/files/fermentation_handout_2020.pdf" },
-      { "label": "UC Davis · Troubleshooting fermented vegetables", "url": "https://ucfoodsafety.ucdavis.edu/sites/g/files/dgvnsk7366/files/media/documents/Troubleshooting%20fermented%20fruits%20and%20vegetables%20FINAL.pdf" },
-      { "label": "NCHFP · Containers, covers and weights", "url": "https://nchfp.uga.edu/how/ferment/general-information-on-fermenting/suitable-containers-covers-and-weights-for-fermenting-food/" }
+      {
+        "label": "University of Illinois Extension · Fermenting",
+        "url": "https://extension.illinois.edu/food-preservation/fermenting"
+      },
+      {
+        "label": "University of Illinois Extension · Lacto-fermentation handout",
+        "url": "https://extension.illinois.edu/sites/default/files/fermentation_handout_2020.pdf"
+      },
+      {
+        "label": "UC Davis · Troubleshooting fermented vegetables",
+        "url": "https://ucfoodsafety.ucdavis.edu/sites/g/files/dgvnsk7366/files/media/documents/Troubleshooting%20fermented%20fruits%20and%20vegetables%20FINAL.pdf"
+      },
+      {
+        "label": "NCHFP · Containers, covers and weights",
+        "url": "https://nchfp.uga.edu/how/ferment/general-information-on-fermenting/suitable-containers-covers-and-weights-for-fermenting-food/"
+      }
     ]
   }
 }
