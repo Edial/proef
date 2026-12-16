@@ -1,0 +1,19 @@
+{
+ "workflow": "Instagram dagelijks",
+ "uitkomst": "success",
+ "aanleiding": "schedule",
+ "start": "2026-12-16T15:31:30+00:00",
+ "eind": "2026-12-16T16:14:08+00:00",
+ "duur_s": 2558,
+ "gepland": "2026-12-16T04:30:00+00:00",
+ "te_laat_min": 662,
+ "run": "https://github.com/Edial/proef/actions/runs/49833759903",
+ "run_id": 49833759903,
+ "details": {
+  "instagram_accounts": "126/185",
+  "berichten_nieuw": 42,
+  "trending": 187,
+  "groeit": 13,
+  "top": "Kookmutsjes: • BUTTER CHICKEN POTATO BREAD •; Kookmutsjes: • KAAS-PESTOBROODJES UIT DE PAN •; The Banana Diaries: The easiest NO BAKE Biscoff Cheesecake!!"
+ }
+}
