@@ -4,10 +4,11 @@ Alles wat automatisch draait, per week, nieuwste eerst. Wordt na elke run bijgew
 
 ## Week 51 · zaterdag 19 december 2026
 
-**Samenvatting:** 1 van 1 geplande runs te laat (max 16 u 51)
+**Samenvatting:** 2 van 2 geplande runs te laat (max 20 u 06)
 
 | Wanneer | Wat | Te laat | Duur | Uitkomst | Details |
 |---|---|---|---|---|---|
+| wo 16-12 01:36 | [Instagram dagelijks](https://github.com/Edial/proef/actions/runs/49684916811) | 20 u 06 | 1 u 01 | ✓ gelukt | Instagram-accounts: 184/185 · nieuwe berichten: 144 · trending op Instagram: 178 · waarvan groeit: 12 · top: Kookmutsjes: • BUTTER CHICKEN POTATO BREAD •; Kookmutsjes: • KAAS-PESTOBROODJES UIT DE PAN •; The Banana Diaries: The easiest NO BAKE Biscoff Cheesecake!! |
 | ma 14-12 22:21 | [Instagram dagelijks](https://github.com/Edial/proef/actions/runs/49395801890) | 16 u 51 | 1 u 01 | ✓ gelukt | Instagram-accounts: 184/185 · nieuwe berichten: 181 · trending op Instagram: 192 · waarvan groeit: 12 · top: Kookmutsjes: • BUTTER CHICKEN POTATO BREAD •; Kookmutsjes: • KAAS-PESTOBROODJES UIT DE PAN •; The Banana Diaries: The easiest NO BAKE Biscoff Cheesecake!! |
 
 ## Week 50 · zaterdag 12 december 2026
