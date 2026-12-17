@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-16",
- "hits": 187,
- "makers": 71,
+ "generated": "2026-12-17",
+ "hits": 186,
+ "makers": 70,
  "themes": [
   {
    "label": "koekjes",
    "makers": 21,
    "posts": 32,
-   "likes": 852504,
+   "likes": 876498,
    "names": [
     "The Banana Diaries",
     "Justine Snacks",
@@ -18,7 +18,7 @@
    "label": "saus en dip",
    "makers": 18,
    "posts": 28,
-   "likes": 821166,
+   "likes": 824169,
    "names": [
     "Kookmutsjes",
     "Ryan Nordheimer",
@@ -26,21 +26,10 @@
    ]
   },
   {
-   "label": "chocolade",
-   "makers": 16,
-   "posts": 23,
-   "likes": 537465,
-   "names": [
-    "The Banana Diaries",
-    "Butternut Bakery",
-    "Life, Love and Sugar"
-   ]
-  },
-  {
    "label": "kaas",
-   "makers": 15,
-   "posts": 25,
-   "likes": 1778919,
+   "makers": 17,
+   "posts": 26,
+   "likes": 1766869,
    "names": [
     "Kookmutsjes",
     "The Banana Diaries",
@@ -48,10 +37,21 @@
    ]
   },
   {
+   "label": "chocolade",
+   "makers": 16,
+   "posts": 23,
+   "likes": 538928,
+   "names": [
+    "The Banana Diaries",
+    "Butternut Bakery",
+    "Life, Love and Sugar"
+   ]
+  },
+  {
    "label": "chili en pittig",
    "makers": 15,
    "posts": 22,
-   "likes": 467259,
+   "likes": 467930,
    "names": [
     "Ryan Nordheimer",
     "Butternut Bakery",
@@ -59,21 +59,10 @@
    ]
   },
   {
-   "label": "taart en pie",
-   "makers": 13,
-   "posts": 21,
-   "likes": 778005,
-   "names": [
-    "The Banana Diaries",
-    "Ryan Nordheimer",
-    "Butternut Bakery"
-   ]
-  },
-  {
    "label": "kip",
-   "makers": 12,
-   "posts": 16,
-   "likes": 1341674,
+   "makers": 13,
+   "posts": 17,
+   "likes": 1347842,
    "names": [
     "Kookmutsjes",
     "Ryan Nordheimer",
@@ -81,10 +70,21 @@
    ]
   },
   {
+   "label": "taart en pie",
+   "makers": 13,
+   "posts": 20,
+   "likes": 778450,
+   "names": [
+    "The Banana Diaries",
+    "Ryan Nordheimer",
+    "Butternut Bakery"
+   ]
+  },
+  {
    "label": "wraps en broodjes",
    "makers": 12,
    "posts": 18,
-   "likes": 1078029,
+   "likes": 1078193,
    "names": [
     "Kookmutsjes",
     "Rachel Ama",
@@ -94,30 +94,19 @@
   {
    "label": "cake",
    "makers": 12,
-   "posts": 20,
-   "likes": 480174,
+   "posts": 21,
+   "likes": 361524,
    "names": [
-    "Lauren Dozier",
     "Nigella Lawson",
-    "Life, Love and Sugar"
-   ]
-  },
-  {
-   "label": "soep",
-   "makers": 9,
-   "posts": 11,
-   "likes": 146346,
-   "names": [
-    "The Woks of Life",
-    "Mob",
-    "Food & Wine"
+    "Life, Love and Sugar",
+    "Baker by Nature"
    ]
   },
   {
    "label": "ontbijt",
-   "makers": 9,
-   "posts": 12,
-   "likes": 103883,
+   "makers": 11,
+   "posts": 14,
+   "likes": 123415,
    "names": [
     "Kalejunkie",
     "Baker by Nature",
@@ -126,13 +115,24 @@
   },
   {
    "label": "aardappel",
-   "makers": 8,
-   "posts": 12,
-   "likes": 1347529,
+   "makers": 10,
+   "posts": 14,
+   "likes": 1366886,
    "names": [
     "Kookmutsjes",
     "Ryan Nordheimer",
     "Kalejunkie"
+   ]
+  },
+  {
+   "label": "soep",
+   "makers": 9,
+   "posts": 11,
+   "likes": 149732,
+   "names": [
+    "The Woks of Life",
+    "Mob",
+    "The Modern Proper"
    ]
   }
  ]
