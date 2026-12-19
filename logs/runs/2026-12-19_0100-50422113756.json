@@ -1,0 +1,19 @@
+{
+ "workflow": "Bronnen ophalen",
+ "uitkomst": "success",
+ "aanleiding": "schedule",
+ "start": "2026-12-19T01:00:02+00:00",
+ "eind": "2026-12-19T01:44:19+00:00",
+ "duur_s": 2657,
+ "gepland": "2026-12-18T22:00:00+00:00",
+ "te_laat_min": 180,
+ "run": "https://github.com/Edial/proef/actions/runs/50422113756",
+ "run_id": 50422113756,
+ "details": {
+  "instagram_accounts": "115/185",
+  "berichten_nieuw": 559,
+  "bronnen": 238,
+  "stijgers": 60,
+  "google_labels": 39
+ }
+}
