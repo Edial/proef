@@ -1,0 +1,16 @@
+{
+ "workflow": "Nieuwsbrief",
+ "uitkomst": "success",
+ "aanleiding": "workflow_run",
+ "start": "2026-12-19T06:23:09+00:00",
+ "eind": "2026-12-19T06:24:12+00:00",
+ "duur_s": 63,
+ "gepland": null,
+ "te_laat_min": null,
+ "run": "https://github.com/Edial/proef/actions/runs/50453995447",
+ "run_id": 50453995447,
+ "details": {
+  "onderwerp": "🥢 Teriyaki uit Seattle en pho van kalkoenresten 🍜",
+  "nieuwsbrief": "verstuurd naar de lijst"
+ }
+}
