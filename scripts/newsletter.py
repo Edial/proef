@@ -15,9 +15,13 @@ Laposta zet de links /tag/unsubscribe en /tag/web in mail.html om in de afmeld- 
 
 Onderwerp en previewtekst staan in de editie: "mail": {"subject": "…", "preview": "…"} (zie REDACTIE.md).
 
+Engelse versie (--lang en): teksten uit editions/en/<id>.json (zelfde laag als op de site), naar mail/<id>/en/.
+Zonder dat bestand stopt het script met een melding. Links gaan naar de site met ?lang=en.
+
 Gebruik: python3 scripts/newsletter.py                     (nieuwste editie uit editions/index.json)
          python3 scripts/newsletter.py 2026-44 --subject "…" --preview "…"
          python3 scripts/newsletter.py 2026-44 --base http://localhost:8000/proef/   (voorbeeld lokaal)
+         python3 scripts/newsletter.py 2026-49 --lang en                        (Engelse nieuwsbrief)
 """
 import html
 import json
@@ -46,6 +50,22 @@ TINTS = {
 ARROW = {"Nieuw": "✦", "Seizoen": "↻", "Piek": "▲", "Stijgt": "↗", "Stabiel": "→", "Dalend": "↘", "Instagram": "♥"}
 GOOD = {"Nieuw", "Seizoen", "Piek", "Stijgt"}
 MONTHS = "januari februari maart april mei juni juli augustus september oktober november december".split()
+MONTHS_EN = "January February March April May June July August September October November December".split()
+# taal van de mail: "nl" (standaard) of "en" (--lang en). T(nl, en) kiest de tekst.
+LANG = "nl"
+
+
+def T(nl, en):
+    return en if LANG == "en" else nl
+
+
+# vaste woorden uit de edities en de trendlabels, zoals VOCAB op de site
+VOCAB = {"Gebak": "Pastry", "Hoofdgerecht": "Main course", "Lunch": "Lunch", "Taart": "Pie", "Soep": "Soup", "Bijgerecht": "Side dish",
+         "Koekjes": "Cookies", "Nieuw": "New", "Seizoen": "Seasonal", "Piek": "Peak", "Stijgt": "Rising", "Stabiel": "Steady", "Dalend": "Falling"}
+
+
+def W(x):
+    return VOCAB.get(x, x) if LANG == "en" and x else x
 
 SERIF = "Georgia, 'Times New Roman', serif"
 SANS = "Helvetica, Arial, sans-serif"
@@ -108,7 +128,7 @@ def blank_png(path):
 
 def nice_date(iso):
     y, m, d = iso.split("-")
-    return f"{int(d)} {MONTHS[int(m) - 1]} {y}"
+    return f"{int(d)} {(MONTHS_EN if LANG == 'en' else MONTHS)[int(m) - 1]} {y}"
 
 
 def card(pic, meta, title, url, extra=""):
@@ -124,9 +144,9 @@ def card(pic, meta, title, url, extra=""):
 
 
 def recipe_card(r, base, mail_url, neo=False):
-    url = f"{base}recept/{r['slug']}/"
+    url = f"{base}recept/{r['slug']}/" + T("", "?lang=en")
     tint = r.get("tint") if r.get("tint") in TINTS else "sage"
-    alt = esc(f"Foto van {r['title']}")
+    alt = esc(T("Foto van ", "Photo of ") + r["title"])
     if r.get("photo"):
         sizes = [x for x in r.get("photoSet") or [] if x.get("w", 0) >= 2 * COL]
         ph = esc(min(sizes, key=lambda x: x["w"])["url"] if sizes else r["photo"])  # kleinste maat die scherp genoeg is
@@ -149,10 +169,13 @@ def recipe_card(r, base, mail_url, neo=False):
         trend = (f'<div style="margin:10px 0 0;font-family:{MONO};font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;'
                  f'color:{HANKO};">{ARROW["Instagram"]}&nbsp;Instagram</div>'
                  f'<div class="mu" style="margin:4px 0 0;font-family:{SERIF};font-style:italic;font-size:14px;line-height:1.4;color:{MUTED};">'
-                 + (f'Weer populair: deze week nog {ig["growth"]:,} likes en reacties erbij bij {esc(ig["name"])}.'.replace(",", ".")
+                 + (T(f'Weer populair: deze week nog {ig["growth"]:,} likes en reacties erbij bij {esc(ig["name"])}.'.replace(",", "."),
+                        f'Popular again: another {ig["growth"]:,} likes and comments this week for {esc(ig["name"])}.')
                     if ig.get("kind") == "groeit" else
-                    (f'{ig["engagement"]:,} likes en reacties: {round(ig["ratio"])}× normaal bij {esc(ig["name"])}.'.replace(",", ".") if neo else
-                     f'{round(ig["ratio"])}× zoveel likes en reacties als normaal bij {esc(ig["name"])}.')) + '</div>')
+                    (T(f'{ig["engagement"]:,} likes en reacties: {round(ig["ratio"])}× normaal bij {esc(ig["name"])}.'.replace(",", "."),
+                       f'{ig["engagement"]:,} likes and comments: {round(ig["ratio"])}× normal for {esc(ig["name"])}.') if neo else
+                     T(f'{round(ig["ratio"])}× zoveel likes en reacties als normaal bij {esc(ig["name"])}.',
+                       f'{round(ig["ratio"])}× the usual likes and comments for {esc(ig["name"])}.'))) + '</div>')
     elif sp.get("weeks"):
         slug = r["slug"]
         spark_img = pair(f"{mail_url}{slug}.png", f"{mail_url}{slug}-dark.png", 84, 18, "")
@@ -160,24 +183,24 @@ def recipe_card(r, base, mail_url, neo=False):
         lc = HANKO if label in GOOD else MUTED
         trend = (f'<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:10px 0 0;"><tr>'
                  f'<td style="padding:0 10px 0 0;white-space:nowrap;font-family:{MONO};font-size:10.5px;letter-spacing:.08em;'
-                 f'text-transform:uppercase;color:{lc};vertical-align:middle;">{ARROW.get(label, "•")}&nbsp;{esc(label)}</td>'
+                 f'text-transform:uppercase;color:{lc};vertical-align:middle;">{ARROW.get(label, "•")}&nbsp;{esc(W(label))}</td>'
                  f'<td style="vertical-align:middle;">{spark_img}</td>'
                  f'</tr></table>'
                  f'<div class="mu" style="margin:4px 0 0;font-family:{SERIF};font-style:italic;font-size:14px;line-height:1.4;color:{MUTED};">{esc(sp.get("text"))}</div>')
     pc = r.get("photoCredit") or {}
-    credit = (f'<div class="mu" style="margin:8px 0 0;font-family:{SANS};font-size:11px;color:{MUTED};">Foto: '
+    credit = (f'<div class="mu" style="margin:8px 0 0;font-family:{SANS};font-size:11px;color:{MUTED};">{T("Foto", "Photo")}: '
               f'<a class="mu" href="{esc(pc.get("url") or url)}" style="color:{MUTED};">{esc(pc["label"])}</a></div>') if pc.get("label") else ""
-    meta = " · ".join(x for x in [r.get("category", ""), f'{r["minutes"]} min' if r.get("minutes") else ""] if x)
+    meta = " · ".join(x for x in [W(r.get("category", "")), f'{r["minutes"]} min' if r.get("minutes") else ""] if x)
     return card(pic, meta, r["title"], url, trend + credit)
 
 
 def ferment_card(f, ed, base):
-    url = f"{base}#fermentatie-{ed['id']}"
+    url = f"{base}{T('', '?lang=en')}#fermentatie-{ed['id']}"
     pic = (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>'
            f'<td class="fm" height="{PIC}" align="center" style="height:{PIC}px;background:{INK};color:{CREAM};'
            f'font-family:{CJK};font-size:76px;line-height:1;">{esc(f.get("glyph") or "酵")}</td></tr></table>')
     extra = f'<div class="mu" style="margin:8px 0 0;font-family:{SERIF};font-style:italic;font-size:14px;line-height:1.4;color:{MUTED};">{esc(f.get("teaser") or f.get("lede"))}</div>'
-    return card(pic, "Fermentatie van de week", f["title"], url, extra)
+    return card(pic, T("Fermentatie van de week", "Ferment of the week"), f["title"], url, extra)
 
 
 def grid(cards):
@@ -203,25 +226,26 @@ def tag_links(page, eid):
 
 
 def build(ed, base, subject=None, preview=None):
-    out = ROOT / "mail" / ed["id"]
+    out = ROOT / "mail" / ed["id"] / T("", "en")
     out.mkdir(parents=True, exist_ok=True)
     if not (ROOT / "mail" / "blank.png").exists():
         blank_png(ROOT / "mail" / "blank.png")
-    mail_url = f"{base}mail/{ed['id']}/"
+    mail_url = f"{base}mail/{ed['id']}/"  # sparklines: één set voor beide talen
     logo_pngs()
     for r in ed["recipes"]:
         if (r.get("spark") or {}).get("weeks"):
-            spark_png(r["spark"]["weeks"], out / f"{r['slug']}.png", out / f"{r['slug']}-dark.png")
+            spark_png(r["spark"]["weeks"], ROOT / "mail" / ed["id"] / f"{r['slug']}.png", ROOT / "mail" / ed["id"] / f"{r['slug']}-dark.png")
     neo = (ed.get("number") or 0) >= 5   # het beste van Instagram: Instagram gaat voor, Google alleen als Seizoen
     cards = [recipe_card(r, base, mail_url, neo) for r in ed["recipes"]]
     if ed.get("ferment"):
         cards.append(ferment_card(ed["ferment"], ed, base))
     m = ed.get("mail") or {}
     pre = preview or m.get("preview") or ed["intro"].split(". ")[0].rstrip(".") + "."
-    subject = subject or m.get("subject") or f"Proef Nº {ed['number']:02d}: {ed['recipes'][0]['title']} en nog vier recepten"
+    subject = subject or m.get("subject") or T(f"Proef Nº {ed['number']:02d}: {ed['recipes'][0]['title']} en nog vier recepten",
+                                                f"Proef Nº {ed['number']:02d}: {ed['recipes'][0]['title']} and four more recipes")
     small = f"font-family:{MONO};font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;"
     page = f"""<!doctype html>
-<html lang="nl">
+<html lang="{LANG}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -256,7 +280,7 @@ def build(ed, base, subject=None, preview=None):
 <table role="presentation" width="{2 * (COL + 20)}" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:{2 * (COL + 20)}px;">
   <tr><td style="padding:0 10px;">
     <table class="bd" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-bottom:1px solid {INK};"><tr>
-      <td style="padding:0 0 14px;vertical-align:bottom;"><a href="{esc(base)}">{pair(f"{base}mail/proef-logo.png", f"{base}mail/proef-logo-dark.png", 94, 32, "Proef")}</a></td>
+      <td style="padding:0 0 14px;vertical-align:bottom;"><a href="{esc(base)}{T('', '?lang=en')}">{pair(f"{base}mail/proef-logo.png", f"{base}mail/proef-logo-dark.png", 94, 32, "Proef")}</a></td>
       <td class="mu" align="right" style="padding:0 0 14px;vertical-align:bottom;{small}color:{MUTED};">Nº {ed['number']:02d} · {esc(nice_date(ed['date']))}</td>
     </tr></table>
   </td></tr>
@@ -271,19 +295,47 @@ def build(ed, base, subject=None, preview=None):
 </body>
 </html>
 """
-    privacy = f'<a class="ik" href="{esc(base)}#privacy" style="color:{INK};">Privacy</a>'
+    site = f"{base}{T('', '?lang=en')}"
+    privacy = f'<a class="ik" href="{esc(site)}#privacy" style="color:{INK};">Privacy</a>'
     # mail (Laposta): /tag/unsubscribe en /tag/web zet Laposta bij het versturen om in de afmeld- en webversielink
-    mail_footer = (f'Je krijgt deze mail omdat je je hebt aangemeld op <a class="mu" href="{esc(base)}" style="color:{MUTED};">edial.github.io/proef</a>.'
-                   f'<div style="margin:8px 0 0;{small}"><a class="ik" href="/tag/unsubscribe" style="color:{INK};">Afmelden</a> &nbsp;·&nbsp; '
-                   f'<a class="ik" href="/tag/web" style="color:{INK};">Bekijk in je browser</a> &nbsp;·&nbsp; {privacy}</div>')
+    mail_footer = (T("Je krijgt deze mail omdat je je hebt aangemeld op ", "You are getting this email because you signed up at ")
+                   + f'<a class="mu" href="{esc(site)}" style="color:{MUTED};">edial.github.io/proef</a>.'
+                   f'<div style="margin:8px 0 0;{small}"><a class="ik" href="/tag/unsubscribe" style="color:{INK};">{T("Afmelden", "Unsubscribe")}</a> &nbsp;·&nbsp; '
+                   f'<a class="ik" href="/tag/web" style="color:{INK};">{T("Bekijk in je browser", "View in your browser")}</a> &nbsp;·&nbsp; {privacy}</div>')
     # web (de site): geen afmeldlink, wel aanmelden
-    web_footer = (f'Dit is de nieuwsbrief van Proef: elke zaterdag vijf trending recepten van het seizoen (de kinderen eten mee) en een fermentatie.'
-                  f'<div style="margin:8px 0 0;{small}"><a class="ik" href="{esc(base)}#nieuwsbrief" style="color:{INK};">Aanmelden</a> &nbsp;·&nbsp; {privacy}</div>')
-    (out / "mail.html").write_text(tag_links(page.replace("@@FOOTER@@", mail_footer), ed["id"]))
+    web_footer = (T("Dit is de nieuwsbrief van Proef: elke zaterdag vijf trending recepten van het seizoen (de kinderen eten mee) en een fermentatie.",
+                    "This is the Proef newsletter: every Saturday five trending recipes of the season (the kids eat along) and a ferment.")
+                  + f'<div style="margin:8px 0 0;{small}"><a class="ik" href="{esc(site)}#nieuwsbrief" style="color:{INK};">{T("Aanmelden", "Sign up")}</a> &nbsp;·&nbsp; {privacy}</div>')
+    (out / "mail.html").write_text(tag_links(page.replace("@@FOOTER@@", mail_footer), ed["id"] + T("", "-en")))
     (out / "index.html").write_text(page.replace("@@FOOTER@@", web_footer))
-    meta = {"subject": subject, "previewtext": pre[:120], "url": f"{SITE}mail/{ed['id']}/"}
+    meta = {"subject": subject, "previewtext": pre[:120], "url": f"{SITE}mail/{ed['id']}/{T('', 'en/')}"}
     (out / "mail.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n")
     return out, meta, len(page.encode())
+
+
+def overlay(dst, src):
+    """Zoals overlay() op de site: lijsten van objecten per positie, de rest vervangt."""
+    for k, v in (src or {}).items():
+        if isinstance(v, list) and isinstance(dst.get(k), list) and any(isinstance(x, dict) for x in v):
+            for a, b in zip(dst[k], v):
+                if isinstance(a, dict) and isinstance(b, dict):
+                    overlay(a, b)
+        elif isinstance(v, dict) and isinstance(dst.get(k), dict):
+            overlay(dst[k], v)
+        else:
+            dst[k] = v
+
+
+def english(ed, en):
+    """Legt editions/en/<id>.json over de editie (intro, mail, recepten per slug, ferment)."""
+    rest = {k: v for k, v in en.items() if k not in ("recipes", "ferment")}
+    if "mail" not in rest:
+        ed.pop("mail", None)  # geen Nederlands onderwerp in een Engelse mail
+    overlay(ed, rest)
+    for r in ed["recipes"]:
+        overlay(r, (en.get("recipes") or {}).get(r["slug"]))
+    if ed.get("ferment") and en.get("ferment"):
+        overlay(ed["ferment"], en["ferment"])
 
 
 def opt(name):
@@ -291,7 +343,8 @@ def opt(name):
 
 
 def main():
-    flags = {"--base", "--subject", "--preview"}
+    global LANG
+    flags = {"--base", "--subject", "--preview", "--lang"}
     args, skip = [], False
     for a in sys.argv[1:]:
         if skip:
@@ -302,6 +355,12 @@ def main():
             args.append(a)
     eid = args[0] if args else json.loads((ROOT / "editions" / "index.json").read_text())["editions"][0]
     ed = json.loads((ROOT / "editions" / f"{eid}.json").read_text())
+    LANG = opt("--lang") or "nl"
+    if LANG == "en":
+        tr = ROOT / "editions" / "en" / f"{eid}.json"
+        if not tr.exists():
+            sys.exit(f"Geen Engelse versie: editions/en/{eid}.json ontbreekt (REDACTIE.md stap 8b).")
+        english(ed, json.loads(tr.read_text()))
     out, meta, size = build(ed, opt("--base") or SITE, opt("--subject"), opt("--preview"))
     print(f"{out.relative_to(ROOT)}/index.html ({size / 1024:.0f} KB; Gmail knipt af boven 102 KB)")
     print(f"onderwerp: {meta['subject']}\npreview:   {meta['previewtext']}")
