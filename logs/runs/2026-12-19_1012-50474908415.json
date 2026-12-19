@@ -1,0 +1,19 @@
+{
+ "workflow": "Instagram dagelijks",
+ "uitkomst": "success",
+ "aanleiding": "schedule",
+ "start": "2026-12-19T10:12:58+00:00",
+ "eind": "2026-12-19T11:14:51+00:00",
+ "duur_s": 3713,
+ "gepland": "2026-12-19T04:30:00+00:00",
+ "te_laat_min": 343,
+ "run": "https://github.com/Edial/proef/actions/runs/50474908415",
+ "run_id": 50474908415,
+ "details": {
+  "instagram_accounts": "184/185",
+  "berichten_nieuw": 158,
+  "trending": 194,
+  "groeit": 16,
+  "top": "Kookmutsjes: • BUTTER CHICKEN POTATO BREAD •; Kookmutsjes: • KAAS-PESTOBROODJES UIT DE PAN •; Kookmutsjes: • CHIPOTLE BROODJES MET KIP •"
+ }
+}

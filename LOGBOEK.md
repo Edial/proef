@@ -4,10 +4,11 @@ Alles wat automatisch draait, per week, nieuwste eerst. Wordt na elke run bijgew
 
 ## Week 51 · zaterdag 19 december 2026
 
-**Samenvatting:** Nº 09 (2026-51): live om 07:23, in trek 5 van 5 (Instagram 4) · nieuwsbrief: verstuurd naar de lijst (za 07:24) · 6 van 6 geplande runs te laat (max 20 u 06)
+**Samenvatting:** Nº 09 (2026-51): live om 07:23, in trek 5 van 5 (Instagram 4) · nieuwsbrief: verstuurd naar de lijst (za 07:24) · 7 van 7 geplande runs te laat (max 20 u 06)
 
 | Wanneer | Wat | Te laat | Duur | Uitkomst | Details |
 |---|---|---|---|---|---|
+| za 19-12 11:12 | [Instagram dagelijks](https://github.com/Edial/proef/actions/runs/50474908415) | 5 u 43 | 1 u 01 | ✓ gelukt | Instagram-accounts: 184/185 · nieuwe berichten: 158 · trending op Instagram: 194 · waarvan groeit: 16 · top: Kookmutsjes: • BUTTER CHICKEN POTATO BREAD •; Kookmutsjes: • KAAS-PESTOBROODJES UIT DE PAN •; Kookmutsjes: • CHIPOTLE BROODJES MET KIP • |
 | za 19-12 07:23 | [Nieuwsbrief](https://github.com/Edial/proef/actions/runs/50453995447) |  | 1 min | ✓ gelukt | nieuwsbrief: verstuurd naar de lijst · onderwerp: 🥢 Teriyaki uit Seattle en pho van kalkoenresten 🍜 |
 | za 19-12 07:08 | [Trends en foto's meten](https://github.com/Edial/proef/actions/runs/50452597272) |  | 14 min | ✓ gelukt | Nº 09 (2026-51) · in trek: 5 van 5 · Google: 2 · Instagram: 4 · labels: Stabiel+IG, Dalend+IG, Stabiel+IG, Seizoen, Seizoen+IG · trendregel: ok · live: ja · concept binnen: 07:08 |
 | za 19-12 02:00 | [Bronnen ophalen](https://github.com/Edial/proef/actions/runs/50422113756) | 3 u 00 | 44 min | ✓ gelukt | Instagram-accounts: 115/185 · nieuwe berichten: 559 · bronnen: 238 · stijgers: 60 · met Google-label: 39 |
