@@ -1,24 +1,24 @@
 {
- "generated": "2026-12-18",
- "hits": 188,
- "makers": 69,
+ "generated": "2026-12-19",
+ "hits": 179,
+ "makers": 67,
  "themes": [
   {
    "label": "koekjes",
-   "makers": 20,
-   "posts": 33,
-   "likes": 795380,
+   "makers": 19,
+   "posts": 31,
+   "likes": 709795,
    "names": [
     "The Banana Diaries",
     "Justine Snacks",
-    "Butternut Bakery"
+    "Chelsweets"
    ]
   },
   {
    "label": "saus en dip",
-   "makers": 18,
-   "posts": 27,
-   "likes": 828877,
+   "makers": 17,
+   "posts": 23,
+   "likes": 826290,
    "names": [
     "Kookmutsjes",
     "Ryan Nordheimer",
@@ -27,20 +27,31 @@
   },
   {
    "label": "chocolade",
-   "makers": 17,
-   "posts": 24,
-   "likes": 519828,
+   "makers": 15,
+   "posts": 22,
+   "likes": 432738,
    "names": [
     "The Banana Diaries",
-    "Butternut Bakery",
-    "Life, Love and Sugar"
+    "Life, Love and Sugar",
+    "Fitwaffle"
+   ]
+  },
+  {
+   "label": "kip",
+   "makers": 14,
+   "posts": 17,
+   "likes": 1354040,
+   "names": [
+    "Kookmutsjes",
+    "Ryan Nordheimer",
+    "The Woks of Life"
    ]
   },
   {
    "label": "kaas",
-   "makers": 16,
-   "posts": 27,
-   "likes": 1072789,
+   "makers": 14,
+   "posts": 23,
+   "likes": 1047093,
    "names": [
     "Kookmutsjes",
     "The Banana Diaries",
@@ -49,42 +60,31 @@
   },
   {
    "label": "chili en pittig",
-   "makers": 15,
-   "posts": 22,
-   "likes": 483018,
-   "names": [
-    "Ryan Nordheimer",
-    "Butternut Bakery",
-    "Bon Appétit"
-   ]
-  },
-  {
-   "label": "kip",
    "makers": 14,
    "posts": 18,
-   "likes": 1352688,
+   "likes": 397303,
    "names": [
-    "Kookmutsjes",
     "Ryan Nordheimer",
-    "The Woks of Life"
+    "Bon Appétit",
+    "The Scran Line"
    ]
   },
   {
    "label": "taart en pie",
-   "makers": 14,
-   "posts": 21,
-   "likes": 791002,
+   "makers": 12,
+   "posts": 18,
+   "likes": 698595,
    "names": [
     "The Banana Diaries",
     "Ryan Nordheimer",
-    "Butternut Bakery"
+    "Life, Love and Sugar"
    ]
   },
   {
    "label": "cake",
-   "makers": 13,
+   "makers": 12,
    "posts": 21,
-   "likes": 407115,
+   "likes": 406196,
    "names": [
     "Nigella Lawson",
     "The Banana Diaries",
@@ -92,21 +92,10 @@
    ]
   },
   {
-   "label": "wraps en broodjes",
-   "makers": 11,
-   "posts": 16,
-   "likes": 892213,
-   "names": [
-    "Kookmutsjes",
-    "The Defined Dish",
-    "Feedfeed"
-   ]
-  },
-  {
    "label": "soep",
-   "makers": 10,
-   "posts": 12,
-   "likes": 166960,
+   "makers": 11,
+   "posts": 13,
+   "likes": 178728,
    "names": [
     "The Woks of Life",
     "Mob",
@@ -114,25 +103,36 @@
    ]
   },
   {
-   "label": "ontbijt",
+   "label": "wraps en broodjes",
    "makers": 10,
-   "posts": 13,
-   "likes": 119185,
+   "posts": 14,
+   "likes": 890623,
    "names": [
-    "Kalejunkie",
-    "Baker by Nature",
-    "Food & Wine"
+    "Kookmutsjes",
+    "The Defined Dish",
+    "Feedfeed"
    ]
   },
   {
    "label": "aardappel",
-   "makers": 9,
-   "posts": 12,
-   "likes": 1207055,
+   "makers": 8,
+   "posts": 9,
+   "likes": 1198527,
    "names": [
     "Kookmutsjes",
     "Ryan Nordheimer",
     "Kalejunkie"
+   ]
+  },
+  {
+   "label": "ontbijt",
+   "makers": 8,
+   "posts": 10,
+   "likes": 105587,
+   "names": [
+    "Kalejunkie",
+    "Baker by Nature",
+    "Food & Wine"
    ]
   }
  ]
