@@ -1,0 +1,227 @@
+{
+  "intro": "The last Saturday before Christmas: dough folded around a spicy chicken filling, schnitzels that crisp up in the oven and teriyaki the way they make it in Seattle. The leftover turkey becomes a clear pho, and the biscuit tin fills up with raspberry cheesecake cookies.",
+  "recipes": {
+    "chipotle-broodjes-kip": {
+      "title": "Chipotle chicken rolls",
+      "dek": "Soft yeasted dough folded around spiced chicken with sweetcorn, rice, beans and cheese. They turn golden in the frying pan.",
+      "trend": { "text": "A Dutch recipe that lots of people are watching this week." },
+      "signal": { "text": "Kookmutsjes posted these rolls on 14 December. Within a few days the reel had almost 260,000 likes and comments, nearly 35 times the account's usual reach. The full recipe, in grams, is on their own site." },
+      "ingredients": [
+        { "item": "milk, lukewarm", "group": "Dough" },
+        { "item": "water, lukewarm", "group": "Dough" },
+        { "item": "caster sugar", "group": "Dough" },
+        { "item": "instant yeast", "group": "Dough" },
+        { "item": "plain flour, plus a little extra for the worktop", "group": "Dough" },
+        { "item": "salt", "group": "Dough" },
+        { "item": "olive oil", "group": "Chicken" },
+        { "item": "chicken thighs, diced", "group": "Chicken" },
+        { "item": "mild cayenne pepper", "group": "Chicken" },
+        { "item": "paprika", "group": "Chicken" },
+        { "item": "garlic powder", "group": "Chicken" },
+        { "item": "ground cumin", "group": "Chicken" },
+        { "item": "pinch of cinnamon", "group": "Chicken" },
+        { "item": "salt", "group": "Chicken" },
+        { "item": "yellow onion (half), finely chopped", "group": "Chicken" },
+        { "item": "sweetcorn, drained", "group": "Chicken" },
+        { "item": "sweet chilli sauce", "group": "Chicken" },
+        { "item": "slices of cheese", "group": "Filling" },
+        { "item": "cooked rice, black beans and grated cheese, to taste", "group": "Filling" },
+        { "item": "cheese sauce, guacamole and soured cream, to taste", "group": "Filling (optional)" },
+        { "item": "neutral oil, to grease the pan", "group": "Frying" }
+      ],
+      "mise": [
+        "Warm the milk and water until lukewarm",
+        "Weigh out flour, sugar, yeast and salt",
+        "Dice the chicken, chop the onion",
+        "Line a wire rack with baking paper"
+      ],
+      "steps": [
+        "Stir the lukewarm milk, water, sugar and yeast together in a large bowl and leave for 5 minutes.",
+        "Add the flour and salt and knead for 10 to 12 minutes, by hand or with a mixer, until smooth. Cover and leave to rise for about 1 hour, until doubled in size.",
+        "Meanwhile, heat the olive oil in a frying pan over a medium-high heat. Fry the chicken with the cayenne, paprika, garlic powder, cumin, cinnamon and salt for 4 minutes.",
+        "Add the onion and sweetcorn and fry for 3 minutes more. Stir in the sweet chilli sauce, let it bubble for 1 minute, then leave the filling to cool completely.",
+        "Knock the air out of the dough and divide it into 7 pieces of about 80 grams. Roll them into balls, then roll each ball out on a floured worktop into a round of about 20 cm.",
+        "Put a slice of cheese in the middle, then some rice, about 80 grams of chicken filling, beans and grated cheese, and a little cheese sauce, guacamole or soured cream if you like. Don't overfill, or the dough will tear.",
+        "Fold the top and bottom in, then fold or roll the sides over to make a parcel. Press the edges together well. Place the rolls seam-side down on the rack and leave to rise for 30 minutes.",
+        "Lightly grease a frying pan and cook the rolls over a medium heat, seam-side down first, for 3 to 4 minutes per side until golden brown."
+      ],
+      "tip": "Children can roll out the balls, choose their own filling and fold up the parcels. If cayenne is too hot, leave it out; swap the chicken for extra black beans and roasted pepper to make them vegetarian."
+    },
+    "schnitzel-van-de-bakplaat": {
+      "title": "Sheet-pan chicken schnitzels",
+      "dek": "Thin chicken breast in panko with sesame seeds, crisped in the oven rather than in a pan full of oil. With a green sauce of dill, parsley and yoghurt.",
+      "trend": { "text": "Watched a lot again this week, in the run-up to Hanukkah." },
+      "signal": { "text": "Carolina Gelen reshared her sheet-pan schnitzels on Instagram on 8 December. The reel gained more than 23,000 likes and comments in one week and now has over 50,000. The recipe is free on her Substack, SCRAPS." },
+      "ingredients": [
+        { "item": "chicken breast (2 large fillets)", "group": "Schnitzels" },
+        { "item": "eggs", "group": "Schnitzels" },
+        { "item": "garlic cloves, grated", "group": "Schnitzels" },
+        { "item": "hot sauce (optional)", "group": "Schnitzels" },
+        { "item": "salt and black pepper", "group": "Schnitzels" },
+        { "item": "panko or breadcrumbs", "group": "Schnitzels" },
+        { "item": "sesame seeds", "group": "Schnitzels" },
+        { "item": "olive oil, for the panko", "group": "Schnitzels" },
+        { "item": "olive oil, for the tray and drizzling", "group": "Schnitzels" },
+        { "item": "fresh dill", "group": "Green sauce" },
+        { "item": "fresh parsley", "group": "Green sauce" },
+        { "item": "lemon juice (1 lemon)", "group": "Green sauce" },
+        { "item": "(plant-based) yoghurt", "group": "Green sauce" },
+        { "item": "garlic cloves", "group": "Green sauce" },
+        { "item": "water", "group": "Green sauce" },
+        { "item": "half a green chilli (optional)", "group": "Green sauce" }
+      ],
+      "mise": [
+        "Oven to 215 °C with the baking tray inside",
+        "Baking paper on the tray; shelf near the top",
+        "Grate the garlic, rinse the herbs"
+      ],
+      "steps": [
+        "Preheat the oven to 215 °C with a lined baking tray inside, on a shelf just below the top.",
+        "Slice each chicken breast horizontally into two thin pieces, then cut each piece diagonally into three. In a bowl, beat the eggs with the grated garlic, the hot sauce if using, and a big pinch of salt and pepper. Toss the chicken through it.",
+        "In a shallow dish, mix the panko, sesame seeds and 45 ml olive oil.",
+        "Lay the chicken pieces in the panko one at a time, turn them and press the crumbs on well. Shake off the excess and set them on a plate; they can be stacked.",
+        "Take the hot tray out of the oven, drizzle it with 45 ml oil and lay the schnitzels on it side by side. Drizzle over the rest of the oil and bake for 10 minutes.",
+        "Turn the schnitzels and bake for another 8 to 10 minutes until golden all over. Still a bit pale? Put them under the grill for 2 to 3 minutes.",
+        "For the sauce, blend the dill, parsley, lemon juice, yoghurt, garlic, water, the green chilli if using and a pinch of salt until smooth. Taste and season."
+      ],
+      "tip": "Children can dip the chicken in the egg and panko and press the crumbs on: gloves on, or wash hands well afterwards. Leave the hot sauce and chilli out for them. Slide a tray of broccoli or sprouts into the oven alongside and dinner is ready in one go."
+    },
+    "seattle-teriyaki-kip": {
+      "title": "Seattle-style chicken teriyaki",
+      "dek": "Chicken thighs in a marinade of soy sauce, sugar, mirin, ginger and garlic, lightly charred under the grill. With white rice and the rest of the sauce.",
+      "trend": { "text": "A portrait of the man behind Seattle teriyaki is widely watched." },
+      "signal": { "text": "Bon Appétit made a video about Toshi Kasahara, who opened the restaurant that started Seattle teriyaki in 1976. The reel from 4 December reached almost 59,000 likes and comments, 22 times the usual. Bon Appétit doesn't publish a recipe with it; this one comes from Cook's Country, which took its cue from Toshi's grill." },
+      "ingredients": [
+        { "item": "soy sauce", "group": "Teriyaki sauce" },
+        { "item": "sugar", "group": "Teriyaki sauce" },
+        { "item": "mirin", "group": "Teriyaki sauce" },
+        { "item": "fresh ginger (about 3 cm), peeled and sliced", "group": "Marinade" },
+        { "item": "garlic cloves, peeled", "group": "Marinade" },
+        { "item": "boneless, skinless chicken thighs", "group": "Chicken" },
+        { "item": "white rice (e.g. sushi rice), cooked according to the packet", "group": "To serve" }
+      ],
+      "mise": [
+        "Peel and slice the ginger",
+        "Trim the chicken thighs of excess fat",
+        "Have a freezer bag or lidded dish ready"
+      ],
+      "steps": [
+        "Bring the soy sauce, sugar and mirin to the boil in a small pan over a medium-high heat, stirring until the sugar dissolves. Take off the heat and leave to cool completely.",
+        "Blend about three quarters of the sauce with the ginger and garlic for 20 seconds until smooth. Keep the rest of the sauce (about 40 ml) for serving.",
+        "Put the chicken and marinade in a freezer bag, squeeze out the air and toss until coated. Marinate in the fridge for at least 1 hour and up to 24 hours.",
+        "Heat the oven grill to its highest setting, or get a griddle pan or barbecue very hot. Lay the chicken on a lined baking tray or in the griddle pan.",
+        "Grill the chicken for 6 to 8 minutes per side, until lightly charred and at least 80 °C inside. Rest for 5 minutes under foil.",
+        "Slice the chicken into strips just over 1 cm wide and serve with the rice and the reserved sauce."
+      ],
+      "tip": "Once the sauce has cooled, children can stir it, seal the bag and give the chicken a squish, and later spoon rice into bowls. A few charred edges are part of it; add cucumber or broccoli on the side for something green."
+    },
+    "pho-van-kalkoenresten": {
+      "title": "Leftover turkey pho",
+      "dek": "Simmer a clear broth from the bones of the Christmas turkey (or a roast chicken) with ginger, garlic and spring onion. Rice noodles and the leftover meat go in, herbs and lime on top.",
+      "trend": { "text": "After the holidays, everyone wants an idea for leftover turkey." },
+      "signal": { "text": "What to do with leftover turkey is a seasonal riser: 11 cooks in our network wrote about it in the last 30 days. Oh Snap! Let's Eat turns it into a Vietnamese pho, with a broth that simmers away while you do something else." },
+      "ingredients": [
+        { "item": "bones and carcass of a roast turkey or chicken, as many as you have", "group": "Broth" },
+        { "item": "water, enough to cover the bones", "group": "Broth" },
+        { "item": "slices of fresh ginger", "group": "Broth" },
+        { "item": "garlic cloves", "group": "Broth" },
+        { "item": "spring onions", "group": "Broth" },
+        { "item": "carrot, roughly chopped (optional)", "group": "Broth" },
+        { "item": "turkey roasting juices (optional)", "group": "Broth" },
+        { "item": "chicken pho (phở gà) stock cube or chicken stock, as the packet says", "group": "Broth" },
+        { "item": "fish sauce, to taste", "group": "Broth" },
+        { "item": "cooked turkey or chicken, shredded", "group": "Soup" },
+        { "item": "flat rice noodles (pho noodles)", "group": "Soup" },
+        { "item": "bean sprouts, coriander, Thai basil or mint, spring onion", "group": "To top" },
+        { "item": "lime wedges, sliced red chilli, hoisin or sriracha", "group": "To top (optional)" }
+      ],
+      "mise": [
+        "Pull the turkey meat off the bones",
+        "Slice the ginger, peel the garlic, halve the spring onions",
+        "Set out herbs, bean sprouts and lime"
+      ],
+      "steps": [
+        "Put the bones in a large pan with the ginger, garlic, spring onion and carrot if using. Pour in enough water to cover everything and add the roasting juices if you have them.",
+        "Bring to the boil, turn the heat down and simmer gently for 1½ to 2 hours. Longer is fine too, up to 4 hours, for a fuller broth. Top up with water if the bones poke out.",
+        "Strain the broth and return it to the pan. Dissolve the stock cube in it as the packet says and season with fish sauce.",
+        "Cook the rice noodles separately according to the packet, drain and divide between bowls.",
+        "Heat the turkey through thoroughly in the hot broth and divide between the bowls.",
+        "Ladle the hot broth over the noodles and meat, making sure no bones or splinters end up in the bowls. Everyone finishes their own bowl with herbs, bean sprouts, lime and a little sauce."
+      ],
+      "tip": "Children can pick the herbs, rinse the bean sprouts and build their own bowl at the table. Serve the chillies and sriracha separately. No turkey this year? It works just as well with the carcass and leftovers of a roast chicken."
+    },
+    "frambozen-cheesecake-duimkoekjes": {
+      "title": "Raspberry cheesecake thumbprint cookies",
+      "dek": "Soft cookies made with cream cheese and butter, with a little well of raspberry jam in the middle. Five ingredients, and the dough comes together in minutes.",
+      "trend": { "text": "Thumbprint cookies belong in the biscuit tin these weeks." },
+      "signal": { "text": "Baker by Nature posted these cookies on Instagram on 10 December, for the Christmas cookie box. The reel reached over 20,000 likes and comments, nearly 21 times the usual. Thumbprint cookies are a seasonal riser in our network too: 11 cooks wrote about them in the last 30 days." },
+      "ingredients": [
+        { "item": "cream cheese, at room temperature" },
+        { "item": "salted butter, at room temperature" },
+        { "item": "caster sugar" },
+        { "item": "plain flour" },
+        { "item": "raspberry jam" },
+        { "item": "coarse sugar for rolling (optional)" }
+      ],
+      "mise": [
+        "Bring cream cheese and butter to room temperature",
+        "Weigh out sugar and flour",
+        "Line a baking tray with baking paper"
+      ],
+      "steps": [
+        "Beat the cream cheese and butter with a mixer until light and creamy. Scrape down the bowl as you go.",
+        "Beat in the sugar until well combined.",
+        "Add the flour in a few goes and mix on low speed until there's just no dry flour left.",
+        "Cover the bowl and chill for at least 45 minutes and up to 2 hours. After 15 minutes, preheat the oven to 190 °C.",
+        "Roll balls of about a tablespoon of dough. Roll them in coarse sugar if you like and place them on the tray with a little space between.",
+        "Press a well into each ball with your thumb and fill it with half a teaspoon of jam.",
+        "Bake for 11 to 12 minutes, until the edges are just golden. They'll still be very soft: leave them on the tray for 10 minutes before carefully moving them to a rack.",
+        "Store in an airtight tin at room temperature for up to 5 days."
+      ],
+      "tip": "This is a job for small hands: rolling balls, dipping them in sugar, pressing in a thumbprint and spooning in the jam. No raspberry? Apricot or strawberry jam works just as well."
+    }
+  },
+  "ferment": {
+    "title": "Pineapple peel tepache",
+    "lede": "Don't throw away the peel from the Christmas pineapple. With brown sugar and water it becomes a lightly fizzy, fresh and sweet Mexican drink in a few days.",
+    "teaser": "Pineapple peel, brown sugar and water: a fizzy tepache in a few days.",
+    "yield": "about 2 litres",
+    "facts": [
+      { "label": "Jar", "value": "3 litres, glass" },
+      { "label": "Work", "value": "15 min" },
+      { "label": "Worktop", "value": "1–3 days, ideally 24–26 °C; taste every day" },
+      { "label": "Ready", "value": "when it tastes fresh, sweet-sour and a little fizzy" },
+      { "label": "Keeps", "value": "strained, in the fridge, drink within 1 week" },
+      { "label": "Level", "value": "Beginner" }
+    ],
+    "science": [
+      "Pineapple skin carries wild yeasts and lactic acid bacteria. In sugared water they get to work: the yeasts make carbon dioxide (the bubbles) and a little alcohol, the bacteria make acids that keep the drink fresh.",
+      "That's why there's no salt here: sugar is the food. The warmer and longer it stands, the more sour and less sweet it gets, and the more alcohol it holds. The source puts it at about 2% after a few days; a short ferment keeps that lower."
+    ],
+    "timeline": [
+      { "when": "Day 0", "title": "Set it up", "text": "Peel and core in the jar, sugared water over, everything submerged. Cloth on top, somewhere warm and dark." },
+      { "when": "Day 1", "title": "Foam", "text": "Bubbles appear and a layer of foam on top. Taste: if it's still very sweet, leave it." },
+      { "when": "Day 2–3", "title": "Fresh and fizzy", "text": "When it tastes fresh, sweet-sour and a little fizzy, it's ready. In a cool kitchen it may take a day longer." },
+      { "when": "After", "title": "Fridge", "text": "Strain and chill. In a closed bottle, pressure builds: open it briefly every day. Drink within a week." }
+    ],
+    "ingredients": [
+      { "item": "water (tap water is fine; let it stand, or boil and cool it, if it smells of chlorine)" },
+      { "item": "light soft brown sugar or cane sugar" },
+      { "item": "ripe pineapple: just the peel and the tough core (eat the flesh)" },
+      { "item": "optional: a few slices of ginger, 1 cinnamon stick, 3 cloves" }
+    ],
+    "steps": [
+      "Wash a 3-litre glass jar in hot water and rinse. Don't use a metal container.",
+      "Rinse the pineapple briefly, twist off the crown and cut off the peel in large pieces. Cut out the tough core. Eat the flesh or use it for something else.",
+      "Dissolve {suiker} grams of sugar in {water} ml of water.",
+      "Put the peel, core and any spices in the jar and pour the sugared water over. Leave at least 5 cm of space below the rim. Keep the peel under the liquid with a saucer or a bag filled with water.",
+      "Cover the jar with a clean cloth or kitchen paper held with a rubber band, so gas can escape but fruit flies can't get in.",
+      "Put the jar somewhere dark and warm, ideally 24–26 °C. Skim off foam if needed and taste every day with a clean spoon.",
+      "After 1 to 3 days, when it tastes fresh, sweet-sour and lightly fizzy: strain the tepache and keep it in a jug or bottle in the fridge. In a closed bottle, open the cap briefly every day to release the pressure. Drink within a week.",
+      "No pH strip needed as with vegetables, because pineapple is naturally acidic. If you're unsure whether it's good, see 'Good or throw away'."
+    ],
+    "ok": "Foam, bubbles, a cloudy drink and a fresh, sweet to sour smell, a bit like cider: that's how it should be. A flat white film (kahm yeast) is harmless; skim it off and check everything is under the liquid.",
+    "bad": "Fuzzy mould (green, blue, black, brown or white fuzz), a slimy, stringy drink or a rotten smell instead of a fresh one: throw it all away, don't skim it. If it tastes of vinegar it has stood too long: not dangerous, just no longer nice. If in doubt, throw it out.",
+    "kids": "Children can weigh the sugar, stir the sugared water, put the peel in the jar and check the bubbles every day. Fermentation leaves a little alcohol in it; keep them to a sip of a short tepache (1 day), or give them a glass topped up with sparkling water."
+  }
+}

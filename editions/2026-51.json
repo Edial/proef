@@ -1,0 +1,374 @@
+{
+  "id": "2026-51",
+  "number": 9,
+  "year": 2026,
+  "week": 51,
+  "date": "2026-12-19",
+  "intro": "De laatste zaterdag voor kerst: deeg om een pittige kipvulling, schnitzels die krokant worden in de oven en teriyaki zoals ze die in Seattle maken. Van de kalkoenresten trek je een heldere pho, en de koekjestrommel vult zich met frambozen-cheesecakekoekjes.",
+  "cover": { "color": "navy" },
+  "mail": {
+    "subject": "🥢 Teriyaki uit Seattle en pho van kalkoenresten 🍜",
+    "preview": "Plus chipotlebroodjes met kip uit de pan, schnitzels uit de oven en frambozen-cheesecakekoekjes."
+  },
+  "watch": [
+    { "term": "spice bag", "source": "Bon Appétit", "url": "https://www.instagram.com/p/DgtI0TAlrBv/", "note": "trending op Instagram (12,0×), maar geen uitgeschreven recept van Bon Appétit gevonden; niet gekozen" },
+    { "term": "rebel within muffin", "source": "Food52", "url": "https://www.instagram.com/reel/DgYLML1CWSH/", "note": "trending op Instagram (10,7×), recept alleen via DM; niet gekozen" },
+    { "term": "seattle pigs in a blanket", "source": "The Defined Dish", "url": "https://www.instagram.com/reel/DgySNwiBodD/", "note": "trending op Instagram (5,5×), maar de receptpagina weigerde onze tools; niet gekozen" },
+    { "term": "biscoff cheesecake", "source": "The Banana Diaries", "url": "https://www.instagram.com/reel/DgIbZzIR95q/", "note": "grootste hit van de week (11,5×); er kon maar één zoet recept in" },
+    { "term": "french hot chocolate", "source": "The Banana Diaries", "url": "https://www.instagram.com/reel/DgnWIGjRvuw/", "note": "trending op Instagram (6,4×), hot chocolate is een seizoensstijger; hooguit één recept per maker" }
+  ],
+  "recipes": [
+    {
+      "slug": "chipotle-broodjes-kip",
+      "title": "Chipotlebroodjes met kip",
+      "dek": "Zacht gistdeeg, dichtgevouwen om gekruide kip met maïs, rijst, bonen en kaas. Ze bakken goudbruin in de koekenpan.",
+      "category": "Lunch",
+      "minutes": 150,
+      "servings": 7,
+      "servingsLabel": "broodjes",
+      "tags": ["Kindvriendelijk", "Zonder oven"],
+      "tint": "mustard",
+      "glyph": "巻",
+      "native": "",
+      "roman": "",
+      "trend": { "source": "Instagram", "text": "Een Nederlands recept dat deze week veel bekeken wordt." },
+      "signal": {
+        "source": "Kookmutsjes",
+        "text": "Kookmutsjes zette deze broodjes op 14 december online. De reel haalde binnen een paar dagen bijna 260.000 likes en reacties, bijna 35 keer zoveel als normaal voor het account. Het hele recept staat met grammen op hun eigen site."
+      },
+      "source": "kookmutsjes",
+      "trendTerms": ["chipotle broodjes", "chipotle chicken"],
+      "signals": [
+        { "source": "Instagram", "metric": "likes", "value": 258704, "unit": "likes+reacties", "period": "2026-12-14 t/m 2026-12-19", "geo": "world", "url": "https://www.instagram.com/reel/Dg7je3bv0xz/", "note": "34,6× het normale bereik van Kookmutsjes" }
+      ],
+      "links": [
+        { "label": "Kookmutsjes op Instagram · Chipotle broodjes met kip", "url": "https://www.instagram.com/reel/Dg7je3bv0xz/" },
+        { "label": "Kookmutsjes · Chipotle Broodjes met Kip", "url": "https://kookmutsjes.com/recept/chipotle-broodjes-met-kip/" }
+      ],
+      "instagram": "https://www.instagram.com/reel/Dg7je3bv0xz/",
+      "photo": "https://kookmutsjes.com/wp-content/uploads/2026/12/chipotle-broodjes-kip-burrito.jpg",
+      "photoCredit": { "label": "Kookmutsjes", "url": "https://kookmutsjes.com/recept/chipotle-broodjes-met-kip/" },
+      "ingredients": [
+        { "qty": 125, "unit": "ml", "item": "melk, lauwwarm", "group": "Deeg" },
+        { "qty": 75, "unit": "ml", "item": "water, lauwwarm", "group": "Deeg" },
+        { "qty": 10, "unit": "g", "item": "kristalsuiker", "group": "Deeg" },
+        { "qty": 7, "unit": "g", "item": "instant gist", "group": "Deeg" },
+        { "qty": 350, "unit": "g", "item": "patentbloem, plus wat extra voor het werkblad", "group": "Deeg" },
+        { "qty": 5, "unit": "g", "item": "zout", "group": "Deeg" },
+        { "qty": 25, "unit": "ml", "item": "olijfolie", "group": "Kip" },
+        { "qty": 450, "unit": "g", "item": "kippendijen, in blokjes", "group": "Kip" },
+        { "qty": 3, "unit": "g", "item": "milde cayennepeper", "group": "Kip" },
+        { "qty": 5, "unit": "g", "item": "paprikapoeder", "group": "Kip" },
+        { "qty": 3, "unit": "g", "item": "knoflookpoeder", "group": "Kip" },
+        { "qty": 3, "unit": "g", "item": "komijnpoeder", "group": "Kip" },
+        { "qty": null, "unit": "", "item": "mespuntje kaneel", "group": "Kip" },
+        { "qty": 5, "unit": "g", "item": "zout", "group": "Kip" },
+        { "qty": 75, "unit": "g", "item": "gele ui (een halve), gesnipperd", "group": "Kip" },
+        { "qty": 75, "unit": "g", "item": "maïs, uitgelekt", "group": "Kip" },
+        { "qty": 50, "unit": "g", "item": "sweet chilisaus", "group": "Kip" },
+        { "qty": 7, "unit": "", "item": "plakjes kaas", "group": "Vulling" },
+        { "qty": null, "unit": "", "item": "gekookte rijst, zwarte bonen en geraspte kaas, naar smaak", "group": "Vulling" },
+        { "qty": null, "unit": "", "item": "kaassaus, guacamole en zure room, naar smaak", "group": "Vulling (optioneel)" },
+        { "qty": null, "unit": "", "item": "neutrale olie, om de pan in te vetten", "group": "Bakken" }
+      ],
+      "mise": [
+        "Melk en water lauwwarm maken",
+        "Bloem, suiker, gist en zout afwegen",
+        "Kip in blokjes snijden, ui snipperen",
+        "Rooster met bakpapier klaarleggen"
+      ],
+      "steps": [
+        "Roer de lauwwarme melk, het water, de suiker en de gist door elkaar in een ruime kom en laat 5 minuten staan.",
+        "Voeg de bloem en het zout toe en kneed 10 tot 12 minuten, met de hand of de mixer, tot een soepel deeg. Dek af en laat ongeveer 1 uur rijzen tot het dubbel zo groot is.",
+        "Verhit intussen de olijfolie in een koekenpan op middelhoog vuur. Bak de kip met de cayennepeper, paprikapoeder, knoflookpoeder, komijn, kaneel en het zout 4 minuten.",
+        "Voeg de ui en de maïs toe en bak 3 minuten mee. Roer de sweet chilisaus erdoor, laat 1 minuut meekoken en laat de vulling helemaal afkoelen.",
+        "Druk de lucht uit het deeg en verdeel het in 7 stukken van ongeveer 80 gram. Rol er bollen van en rol elke bol op een met bloem bestoven werkblad uit tot een lap van ongeveer 20 cm.",
+        "Leg in het midden een plakje kaas, dan wat rijst, ongeveer 80 gram kipvulling, bonen en geraspte kaas, en eventueel een beetje kaassaus, guacamole of zure room. Vul niet te vol, anders scheurt het deeg.",
+        "Vouw de boven- en onderkant naar binnen en rol of vouw de zijkanten erover tot een pakketje. Druk de randen goed aan. Leg de broodjes met de naad naar beneden op het rooster en laat 30 minuten rijzen.",
+        "Vet een koekenpan licht in en bak de broodjes op middelhoog vuur, eerst met de naad naar beneden, 3 tot 4 minuten per kant tot ze goudbruin zijn."
+      ],
+      "tip": "Kinderen kunnen de bollen uitrollen, zelf hun vulling kiezen en de pakketjes dichtvouwen. Is cayennepeper te pittig, laat hem dan weg; met extra zwarte bonen en geroosterde paprika in plaats van kip worden ze vegetarisch."
+    },
+    {
+      "slug": "schnitzel-van-de-bakplaat",
+      "title": "Kipschnitzels van de bakplaat",
+      "dek": "Dunne kipfilet in panko met sesamzaad, krokant gebakken in de oven in plaats van in een pan vol olie. Met een groene saus van dille, peterselie en yoghurt.",
+      "category": "Hoofdgerecht",
+      "minutes": 40,
+      "servings": 4,
+      "tags": ["Kindvriendelijk", "Weinig werk"],
+      "tint": "sage",
+      "glyph": "衣",
+      "native": "",
+      "roman": "",
+      "trend": { "source": "Instagram", "text": "Deze week opnieuw veel bekeken, in de aanloop naar Chanoeka." },
+      "signal": {
+        "source": "Carolina Gelen",
+        "text": "Carolina Gelen deelde haar schnitzels van de bakplaat op 8 december opnieuw op Instagram. De reel kreeg er in één week ruim 23.000 likes en reacties bij en staat nu op ruim 50.000. Het recept staat gratis op haar Substack SCRAPS."
+      },
+      "source": "carolina-gelen",
+      "trendTerms": ["chicken schnitzel", "baked chicken schnitzel"],
+      "signals": [
+        { "source": "Instagram", "metric": "likes", "value": 50175, "unit": "likes+reacties", "period": "2026-12-08 t/m 2026-12-19", "geo": "world", "url": "https://www.instagram.com/reel/DgsgRUIxY-4/", "note": "groeit met ruim 23.000 likes en reacties per week" }
+      ],
+      "links": [
+        { "label": "Carolina Gelen op Instagram · Baked chicken schnitzels", "url": "https://www.instagram.com/reel/DgsgRUIxY-4/" },
+        { "label": "Carolina Gelen · Sheet-Pan Chicken Schnitzel", "url": "https://carolinagelen.substack.com/p/sheet-pan-chicken-schnitzel" }
+      ],
+      "instagram": "https://www.instagram.com/reel/DgsgRUIxY-4/",
+      "photo": "https://substack-post-media.s3.amazonaws.com/public/images/59efbcc8-8ed8-4b4d-852f-6f68e52bffe2_5499x3649.jpeg",
+      "photoCredit": { "label": "Carolina Gelen", "url": "https://carolinagelen.substack.com/p/sheet-pan-chicken-schnitzel" },
+      "ingredients": [
+        { "qty": 700, "unit": "g", "item": "kipfilet (2 grote filets)", "group": "Schnitzels" },
+        { "qty": 2, "unit": "", "item": "eieren", "group": "Schnitzels" },
+        { "qty": 3, "unit": "", "item": "teentjes knoflook, geraspt", "group": "Schnitzels" },
+        { "qty": 15, "unit": "ml", "item": "hete saus (optioneel)", "group": "Schnitzels" },
+        { "qty": null, "unit": "", "item": "zout en zwarte peper", "group": "Schnitzels" },
+        { "qty": 90, "unit": "g", "item": "panko of paneermeel", "group": "Schnitzels" },
+        { "qty": 25, "unit": "g", "item": "sesamzaad", "group": "Schnitzels" },
+        { "qty": 45, "unit": "ml", "item": "olijfolie, voor de panko", "group": "Schnitzels" },
+        { "qty": 90, "unit": "ml", "item": "olijfolie, voor de bakplaat en erover", "group": "Schnitzels" },
+        { "qty": 15, "unit": "g", "item": "verse dille", "group": "Groene saus" },
+        { "qty": 15, "unit": "g", "item": "verse peterselie", "group": "Groene saus" },
+        { "qty": 30, "unit": "ml", "item": "citroensap (1 citroen)", "group": "Groene saus" },
+        { "qty": 160, "unit": "g", "item": "(plantaardige) yoghurt", "group": "Groene saus" },
+        { "qty": 2, "unit": "", "item": "teentjes knoflook", "group": "Groene saus" },
+        { "qty": 60, "unit": "ml", "item": "water", "group": "Groene saus" },
+        { "qty": null, "unit": "", "item": "halve groene peper (optioneel)", "group": "Groene saus" }
+      ],
+      "mise": [
+        "Oven op 215 °C met de bakplaat erin",
+        "Bakpapier op de bakplaat; rooster hoog in de oven",
+        "Knoflook raspen, kruiden afspoelen"
+      ],
+      "steps": [
+        "Verwarm de oven voor op 215 °C met een met bakpapier beklede bakplaat erin, op een rooster vlak onder de bovenkant.",
+        "Snijd elke kipfilet horizontaal door tot twee dunne lappen en snijd elke lap schuin in drie stukken. Klop in een kom de eieren los met de geraspte knoflook, de hete saus als je die gebruikt, een flinke snuf zout en peper. Schep de kip erdoor.",
+        "Meng in een platte schaal de panko, het sesamzaad en 45 ml olijfolie.",
+        "Leg de stukken kip een voor een in de panko, keer ze en druk de kruimels goed aan. Schud het teveel eraf en leg ze op een bord; ze mogen op elkaar.",
+        "Haal de hete bakplaat uit de oven, sprenkel er 45 ml olie over en leg de schnitzels er naast elkaar op. Sprenkel de rest van de olie erover en bak 10 minuten.",
+        "Keer de schnitzels en bak nog 8 tot 10 minuten tot ze overal goudbruin zijn. Nog wat bleek? Zet ze 2 tot 3 minuten onder de grill.",
+        "Pureer voor de saus de dille, peterselie, citroensap, yoghurt, knoflook, water, de groene peper als je die gebruikt en een snuf zout glad in een blender. Proef en breng op smaak."
+      ],
+      "tip": "Kinderen kunnen de kip door het ei en de panko halen en de kruimels aandrukken: handschoenen aan of na afloop goed handen wassen. Laat voor hen de hete saus en de groene peper weg. Schuif een bakplaat met broccoli of spruitjes mee de oven in, dan is het eten in één keer klaar."
+    },
+    {
+      "slug": "seattle-teriyaki-kip",
+      "title": "Teriyaki-kip zoals in Seattle",
+      "dek": "Kippendijen in een marinade van sojasaus, suiker, mirin, gember en knoflook, licht geblakerd onder de grill. Met witte rijst en de rest van de saus.",
+      "category": "Hoofdgerecht",
+      "minutes": 100,
+      "servings": 4,
+      "tags": ["Aziatisch", "Kindvriendelijk", "Weinig werk"],
+      "tint": "persimmon",
+      "glyph": "照",
+      "native": "照り焼き",
+      "roman": "teriyaki",
+      "trend": { "source": "Instagram", "text": "Een portret van de man achter Seattle-teriyaki wordt veel bekeken." },
+      "signal": {
+        "source": "Bon Appétit",
+        "text": "Bon Appétit maakte een video over Toshi Kasahara, die in 1976 in Seattle het restaurant opende waarmee de Seattle-teriyaki begon. De reel van 4 december haalde bijna 59.000 likes en reacties, 22 keer zoveel als normaal. Bon Appétit zet er zelf geen recept bij; dit recept komt van Cook's Country, dat zich door Toshi's grill liet inspireren."
+      },
+      "trendTerms": ["chicken teriyaki", "seattle teriyaki"],
+      "signals": [
+        { "source": "Instagram", "metric": "likes", "value": 58880, "unit": "likes+reacties", "period": "2026-12-04 t/m 2026-12-19", "geo": "world", "url": "https://www.instagram.com/reel/DggKqTeue7F/", "note": "22,0× het normale bereik van Bon Appétit" }
+      ],
+      "links": [
+        { "label": "Bon Appétit op Instagram · Toshi Kasahara en de Seattle-teriyaki", "url": "https://www.instagram.com/reel/DggKqTeue7F/" },
+        { "label": "GBH · Seattle Chicken Teriyaki from Cook's Country", "url": "https://www.wgbh.org/lifestyle/food/recipes/2025-07-09/seattle-chicken-teriyaki-from-cooks-country" }
+      ],
+      "instagram": "https://www.instagram.com/reel/DggKqTeue7F/",
+      "photo": "https://cdn.grove.wgbh.org/dims4/default/70758f7/2147483647/strip/true/crop/2202x1156+30+0/resize/1200x630!/quality/70/?url=https%3A%2F%2Fk1-prod-gbh.s3.us-east-2.amazonaws.com%2Fbrightspot%2Ffc%2F19%2Fdf3e8aea413ab59278e915704572%2Fscreenshot-2025-07-09-at-4-41-30-pm.png",
+      "photoCredit": { "label": "GBH · Cook's Country", "url": "https://www.wgbh.org/lifestyle/food/recipes/2025-07-09/seattle-chicken-teriyaki-from-cooks-country" },
+      "ingredients": [
+        { "qty": 160, "unit": "ml", "item": "sojasaus", "group": "Teriyakisaus" },
+        { "qty": 65, "unit": "g", "item": "suiker", "group": "Teriyakisaus" },
+        { "qty": 20, "unit": "ml", "item": "mirin", "group": "Teriyakisaus" },
+        { "qty": 15, "unit": "g", "item": "verse gember (ca. 3 cm), geschild, in plakjes", "group": "Marinade" },
+        { "qty": 3, "unit": "", "item": "teentjes knoflook, gepeld", "group": "Marinade" },
+        { "qty": 900, "unit": "g", "item": "kippendijen zonder vel en bot", "group": "Kip" },
+        { "qty": 300, "unit": "g", "item": "witte rijst (bijv. sushirijst), gekookt volgens de verpakking", "group": "Erbij" }
+      ],
+      "mise": [
+        "Gember schillen en in plakjes snijden",
+        "Kippendijen bijsnijden, overtollig vet eraf",
+        "Diepvrieszak of schaal met deksel klaarzetten"
+      ],
+      "steps": [
+        "Breng de sojasaus, suiker en mirin in een steelpannetje op middelhoog vuur aan de kook en roer tot de suiker is opgelost. Haal van het vuur en laat helemaal afkoelen.",
+        "Doe ongeveer driekwart van de saus met de gember en de knoflook in een blender en pureer in 20 seconden glad. Bewaar de rest van de saus (ongeveer 40 ml) om erbij te geven.",
+        "Doe de kip met de marinade in een diepvrieszak, druk de lucht eruit en hussel tot alles bedekt is. Laat minstens 1 uur en hooguit 24 uur in de koelkast marineren.",
+        "Verwarm de grill van de oven op de hoogste stand, of zet een grillpan of de barbecue goed heet. Leg de kip op een bakplaat met bakpapier of in de grillpan.",
+        "Gril de kip 6 tot 8 minuten per kant, tot hij licht geblakerd is en vanbinnen minstens 80 °C. Laat 5 minuten rusten onder folie.",
+        "Snijd de kip in reepjes van ruim 1 cm en geef hem met de rijst en de bewaarde saus."
+      ],
+      "tip": "Kinderen kunnen de saus roeren als hij is afgekoeld, de zak dichtdrukken en de kip laten marineren, en later de rijst in kommetjes scheppen. Wat geblakerde randjes horen erbij; zet er komkommer of broccoli naast voor wat groens."
+    },
+    {
+      "slug": "pho-van-kalkoenresten",
+      "title": "Pho van kalkoenresten",
+      "dek": "Trek een heldere bouillon van de botten van de kerstkalkoen (of een gebraden kip), met gember, knoflook en lente-ui. Rijstnoedels en het restje vlees erin, kruiden en limoen erop.",
+      "category": "Soep",
+      "minutes": 135,
+      "servings": 4,
+      "tags": ["Aziatisch", "Kindvriendelijk", "Seizoen", "Weinig werk"],
+      "tint": "sky",
+      "glyph": "麺",
+      "native": "",
+      "roman": "",
+      "trend": { "source": "Oh Snap! Let's Eat", "text": "Na de feestdagen zoekt iedereen iets voor de restjes kalkoen." },
+      "signal": {
+        "source": "Oh Snap! Let's Eat",
+        "text": "Wat je met de overgebleven kalkoen doet, is een seizoensstijger: in de laatste 30 dagen schreven 11 koks uit ons netwerk erover. Oh Snap! Let's Eat maakt er een Vietnamese pho van, met een bouillon die vanzelf trekt terwijl jij iets anders doet."
+      },
+      "source": "oh-snap-lets-eat",
+      "trendTerms": ["leftover turkey", "turkey pho"],
+      "signals": [
+        { "source": "Proef-netwerk", "metric": "listed", "value": 11, "unit": "koks", "period": "laatste 30 dagen tot 2026-12-19", "geo": "world", "url": "https://ohsnapletseat.com/2026/12/05/turkey-pho-noodle-soup/", "note": "leftover turkey: Google Trends Seizoen" }
+      ],
+      "links": [
+        { "label": "Oh Snap! Let's Eat · Leftover Turkey Pho Noodle Soup", "url": "https://ohsnapletseat.com/2026/12/05/turkey-pho-noodle-soup/" }
+      ],
+      "photo": "https://ohsnapletseat.com/wp-content/uploads/2026/12/turkey-pho-noodle-soup-10.jpeg",
+      "photoCredit": { "label": "Oh Snap! Let's Eat", "url": "https://ohsnapletseat.com/2026/12/05/turkey-pho-noodle-soup/" },
+      "ingredients": [
+        { "qty": null, "unit": "", "item": "botten en karkas van een gebraden kalkoen of kip, zoveel als je hebt", "group": "Bouillon" },
+        { "qty": 1750, "unit": "ml", "item": "water, genoeg om de botten te bedekken", "group": "Bouillon" },
+        { "qty": 5, "unit": "", "item": "plakjes verse gember", "group": "Bouillon" },
+        { "qty": 3, "unit": "", "item": "teentjes knoflook", "group": "Bouillon" },
+        { "qty": 2, "unit": "", "item": "lente-uitjes", "group": "Bouillon" },
+        { "qty": 1, "unit": "", "item": "winterpeen, in grove stukken (optioneel)", "group": "Bouillon" },
+        { "qty": 30, "unit": "ml", "item": "braadvocht van de kalkoen (optioneel)", "group": "Bouillon" },
+        { "qty": null, "unit": "", "item": "bouillonblokje voor kippenpho (phở gà) of kippenbouillon, volgens de verpakking", "group": "Bouillon" },
+        { "qty": null, "unit": "", "item": "vissaus, naar smaak", "group": "Bouillon" },
+        { "qty": 280, "unit": "g", "item": "gare kalkoen of kip, uit elkaar getrokken", "group": "Soep" },
+        { "qty": 225, "unit": "g", "item": "platte rijstnoedels (pho-noedels)", "group": "Soep" },
+        { "qty": null, "unit": "", "item": "taugé, koriander, Thaise basilicum of munt, lente-ui", "group": "Erop" },
+        { "qty": null, "unit": "", "item": "partjes limoen, plakjes rode peper, hoisinsaus of sriracha", "group": "Erop (optioneel)" }
+      ],
+      "mise": [
+        "Kalkoenvlees van de botten trekken",
+        "Gember in plakjes, knoflook pellen, lente-ui halveren",
+        "Kruiden, taugé en limoen klaarzetten"
+      ],
+      "steps": [
+        "Doe de botten met de gember, knoflook, lente-ui en eventueel de wortel in een grote pan. Giet er zoveel water bij dat alles onder staat en voeg het braadvocht toe als je dat hebt.",
+        "Breng aan de kook, draai het vuur laag en laat 1,5 tot 2 uur zachtjes trekken. Langer mag ook, tot 4 uur, voor een vollere bouillon. Vul water bij als de botten boven komen.",
+        "Zeef de bouillon en doe hem terug in de pan. Los het bouillonblokje erin op volgens de verpakking en breng op smaak met vissaus.",
+        "Kook de rijstnoedels apart volgens de verpakking, giet af en verdeel ze over de kommen.",
+        "Warm het kalkoenvlees goed door in de hete bouillon en verdeel het over de kommen.",
+        "Schep de hete bouillon over de noedels en het vlees. Let op dat er geen botjes of splinters in de kommen komen. Iedereen maakt zijn kom zelf af met kruiden, taugé, limoen en wat saus."
+      ],
+      "tip": "Kinderen kunnen de kruiden plukken, de taugé afspoelen en hun eigen kom samenstellen aan tafel. Geef de pepers en sriracha apart. Geen kalkoen gehad? Het werkt net zo goed met het karkas en de restjes van een gebraden kip."
+    },
+    {
+      "slug": "frambozen-cheesecake-duimkoekjes",
+      "title": "Frambozen-cheesecakekoekjes met een duimafdruk",
+      "dek": "Zachte koekjes van roomkaas en boter met een kuiltje frambozenjam in het midden. Vijf ingrediënten, en het deeg is in een paar minuten klaar.",
+      "category": "Koekjes",
+      "minutes": 70,
+      "servings": 24,
+      "servingsLabel": "koekjes",
+      "tags": ["Kindvriendelijk", "Vegetarisch", "Seizoen"],
+      "tint": "blush",
+      "glyph": "印",
+      "native": "",
+      "roman": "",
+      "trend": { "source": "Instagram", "text": "Duimkoekjes horen deze weken in de koekjestrommel." },
+      "signal": {
+        "source": "Baker by Nature",
+        "text": "Baker by Nature zette deze koekjes op 10 december op Instagram, voor in de kerstkoekjesdoos. De reel haalde ruim 20.000 likes en reacties, bijna 21 keer zoveel als normaal. Thumbprint cookies zijn ook in ons netwerk een seizoensstijger: 11 koks schreven er de afgelopen 30 dagen over."
+      },
+      "trendTerms": ["thumbprint cookies", "cheesecake thumbprint cookies"],
+      "signals": [
+        { "source": "Instagram", "metric": "likes", "value": 20112, "unit": "likes+reacties", "period": "2026-12-10 t/m 2026-12-19", "geo": "world", "url": "https://www.instagram.com/reel/Dgv88lzB62J/", "note": "20,9× het normale bereik van Baker by Nature" },
+        { "source": "Proef-netwerk", "metric": "listed", "value": 11, "unit": "koks", "period": "laatste 30 dagen tot 2026-12-19", "geo": "world", "url": "https://bakerbynature.com/5-ingredient-raspberry-cheesecake-thumbprint-cookies/", "note": "thumbprint cookies: Google Trends Seizoen" }
+      ],
+      "links": [
+        { "label": "Baker by Nature op Instagram · Raspberry cheesecake thumbprint cookies", "url": "https://www.instagram.com/reel/Dgv88lzB62J/" },
+        { "label": "Baker by Nature · 5-Ingredient Raspberry Cheesecake Thumbprint Cookies", "url": "https://bakerbynature.com/5-ingredient-raspberry-cheesecake-thumbprint-cookies/" }
+      ],
+      "instagram": "https://www.instagram.com/reel/Dgv88lzB62J/",
+      "photo": "https://bakerbynature.com/wp-content/uploads/2014/05/Raspberry-Cheesecake-Thumbprint-Cookies-1-of-1.jpg",
+      "photoCredit": { "label": "Baker by Nature", "url": "https://bakerbynature.com/5-ingredient-raspberry-cheesecake-thumbprint-cookies/" },
+      "ingredients": [
+        { "qty": 227, "unit": "g", "item": "roomkaas, op kamertemperatuur" },
+        { "qty": 227, "unit": "g", "item": "gezouten roomboter, op kamertemperatuur" },
+        { "qty": 200, "unit": "g", "item": "kristalsuiker" },
+        { "qty": 330, "unit": "g", "item": "bloem" },
+        { "qty": 80, "unit": "g", "item": "frambozenjam" },
+        { "qty": null, "unit": "", "item": "grove suiker om in te rollen (optioneel)" }
+      ],
+      "mise": [
+        "Roomkaas en boter op kamertemperatuur laten komen",
+        "Suiker en bloem afwegen",
+        "Bakplaat met bakpapier klaarleggen"
+      ],
+      "steps": [
+        "Klop de roomkaas en de boter met de mixer luchtig en romig. Schraap de kom tussendoor schoon.",
+        "Klop de suiker erdoor tot alles goed gemengd is.",
+        "Voeg de bloem in een paar keer toe en meng op lage stand tot je net geen droge bloem meer ziet.",
+        "Dek de kom af en zet hem minstens 45 minuten en hooguit 2 uur in de koelkast. Verwarm na een kwartier de oven voor op 190 °C.",
+        "Rol balletjes van ongeveer een eetlepel deeg. Rol ze eventueel door de grove suiker en leg ze met wat ruimte op de bakplaat.",
+        "Druk met je duim een kuiltje in elk balletje en vul het met een half theelepeltje jam.",
+        "Bak 11 tot 12 minuten, tot de randjes net goudgeel zijn. Ze zijn dan nog heel zacht: laat ze 10 minuten op de bakplaat afkoelen voor je ze voorzichtig op een rooster legt.",
+        "Bewaar ze in een goed sluitende trommel op kamertemperatuur, tot 5 dagen."
+      ],
+      "tip": "Dit is het werk voor kleine handen: balletjes rollen, door de suiker halen, duimafdruk zetten en jam erin scheppen. Geen frambozen? Abrikozen- of aardbeienjam werkt net zo goed."
+    }
+  ],
+  "ferment": {
+    "number": 9,
+    "slug": "tepache-ananas",
+    "title": "Tepache van ananasschil",
+    "glyph": "酵",
+    "native": "",
+    "roman": "",
+    "lede": "Gooi de schil van de kerstananas niet weg. Met bruine suiker en water wordt het in een paar dagen een licht bruisend, fris-zoet drankje uit Mexico.",
+    "teaser": "Ananasschil, bruine suiker en water: in een paar dagen een bruisende tepache.",
+    "yield": "ongeveer 2 liter",
+    "facts": [
+      { "label": "Pot", "value": "3 liter, glas" },
+      { "label": "Werk", "value": "15 min" },
+      { "label": "Aanrecht", "value": "1–3 dagen, liefst 24–26 °C; elke dag proeven" },
+      { "label": "Klaar", "value": "als het fris, zoet-zuur en een beetje bruisend smaakt" },
+      { "label": "Bewaren", "value": "gezeefd in de koelkast, binnen 1 week op" },
+      { "label": "Niveau", "value": "Beginner" }
+    ],
+    "science": [
+      "Op de schil van een ananas zitten wilde gisten en melkzuurbacteriën. In suikerwater gaan ze aan het werk: de gisten maken koolzuur (de bubbels) en een klein beetje alcohol, de bacteriën maken zuren die het drankje fris maken.",
+      "Daarom komt hier geen zout in: suiker is het voer. Hoe warmer en langer het staat, hoe zuurder en minder zoet het wordt, en hoe meer alcohol erin komt. De bron noemt ongeveer 2 % na een paar dagen; kort fermenteren houdt dat lager."
+    ],
+    "timeline": [
+      { "when": "Dag 0", "title": "Inzetten", "text": "Schil en kern in de pot, suikerwater erover, alles onder het vocht. Doek erover, op een warme, donkere plek.", "now": true },
+      { "when": "Dag 1", "title": "Schuim", "text": "Er komen belletjes en een laagje schuim bovenop. Proef: is het nog erg zoet, laat het dan staan.", "now": false },
+      { "when": "Dag 2–3", "title": "Fris en bruisend", "text": "Smaakt het fris zoet-zuur en een beetje bruisend, dan is het klaar. In een koele keuken kan het een dag langer duren.", "now": false },
+      { "when": "Daarna", "title": "Koelkast", "text": "Zeven en koud zetten. In een dichte fles bouwt koolzuur op: elke dag even openen. Binnen een week opdrinken.", "now": false }
+    ],
+    "saltMode": "geen",
+    "ingredients": [
+      { "qty": 1900, "unit": "ml", "item": "water (kraanwater mag; even laten staan of koken en afkoelen als het naar chloor ruikt)", "base": true, "key": "water" },
+      { "qty": 200, "unit": "g", "item": "lichtbruine basterdsuiker of rietsuiker", "key": "suiker" },
+      { "qty": 1, "unit": "", "item": "rijpe ananas: alleen de schil en de harde kern (het vruchtvlees eet je op)", "key": "ananas" },
+      { "qty": null, "unit": "", "item": "optioneel: een paar plakjes gember, 1 kaneelstokje, 3 kruidnagels" }
+    ],
+    "steps": [
+      "Was een glazen pot van 3 liter heet om en spoel na. Gebruik geen metalen pot.",
+      "Spoel de ananas kort af, draai de kroon eraf en snijd de schil er in grove stukken af. Snijd de harde kern eruit. Eet het vruchtvlees op of gebruik het voor iets anders.",
+      "Los {suiker} gram suiker op in {water} ml water.",
+      "Doe de schil, de kern en eventueel de kruiden in de pot en giet het suikerwater erover. Laat minstens 5 cm ruimte onder de rand. Druk de schil onder het vocht met een schoteltje of een zakje met water.",
+      "Leg een schone doek of keukenpapier op de pot en zet hem vast met een elastiek, zodat gas weg kan maar fruitvliegjes niet naar binnen kunnen.",
+      "Zet de pot op een donkere, warme plek, liefst 24–26 °C. Schep schuim eraf als het nodig is en proef elke dag met een schone lepel.",
+      "Na 1 tot 3 dagen, als het fris, zoet-zuur en licht bruisend smaakt: zeef de tepache en zet hem in een kan of fles in de koelkast. Zit hij in een dichte fles, draai de dop dan elke dag even open om de druk eraf te laten. Binnen een week opdrinken.",
+      "Geen pH-strip nodig zoals bij groente, want ananas is van zichzelf al zuur. Twijfel je of hij goed is, kijk dan bij 'Goed of weggooien'."
+    ],
+    "ok": "Schuim, belletjes, een troebel drankje en een frisse, zoete tot zure geur, een beetje als cider: zo hoort het. Een vlak wit vliesje (kahmgist) is onschuldig; schep het eraf en controleer of alles onder het vocht staat.",
+    "bad": "Pluizige schimmel (groen, blauw, zwart, bruin of wit pluis), een slijmerige draderige drank of een rotte geur in plaats van een frisse: dan alles weggooien, niet wegscheppen. Smaakt het naar azijn, dan heeft het te lang gestaan: niet gevaarlijk, wel niet lekker meer. Bij twijfel weggooien.",
+    "kids": "Kinderen kunnen de suiker afwegen, het suikerwater roeren, de schil in de pot stoppen en elke dag de belletjes bekijken. Door de gisting zit er een beetje alcohol in; houd het voor hen bij een slokje van een korte tepache (1 dag), of geef ze een glas aangelengd met bruisend water.",
+    "sources": [
+      { "label": "Live Eat Learn · Pineapple Tepache", "url": "https://www.liveeatlearn.com/pineapple-tepache/" },
+      { "label": "UC Davis · Troubleshooting fermented vegetables", "url": "https://ucfoodsafety.ucdavis.edu/sites/g/files/dgvnsk7366/files/media/documents/Troubleshooting%20fermented%20fruits%20and%20vegetables%20FINAL.pdf" },
+      { "label": "NCHFP · Containers, covers and weights", "url": "https://nchfp.uga.edu/how/ferment/general-information-on-fermenting/suitable-containers-covers-and-weights-for-fermenting-food/" }
+    ]
+  }
+}
