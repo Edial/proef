@@ -1,24 +1,13 @@
 {
- "generated": "2026-12-22",
- "hits": 196,
- "makers": 74,
+ "generated": "2026-12-23",
+ "hits": 198,
+ "makers": 76,
  "themes": [
   {
-   "label": "koekjes",
-   "makers": 22,
-   "posts": 37,
-   "likes": 745447,
-   "names": [
-    "The Banana Diaries",
-    "Justine Snacks",
-    "Chelsweets"
-   ]
-  },
-  {
    "label": "saus en dip",
-   "makers": 18,
-   "posts": 25,
-   "likes": 676839,
+   "makers": 20,
+   "posts": 27,
+   "likes": 694469,
    "names": [
     "Kookmutsjes",
     "The Woks of Life",
@@ -26,10 +15,21 @@
    ]
   },
   {
+   "label": "koekjes",
+   "makers": 19,
+   "posts": 33,
+   "likes": 444159,
+   "names": [
+    "Justine Snacks",
+    "Chelsweets",
+    "Sally's Baking Addiction"
+   ]
+  },
+  {
    "label": "chocolade",
    "makers": 16,
-   "posts": 23,
-   "likes": 416459,
+   "posts": 20,
+   "likes": 420958,
    "names": [
     "The Banana Diaries",
     "Sohla El-Waylly",
@@ -37,21 +37,10 @@
    ]
   },
   {
-   "label": "kip",
-   "makers": 15,
-   "posts": 18,
-   "likes": 1178392,
-   "names": [
-    "Kookmutsjes",
-    "The Woks of Life",
-    "Bon Appétit"
-   ]
-  },
-  {
    "label": "chili en pittig",
-   "makers": 15,
-   "posts": 21,
-   "likes": 160681,
+   "makers": 16,
+   "posts": 20,
+   "likes": 164720,
    "names": [
     "Bon Appétit",
     "The Scran Line",
@@ -59,32 +48,21 @@
    ]
   },
   {
-   "label": "kaas",
+   "label": "kip",
    "makers": 14,
-   "posts": 24,
-   "likes": 898915,
+   "posts": 17,
+   "likes": 1174752,
    "names": [
     "Kookmutsjes",
-    "The Banana Diaries",
-    "Pies and Tacos"
-   ]
-  },
-  {
-   "label": "cake",
-   "makers": 13,
-   "posts": 20,
-   "likes": 405711,
-   "names": [
-    "The Banana Diaries",
-    "Nigella Lawson",
-    "Pies and Tacos"
+    "The Woks of Life",
+    "Bon Appétit"
    ]
   },
   {
    "label": "wraps en broodjes",
-   "makers": 12,
-   "posts": 21,
-   "likes": 960212,
+   "makers": 14,
+   "posts": 20,
+   "likes": 963831,
    "names": [
     "Kookmutsjes",
     "The Defined Dish",
@@ -92,47 +70,69 @@
    ]
   },
   {
-   "label": "taart en pie",
-   "makers": 11,
-   "posts": 14,
-   "likes": 513030,
+   "label": "kaas",
+   "makers": 13,
+   "posts": 20,
+   "likes": 648435,
    "names": [
-    "The Banana Diaries",
+    "Kookmutsjes",
     "Pies and Tacos",
     "Life, Love and Sugar"
    ]
   },
   {
-   "label": "soep",
-   "makers": 10,
-   "posts": 11,
-   "likes": 179660,
+   "label": "cake",
+   "makers": 13,
+   "posts": 19,
+   "likes": 362088,
    "names": [
-    "The Woks of Life",
-    "Mob",
-    "The Modern Proper"
+    "Nigella Lawson",
+    "Pies and Tacos",
+    "Food52"
    ]
   },
   {
-   "label": "aardappel",
-   "makers": 9,
-   "posts": 9,
-   "likes": 1044755,
+   "label": "soep",
+   "makers": 12,
+   "posts": 13,
+   "likes": 213238,
    "names": [
-    "Kookmutsjes",
-    "Kalejunkie",
-    "Teak & Thyme"
+    "The Woks of Life",
+    "Mob",
+    "Food52"
+   ]
+  },
+  {
+   "label": "taart en pie",
+   "makers": 11,
+   "posts": 14,
+   "likes": 264340,
+   "names": [
+    "Pies and Tacos",
+    "Life, Love and Sugar",
+    "The Little Blog of Vegan"
    ]
   },
   {
    "label": "citroen",
-   "makers": 9,
-   "posts": 10,
-   "likes": 190942,
+   "makers": 10,
+   "posts": 11,
+   "likes": 229621,
    "names": [
     "Nigella Lawson",
-    "Teak & Thyme",
-    "Feedfeed"
+    "RecipeTin Eats",
+    "Teak & Thyme"
+   ]
+  },
+  {
+   "label": "ontbijt",
+   "makers": 9,
+   "posts": 13,
+   "likes": 98680,
+   "names": [
+    "Kalejunkie",
+    "Food & Wine",
+    "The Modern Proper"
    ]
   }
  ]
