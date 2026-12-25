@@ -1,24 +1,13 @@
 {
- "generated": "2026-12-24",
- "hits": 202,
- "makers": 75,
+ "generated": "2026-12-25",
+ "hits": 201,
+ "makers": 76,
  "themes": [
   {
-   "label": "koekjes",
-   "makers": 21,
-   "posts": 34,
-   "likes": 449225,
-   "names": [
-    "Justine Snacks",
-    "Chelsweets",
-    "Sally's Baking Addiction"
-   ]
-  },
-  {
    "label": "saus en dip",
-   "makers": 20,
-   "posts": 28,
-   "likes": 690473,
+   "makers": 19,
+   "posts": 27,
+   "likes": 713902,
    "names": [
     "Kookmutsjes",
     "The Woks of Life",
@@ -26,10 +15,21 @@
    ]
   },
   {
+   "label": "koekjes",
+   "makers": 19,
+   "posts": 32,
+   "likes": 438038,
+   "names": [
+    "Justine Snacks",
+    "Chelsweets",
+    "Sally's Baking Addiction"
+   ]
+  },
+  {
    "label": "chocolade",
    "makers": 16,
    "posts": 20,
-   "likes": 418390,
+   "likes": 422681,
    "names": [
     "The Banana Diaries",
     "Sohla El-Waylly",
@@ -40,7 +40,7 @@
    "label": "cake",
    "makers": 16,
    "posts": 23,
-   "likes": 392384,
+   "likes": 385363,
    "names": [
     "Nigella Lawson",
     "Pies and Tacos",
@@ -51,7 +51,7 @@
    "label": "chili en pittig",
    "makers": 16,
    "posts": 19,
-   "likes": 134557,
+   "likes": 129311,
    "names": [
     "Bon Appétit",
     "The Defined Dish",
@@ -62,7 +62,7 @@
    "label": "kip",
    "makers": 15,
    "posts": 18,
-   "likes": 1185172,
+   "likes": 1283208,
    "names": [
     "Kookmutsjes",
     "The Woks of Life",
@@ -71,9 +71,9 @@
   },
   {
    "label": "wraps en broodjes",
-   "makers": 13,
-   "posts": 20,
-   "likes": 963154,
+   "makers": 12,
+   "posts": 19,
+   "likes": 1000509,
    "names": [
     "Kookmutsjes",
     "The Defined Dish",
@@ -81,21 +81,10 @@
    ]
   },
   {
-   "label": "kaas",
-   "makers": 12,
-   "posts": 20,
-   "likes": 600769,
-   "names": [
-    "Kookmutsjes",
-    "Pies and Tacos",
-    "Life, Love and Sugar"
-   ]
-  },
-  {
    "label": "soep",
    "makers": 12,
    "posts": 13,
-   "likes": 217782,
+   "likes": 220856,
    "names": [
     "The Woks of Life",
     "Mob",
@@ -103,21 +92,32 @@
    ]
   },
   {
-   "label": "taart en pie",
+   "label": "kaas",
+   "makers": 11,
+   "posts": 20,
+   "likes": 627463,
+   "names": [
+    "Kookmutsjes",
+    "Pies and Tacos",
+    "Life, Love and Sugar"
+   ]
+  },
+  {
+   "label": "ontbijt",
    "makers": 10,
    "posts": 13,
-   "likes": 202428,
+   "likes": 114250,
    "names": [
-    "Pies and Tacos",
-    "Life, Love and Sugar",
-    "Baker by Nature"
+    "Kalejunkie",
+    "Food & Wine",
+    "Bon Appétit"
    ]
   },
   {
    "label": "rijst",
    "makers": 10,
    "posts": 11,
-   "likes": 37929,
+   "likes": 39690,
    "names": [
     "Ministry of Curry",
     "Eric Kim",
@@ -125,14 +125,14 @@
    ]
   },
   {
-   "label": "citroen",
+   "label": "taart en pie",
    "makers": 9,
-   "posts": 10,
-   "likes": 184274,
+   "posts": 12,
+   "likes": 200322,
    "names": [
-    "Nigella Lawson",
-    "Teak & Thyme",
-    "Feedfeed"
+    "Pies and Tacos",
+    "Life, Love and Sugar",
+    "Baker by Nature"
    ]
   }
  ]
