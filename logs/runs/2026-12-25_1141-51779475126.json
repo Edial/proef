@@ -1,0 +1,19 @@
+{
+ "workflow": "Instagram dagelijks",
+ "uitkomst": "success",
+ "aanleiding": "schedule",
+ "start": "2026-12-25T11:41:33+00:00",
+ "eind": "2026-12-25T12:42:43+00:00",
+ "duur_s": 3670,
+ "gepland": "2026-12-25T04:30:00+00:00",
+ "te_laat_min": 432,
+ "run": "https://github.com/Edial/proef/actions/runs/51779475126",
+ "run_id": 51779475126,
+ "details": {
+  "instagram_accounts": "184/185",
+  "berichten_nieuw": 129,
+  "trending": 201,
+  "groeit": 10,
+  "top": "Kookmutsjes: • KAAS-PESTOBROODJES UIT DE PAN •; Kookmutsjes: • CHIPOTLE BROODJES MET KIP •; Jamie Oliver: Turn the sound right UP 🔊😂"
+ }
+}
