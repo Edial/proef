@@ -1,0 +1,1011 @@
+{
+ "id": "2026-52",
+ "number": 10,
+ "year": 2026,
+ "week": 52,
+ "date": "2026-12-26",
+ "intro": "De laatste zaterdag van het jaar: na de kerstdagen mag het weer eenvoudig. Groente in de koekenpan, kip op de bakplaat, en een mok chocolademelk met een randje karamel.",
+ "cover": {
+  "color": "ink"
+ },
+ "mail": {
+  "subject": "🥢 Koreaanse groentepannenkoekjes en chocolademelk ☕",
+  "preview": "Plus kipkebab van de bakplaat, kabeljauwburgers en Hongaarse champignonsoep. En: snelle kimchi."
+ },
+ "watch": [
+  {
+   "term": "wonton soup",
+   "source": "Instagram",
+   "url": "https://www.instagram.com/reel/DggJV4Hy9rg/",
+   "note": "Nom Nom Paleo, wontonsoep met balletjes; eigen site weigerde het ophalen"
+  },
+  {
+   "term": "hot and sour soup",
+   "source": "Instagram",
+   "url": "https://www.instagram.com/reel/DhX1A1oKcx2/",
+   "note": "Food & Wine: nummer 1-recept van 2026"
+  },
+  {
+   "term": "miso cod",
+   "source": "Instagram",
+   "url": "https://www.instagram.com/reel/DgqxyGNhoRA/",
+   "note": "Rasa Malaysia; eigen site weigerde het ophalen"
+  },
+  {
+   "term": "chocolate cinnamon rolls",
+   "source": "Instagram",
+   "url": "https://www.instagram.com/reel/DhGPq46xHJi/",
+   "note": "The Banana Diaries, groeit sterk; eigen site weigerde het ophalen"
+  },
+  {
+   "term": "roast potatoes",
+   "source": "Instagram",
+   "url": "https://www.instagram.com/p/DhH2bW_COOw/",
+   "note": "Ottolenghi, recepten alleen in de nieuwsbrief"
+  }
+ ],
+ "recipes": [
+  {
+   "slug": "koreaanse-groentepannenkoekjes",
+   "title": "Koreaanse groentepannenkoekjes",
+   "dek": "Yachae-jeon: dunne, knapperige pannenkoeken vol reepjes courgette, zoete aardappel, wortel en lente-ui, met een zoetzuur dipsausje.",
+   "category": "Lunch",
+   "minutes": 40,
+   "servings": 4,
+   "tags": [
+    "Aziatisch",
+    "Kindvriendelijk",
+    "Vegetarisch",
+    "Zonder oven"
+   ],
+   "tint": "sage",
+   "glyph": "煎",
+   "native": "야채전",
+   "roman": "yachae-jeon",
+   "trend": {
+    "source": "Instagram",
+    "text": "Wordt veel opgeslagen als makkelijke groentelunch."
+   },
+   "signal": {
+    "source": "The Foodie Takes Flight",
+    "text": "Jeeca Uy van The Foodie Takes Flight deelde de groentepannenkoekjes begin december op Instagram, en op 20 december nog eens. De post haalde ruim 3.600 likes en reacties, veel meer dan normaal voor het account. Het hele recept staat op haar eigen site."
+   },
+   "source": "the-foodie-takes-flight",
+   "trendTerms": [
+    "korean vegetable pancake",
+    "yachae jeon"
+   ],
+   "signals": [
+    {
+     "source": "Instagram",
+     "metric": "likes",
+     "value": 3610,
+     "unit": "likes+reacties",
+     "period": "2026-12-01 t/m 2026-12-26",
+     "geo": "world",
+     "url": "https://www.instagram.com/reel/DgaAlPMSiXS/",
+     "note": "2521 likes en 1089 reacties"
+    }
+   ],
+   "links": [
+    {
+     "label": "The Foodie Takes Flight op Instagram · Yachae-jeon",
+     "url": "https://www.instagram.com/reel/DgaAlPMSiXS/"
+    },
+    {
+     "label": "The Foodie Takes Flight · Vegan Yachae Jeon",
+     "url": "https://thefoodietakesflight.com/korean-vegetable-pancake-yachae-jeon/"
+    }
+   ],
+   "instagram": "https://www.instagram.com/reel/DgaAlPMSiXS/",
+   "photo": "https://thefoodietakesflight.com/wp-content/uploads/2021/06/vegan-yachaejeon-1-of-1-scaled.jpg",
+   "photoCredit": {
+    "label": "The Foodie Takes Flight",
+    "url": "https://thefoodietakesflight.com/korean-vegetable-pancake-yachae-jeon/"
+   },
+   "ingredients": [
+    {
+     "qty": 190,
+     "unit": "g",
+     "item": "bloem",
+     "group": "Beslag"
+    },
+    {
+     "qty": 8,
+     "unit": "g",
+     "item": "bakpoeder",
+     "group": "Beslag"
+    },
+    {
+     "qty": 32,
+     "unit": "g",
+     "item": "maïzena of aardappelzetmeel",
+     "group": "Beslag"
+    },
+    {
+     "qty": 8,
+     "unit": "g",
+     "item": "zout",
+     "group": "Beslag"
+    },
+    {
+     "qty": 1,
+     "unit": "g",
+     "item": "kurkuma (optioneel, voor de kleur)",
+     "group": "Beslag"
+    },
+    {
+     "qty": 360,
+     "unit": "ml",
+     "item": "water op kamertemperatuur, plus 30–60 ml extra",
+     "group": "Beslag"
+    },
+    {
+     "qty": 200,
+     "unit": "g",
+     "item": "courgette (1 middelgrote), in luciferreepjes",
+     "group": "Groente"
+    },
+    {
+     "qty": 150,
+     "unit": "g",
+     "item": "zoete aardappel (1 kleine), in reepjes of grof geraspt",
+     "group": "Groente"
+    },
+    {
+     "qty": 100,
+     "unit": "g",
+     "item": "winterpeen (1 middelgrote), in reepjes of grof geraspt",
+     "group": "Groente"
+    },
+    {
+     "qty": 75,
+     "unit": "g",
+     "item": "ui (½), in dunne halve ringen",
+     "group": "Groente"
+    },
+    {
+     "qty": 100,
+     "unit": "g",
+     "item": "lente-ui (1 bosje), in stukjes",
+     "group": "Groente"
+    },
+    {
+     "qty": 1,
+     "unit": "",
+     "item": "lange groene peper, in ringetjes (optioneel)",
+     "group": "Groente"
+    },
+    {
+     "qty": 60,
+     "unit": "ml",
+     "item": "zonnebloemolie, om te bakken",
+     "group": "Bakken"
+    },
+    {
+     "qty": 15,
+     "unit": "ml",
+     "item": "sojasaus",
+     "group": "Dipsaus"
+    },
+    {
+     "qty": 15,
+     "unit": "ml",
+     "item": "water",
+     "group": "Dipsaus"
+    },
+    {
+     "qty": 15,
+     "unit": "ml",
+     "item": "rijstazijn of witte azijn",
+     "group": "Dipsaus"
+    },
+    {
+     "qty": 4,
+     "unit": "g",
+     "item": "suiker",
+     "group": "Dipsaus"
+    },
+    {
+     "qty": 5,
+     "unit": "ml",
+     "item": "sesamolie",
+     "group": "Dipsaus"
+    },
+    {
+     "qty": 2,
+     "unit": "g",
+     "item": "sesamzaad",
+     "group": "Dipsaus"
+    },
+    {
+     "unit": "",
+     "item": "gochugaru of chilivlokken (optioneel)",
+     "group": "Dipsaus"
+    }
+   ],
+   "mise": [
+    "Courgette, zoete aardappel en wortel in reepjes",
+    "Ui en lente-ui snijden",
+    "Dipsaus aanroeren in een schaaltje"
+   ],
+   "steps": [
+    "Klop bloem, bakpoeder, maïzena, zout en kurkuma door elkaar in een grote kom.",
+    "Giet het water er langzaam bij en roer tot een dik beslag dat de groente goed bedekt. Te dik? Doe er 30 tot 60 ml water bij.",
+    "Schep alle groente door het beslag tot alles een laagje heeft.",
+    "Roer de ingrediënten voor de dipsaus door elkaar.",
+    "Verhit een flinke scheut olie in een koekenpan met antiaanbaklaag op middelhoog vuur.",
+    "Schep een kwart van het beslag in de pan en strijk het zo dun mogelijk uit, zonder gaten.",
+    "Bak 4 tot 5 minuten op middelhoog vuur tot de bovenkant droog oogt; met een deksel erop wordt de groente zachter.",
+    "Haal het deksel eraf, keer de pannenkoek voorzichtig en bak de andere kant goudbruin en knapperig. Voor extra knapperig: nog 3 tot 4 minuten per kant op laag vuur.",
+    "Bak zo ook de rest. Knip in hapjes met een schaar en eet ze met de dipsaus."
+   ],
+   "tip": "Kinderen kunnen de groente door het beslag scheppen en de pannenkoeken in stukjes knippen. Laat de groene peper weg en maak hun dipsaus zonder chili."
+  },
+  {
+   "slug": "kipkebab-van-de-bakplaat",
+   "title": "Seekh kebab van kip, van de bakplaat",
+   "dek": "Gekruid kipgehakt met koriander, gember en garam masala, in repen op de bakplaat en even onder de grill. Geen spiesen, geen barbecue.",
+   "category": "Hoofdgerecht",
+   "minutes": 30,
+   "servings": 4,
+   "tags": [
+    "Aziatisch",
+    "Kindvriendelijk",
+    "Weinig werk"
+   ],
+   "tint": "persimmon",
+   "glyph": "串",
+   "native": "",
+   "roman": "",
+   "trend": {
+    "source": "Instagram",
+    "text": "Na de feestdagen weer gemaakt: licht en snel."
+   },
+   "signal": {
+    "source": "Ministry of Curry",
+    "text": "Ministry of Curry zette de seekh kebabs van de bakplaat op 1 december op Instagram, als licht gerecht na de feestdagen. De reel haalde bijna 13.000 likes en reacties, met ruim 5.000 reacties. Het recept staat op hun eigen site."
+   },
+   "source": "ministry-of-curry",
+   "trendTerms": [
+    "chicken seekh kebab",
+    "seekh kebab"
+   ],
+   "signals": [
+    {
+     "source": "Instagram",
+     "metric": "likes",
+     "value": 12980,
+     "unit": "likes+reacties",
+     "period": "2026-12-01 t/m 2026-12-26",
+     "geo": "world",
+     "url": "https://www.instagram.com/reel/DgaYE4vxQVY/",
+     "note": "7955 likes en 5025 reacties"
+    }
+   ],
+   "links": [
+    {
+     "label": "Ministry of Curry op Instagram · Sheet pan chicken seekh kebabs",
+     "url": "https://www.instagram.com/reel/DgaYE4vxQVY/"
+    },
+    {
+     "label": "Ministry of Curry · Chicken Seekh Kebabs (Sheet Pan)",
+     "url": "https://ministryofcurry.com/chicken-seekh-kebabs-sheet-pan/"
+    }
+   ],
+   "instagram": "https://www.instagram.com/reel/DgaYE4vxQVY/",
+   "photo": "https://ministryofcurry.com/wp-content/uploads/2025/02/sheet-pan-seekh-kebab-2.jpg",
+   "photoCredit": {
+    "label": "Ministry of Curry",
+    "url": "https://ministryofcurry.com/chicken-seekh-kebabs-sheet-pan/"
+   },
+   "ingredients": [
+    {
+     "qty": 450,
+     "unit": "g",
+     "item": "kipgehakt"
+    },
+    {
+     "qty": 75,
+     "unit": "g",
+     "item": "rode ui (½), heel fijn gesnipperd"
+    },
+    {
+     "qty": 10,
+     "unit": "g",
+     "item": "knoflook, geraspt (2 tenen)"
+    },
+    {
+     "qty": 5,
+     "unit": "g",
+     "item": "verse gember, geraspt"
+    },
+    {
+     "qty": 5,
+     "unit": "g",
+     "item": "groene peper, fijngehakt"
+    },
+    {
+     "qty": 6,
+     "unit": "g",
+     "item": "korianderzaad, grof gestampt"
+    },
+    {
+     "qty": 2,
+     "unit": "g",
+     "item": "garam masala"
+    },
+    {
+     "qty": 1,
+     "unit": "g",
+     "item": "gemalen komijn"
+    },
+    {
+     "qty": 1,
+     "unit": "g",
+     "item": "Kashmiri chilipoeder of milde paprikapoeder"
+    },
+    {
+     "qty": 10,
+     "unit": "g",
+     "item": "verse koriander, fijngehakt"
+    },
+    {
+     "qty": 6,
+     "unit": "g",
+     "item": "zout"
+    },
+    {
+     "qty": 15,
+     "unit": "ml",
+     "item": "olijfolie, om in te vetten en te bestrijken"
+    },
+    {
+     "unit": "",
+     "item": "partjes citroen",
+     "group": "Erbij"
+    },
+    {
+     "unit": "",
+     "item": "yoghurt of muntchutney",
+     "group": "Erbij"
+    },
+    {
+     "unit": "",
+     "item": "rode ui in dunne ringen",
+     "group": "Erbij"
+    }
+   ],
+   "mise": [
+    "Oven op 200 °C; bakplaat met bakpapier, licht ingevet",
+    "Ui snipperen, knoflook en gember raspen",
+    "Koriander hakken, korianderzaad stampen"
+   ],
+   "steps": [
+    "Meng alle ingrediënten behalve de olie in een kom tot het gelijkmatig is.",
+    "Strijk het mengsel op de bakplaat uit tot een vierkant van ongeveer 20 bij 20 cm.",
+    "Snijd het vierkant in vier repen en schuif ze een stukje uit elkaar.",
+    "Druk met de achterkant van een mes om de 1,5 cm een streep in elke reep, strijk de randen glad en bestrijk licht met olie.",
+    "Bak 10 minuten in de oven op 200 °C.",
+    "Giet eventueel vocht af en zet de grill aan. Gril 2 tot 3 minuten tot de kebabs goudbruin zijn met donkere randjes.",
+    "Strooi er koriander over en eet ze met citroen, yoghurt of chutney en rode ui. Lekker met rijst of naan."
+   ],
+   "tip": "Laat de kinderen het gehakt uitstrijken en de streepjes erin drukken. Laat de groene peper weg en neem paprikapoeder in plaats van chilipoeder."
+  },
+  {
+   "slug": "kabeljauwburgers-tartaarsaus",
+   "title": "Kabeljauwburgers met tartaarsaus",
+   "dek": "Stukken kabeljauw in een krokant jasje van panko, met cheddar en een snelle tartaarsaus van augurk en kappertjes op een zacht broodje.",
+   "category": "Hoofdgerecht",
+   "minutes": 45,
+   "servings": 6,
+   "servingsLabel": "burgers",
+   "tags": [
+    "Kindvriendelijk",
+    "Zonder oven"
+   ],
+   "tint": "sky",
+   "glyph": "魚",
+   "native": "",
+   "roman": "",
+   "trend": {
+    "source": "Instagram",
+    "text": "Een Nederlands recept dat deze week veel bekeken wordt."
+   },
+   "signal": {
+    "source": "Kookmutsjes",
+    "text": "Kookmutsjes zette de kabeljauwburgers op 17 december op Instagram. De reel haalde ruim 80.000 likes en reacties, ongeveer 9 keer zoveel als normaal voor het account. Het hele recept, ook voor de zelfgebakken broodjes, staat met grammen op hun site."
+   },
+   "source": "kookmutsjes",
+   "trendTerms": [
+    "fish burger",
+    "cod burger"
+   ],
+   "signals": [
+    {
+     "source": "Instagram",
+     "metric": "likes",
+     "value": 80588,
+     "unit": "likes+reacties",
+     "period": "2026-12-17 t/m 2026-12-26",
+     "geo": "world",
+     "url": "https://www.instagram.com/reel/DhDPPewPYQb/",
+     "note": "9,1× het normale bereik van Kookmutsjes"
+    }
+   ],
+   "links": [
+    {
+     "label": "Kookmutsjes op Instagram · Fish burgers",
+     "url": "https://www.instagram.com/reel/DhDPPewPYQb/"
+    },
+    {
+     "label": "Kookmutsjes · Fish Burgers (Kabeljauwburgers)",
+     "url": "https://kookmutsjes.com/recept/fish-burgers/"
+    }
+   ],
+   "instagram": "https://www.instagram.com/reel/DhDPPewPYQb/",
+   "photo": "https://kookmutsjes.com/wp-content/uploads/2024/12/Visburgers-met-Tartaarsaus-Kookmutsjes-copyright.jpg",
+   "photoCredit": {
+    "label": "Kookmutsjes",
+    "url": "https://kookmutsjes.com/recept/fish-burgers/"
+   },
+   "ingredients": [
+    {
+     "qty": 450,
+     "unit": "g",
+     "item": "kabeljauwfilet, in 6 stukken",
+     "group": "Vis"
+    },
+    {
+     "qty": 3,
+     "unit": "g",
+     "item": "zout",
+     "group": "Vis"
+    },
+    {
+     "qty": 3,
+     "unit": "g",
+     "item": "uienpoeder",
+     "group": "Vis"
+    },
+    {
+     "qty": 2,
+     "unit": "g",
+     "item": "cayennepeper",
+     "group": "Vis"
+    },
+    {
+     "qty": 1.5,
+     "unit": "g",
+     "item": "zwarte peper",
+     "group": "Vis"
+    },
+    {
+     "qty": 10,
+     "unit": "g",
+     "item": "mosterd",
+     "group": "Vis"
+    },
+    {
+     "qty": 50,
+     "unit": "g",
+     "item": "bloem",
+     "group": "Bloemmengsel"
+    },
+    {
+     "qty": 50,
+     "unit": "g",
+     "item": "maïzena",
+     "group": "Bloemmengsel"
+    },
+    {
+     "qty": 3,
+     "unit": "g",
+     "item": "zout",
+     "group": "Bloemmengsel"
+    },
+    {
+     "qty": 3,
+     "unit": "g",
+     "item": "uienpoeder",
+     "group": "Bloemmengsel"
+    },
+    {
+     "qty": 1.5,
+     "unit": "g",
+     "item": "zwarte peper",
+     "group": "Bloemmengsel"
+    },
+    {
+     "qty": 2,
+     "unit": "",
+     "item": "eieren",
+     "group": "Krokant jasje"
+    },
+    {
+     "unit": "",
+     "item": "panko",
+     "group": "Krokant jasje"
+    },
+    {
+     "unit": "",
+     "item": "zonnebloemolie, om te bakken",
+     "group": "Krokant jasje"
+    },
+    {
+     "qty": 175,
+     "unit": "g",
+     "item": "mayonaise",
+     "group": "Tartaarsaus"
+    },
+    {
+     "qty": 50,
+     "unit": "g",
+     "item": "Griekse yoghurt",
+     "group": "Tartaarsaus"
+    },
+    {
+     "qty": 1,
+     "unit": "g",
+     "item": "zwarte peper",
+     "group": "Tartaarsaus"
+    },
+    {
+     "qty": 30,
+     "unit": "g",
+     "item": "augurk (1), fijngehakt",
+     "group": "Tartaarsaus"
+    },
+    {
+     "qty": 10,
+     "unit": "g",
+     "item": "kappertjes, fijngehakt",
+     "group": "Tartaarsaus"
+    },
+    {
+     "qty": 6,
+     "unit": "",
+     "item": "zachte broodjes met sesam (of zelfgebakken, zie Kookmutsjes)",
+     "group": "Erbij"
+    },
+    {
+     "qty": 6,
+     "unit": "",
+     "item": "plakken cheddar",
+     "group": "Erbij"
+    }
+   ],
+   "mise": [
+    "Augurk en kappertjes fijnhakken",
+    "Kabeljauw in 6 stukken snijden",
+    "Drie borden klaarzetten: bloemmengsel, ei, panko"
+   ],
+   "steps": [
+    "Bestrooi de kabeljauw met zout, uienpoeder, cayenne en zwarte peper en wrijf in met de mosterd.",
+    "Meng bloem, maïzena, zout, uienpoeder en peper in een diepe kom of een schone zak. Schud of hussel de vis erdoor tot elk stuk bedekt is.",
+    "Klop de eieren los in een diep bord en strooi panko op een ander bord. Haal elk stuk vis door het ei en daarna door de panko, rondom. Zet 10 minuten in de vriezer, dan blijft het jasje zitten.",
+    "Roer intussen mayonaise, yoghurt, peper, augurk en kappertjes door elkaar.",
+    "Verhit een laag zonnebloemolie in een ruime pan tot 175 °C en bak de vis in porties in een paar minuten goudbruin en gaar. Laat uitlekken op keukenpapier.",
+    "Snijd de broodjes open en beleg met tartaarsaus, een plak cheddar en een stuk vis."
+   ],
+   "tip": "Kinderen kunnen de vis door de zak met bloem schudden en daarna door ei en panko halen. Doe voor hen de cayenne pas op de stukken van de volwassenen; het bakken in hete olie doet een volwassene."
+  },
+  {
+   "slug": "hongaarse-champignonsoep",
+   "title": "Hongaarse champignonsoep",
+   "dek": "Romige soep van kastanjechampignons met paprika, dille en een lepel zure room. In drie kwartier klaar, uit één pan.",
+   "category": "Soep",
+   "minutes": 45,
+   "servings": 4,
+   "tags": [
+    "Kindvriendelijk",
+    "Vegetarisch",
+    "Seizoen"
+   ],
+   "tint": "mustard",
+   "glyph": "茸",
+   "native": "",
+   "roman": "",
+   "trend": {
+    "source": "Instagram",
+    "text": "Veel gedeeld als soep voor koude avonden."
+   },
+   "signal": {
+    "source": "The Modern Proper",
+    "text": "The Modern Proper deelde hun Hongaarse champignonsoep op 15 december op Instagram, 'een van onze vijf lievelingssoepen'. De reel haalde ruim 9.600 likes en reacties. Het recept staat op hun site."
+   },
+   "trendTerms": [
+    "hungarian mushroom soup",
+    "mushroom soup"
+   ],
+   "signals": [
+    {
+     "source": "Instagram",
+     "metric": "likes",
+     "value": 9653,
+     "unit": "likes+reacties",
+     "period": "2026-12-15 t/m 2026-12-26",
+     "geo": "world",
+     "url": "https://www.instagram.com/reel/Dg-qoigztO5/",
+     "note": "9158 likes en 495 reacties"
+    }
+   ],
+   "links": [
+    {
+     "label": "The Modern Proper op Instagram · Hungarian mushroom soup",
+     "url": "https://www.instagram.com/reel/Dg-qoigztO5/"
+    },
+    {
+     "label": "The Modern Proper · Hungarian Mushroom Soup",
+     "url": "https://themodernproper.com/hungarian-mushroom-soup"
+    }
+   ],
+   "instagram": "https://www.instagram.com/reel/Dg-qoigztO5/",
+   "photo": "https://images.themodernproper.com/production/posts/2019/HungarianMushroomSoup_9.jpg?w=300&q=82&auto=format&fit=crop&dm=1764083885&s=e999d1a638fb72665ee804cad73c434b",
+   "photoCredit": {
+    "label": "The Modern Proper",
+    "url": "https://themodernproper.com/hungarian-mushroom-soup"
+   },
+   "ingredients": [
+    {
+     "qty": 55,
+     "unit": "g",
+     "item": "gezouten roomboter"
+    },
+    {
+     "qty": 200,
+     "unit": "g",
+     "item": "ui (1 grote), gesnipperd"
+    },
+    {
+     "qty": 450,
+     "unit": "g",
+     "item": "kastanjechampignons, in plakjes"
+    },
+    {
+     "qty": 480,
+     "unit": "ml",
+     "item": "groente- of kippenbouillon"
+    },
+    {
+     "qty": 120,
+     "unit": "ml",
+     "item": "droge witte wijn (of extra bouillon)"
+    },
+    {
+     "qty": 2,
+     "unit": "g",
+     "item": "gedroogde dille"
+    },
+    {
+     "qty": 2,
+     "unit": "g",
+     "item": "verse tijmblaadjes"
+    },
+    {
+     "qty": 5,
+     "unit": "g",
+     "item": "zoete paprikapoeder"
+    },
+    {
+     "qty": 30,
+     "unit": "ml",
+     "item": "worcestershiresaus"
+    },
+    {
+     "qty": 4,
+     "unit": "g",
+     "item": "zout"
+    },
+    {
+     "qty": 24,
+     "unit": "g",
+     "item": "bloem"
+    },
+    {
+     "qty": 240,
+     "unit": "ml",
+     "item": "volle melk"
+    },
+    {
+     "qty": 60,
+     "unit": "g",
+     "item": "zure room, plus extra om erop te doen"
+    },
+    {
+     "qty": 15,
+     "unit": "ml",
+     "item": "citroensap"
+    },
+    {
+     "qty": 8,
+     "unit": "g",
+     "item": "platte peterselie, fijngehakt"
+    },
+    {
+     "unit": "",
+     "item": "versgemalen zwarte peper"
+    }
+   ],
+   "mise": [
+    "Ui snipperen, champignons in plakjes",
+    "Bloem glad kloppen door de melk",
+    "Peterselie hakken, citroen persen"
+   ],
+   "steps": [
+    "Smelt de boter in een grote pan op middelhoog vuur. Bak ui en champignons in ongeveer 8 minuten zacht, tot de champignons hun vocht hebben losgelaten.",
+    "Doe bouillon, wijn, dille, tijm, paprikapoeder, worcestershiresaus en zout erbij. Breng aan de kook en laat dan ongeveer 10 minuten zachtjes koken, tot een derde is ingekookt.",
+    "Roer de melk met bloem langzaam door de soep en laat nog ongeveer 10 minuten zachtjes koken tot hij gebonden is.",
+    "Haal de pan van het vuur en roer de zure room en het citroensap erdoor.",
+    "Schep in kommen en maak af met een lepel zure room, peterselie en zwarte peper."
+   ],
+   "tip": "Kinderen kunnen de champignons met een botermes in plakjes snijden en de melk met bloem kloppen. Vervang de wijn voor hen door extra bouillon met een scheutje citroensap."
+  },
+  {
+   "slug": "chocolademelk-gebrande-suiker",
+   "title": "Chocolademelk met gebrande suiker en zout",
+   "dek": "Eerst karamel, bijna verbrand, dan melk en twee soorten chocolade erdoor. Een mok die net wat dieper smaakt dan gewone chocolademelk.",
+   "category": "Zoet",
+   "minutes": 15,
+   "servings": 4,
+   "servingsLabel": "kleine mokken",
+   "tags": [
+    "Kindvriendelijk",
+    "Weinig werk",
+    "Seizoen",
+    "Zonder oven"
+   ],
+   "tint": "blush",
+   "glyph": "温",
+   "native": "",
+   "roman": "",
+   "trend": {
+    "source": "Instagram",
+    "text": "Warme chocolademelk wordt nu veel gezocht en gemaakt."
+   },
+   "signal": {
+    "source": "Sohla El-Waylly",
+    "text": "Sohla El-Waylly zette haar chocolademelk met gebrande suiker op 18 december op Instagram, met het hele recept in het onderschrift. De reel haalde bijna 54.000 likes en reacties, ruim 6 keer zoveel als normaal voor haar. Hot chocolate wordt in Nederland nu ook veel gezocht."
+   },
+   "source": "sohla-el-waylly",
+   "trendTerms": [
+    "hot chocolate",
+    "burnt sugar hot chocolate"
+   ],
+   "signals": [
+    {
+     "source": "Instagram",
+     "metric": "likes",
+     "value": 53754,
+     "unit": "likes+reacties",
+     "period": "2026-12-18 t/m 2026-12-26",
+     "geo": "world",
+     "url": "https://www.instagram.com/reel/DhFtByus3mc/",
+     "note": "6,3× het normale bereik van Sohla El-Waylly"
+    }
+   ],
+   "links": [
+    {
+     "label": "Sohla El-Waylly op Instagram · Salty Burnt Sugar Hot Chocolate",
+     "url": "https://www.instagram.com/reel/DhFtByus3mc/"
+    }
+   ],
+   "instagram": "https://www.instagram.com/reel/DhFtByus3mc/",
+   "photoCredit": {
+    "label": "Sohla El-Waylly",
+    "url": "https://www.instagram.com/reel/DhFtByus3mc/"
+   },
+   "ingredients": [
+    {
+     "qty": 25,
+     "unit": "g",
+     "item": "kristalsuiker"
+    },
+    {
+     "qty": 45,
+     "unit": "ml",
+     "item": "slagroom"
+    },
+    {
+     "qty": 480,
+     "unit": "ml",
+     "item": "volle melk"
+    },
+    {
+     "qty": 1.5,
+     "unit": "g",
+     "item": "fijn zout"
+    },
+    {
+     "qty": 50,
+     "unit": "g",
+     "item": "pure chocolade, fijngehakt"
+    },
+    {
+     "qty": 50,
+     "unit": "g",
+     "item": "melkchocolade, fijngehakt"
+    },
+    {
+     "qty": 1,
+     "unit": "g",
+     "item": "vanillepasta"
+    }
+   ],
+   "mise": [
+    "Beide chocolades fijnhakken",
+    "Slagroom, melk en zout afmeten naast het fornuis"
+   ],
+   "steps": [
+    "Strooi de suiker in een middelgrote steelpan en zet op middelhoog vuur. Laat smelten en walsen tot de karamel donker is en net begint te roken.",
+    "Giet direct de slagroom erbij. Pas op, het spat en stoomt.",
+    "Doe melk en zout erbij en breng flink aan de kook, tot het borrelt.",
+    "Doe de chocolade en de vanille erbij en zet meteen het vuur uit.",
+    "Klop tot alle chocolade gesmolten is en schenk in mokken."
+   ],
+   "tip": "De hete karamel is voor een volwassene. Kinderen kunnen de chocolade afwegen, het zout erbij doen en het geheel gladkloppen als de pan van het vuur is. Wil je hem minder bitter, laat de karamel dan goudbruin in plaats van donker."
+  }
+ ],
+ "ferment": {
+  "number": 10,
+  "slug": "mak-kimchi-winter",
+  "title": "Mak-kimchi van Chinese kool",
+  "glyph": "酵",
+  "native": "막김치",
+  "roman": "mak-gimchi, ‘snelle kimchi’",
+  "lede": "Kimchi in stukken in plaats van hele kroppen: een half uur werk en twee uur wachten. Na drie dagen eet je hem al naast de groentepannenkoekjes, of je bakt hem er later doorheen.",
+  "teaser": "Een half uur werk, na drie dagen klaar.",
+  "yield": "ca. 1,25 kg groente + water (1 pot van 1,5 liter)",
+  "facts": [
+   {
+    "label": "Pot",
+    "value": "1,5 liter, glas"
+   },
+   {
+    "label": "Werk",
+    "value": "30 min + 2 uur zouten"
+   },
+   {
+    "label": "Aanrecht",
+    "value": "1–2 dagen, 18–22 °C"
+   },
+   {
+    "label": "Klaar",
+    "value": "na 3 dagen"
+   },
+   {
+    "label": "Bewaren",
+    "value": "koelkast, binnen 1 maand op"
+   },
+   {
+    "label": "Niveau",
+    "value": "Beginner"
+   }
+  ],
+  "usedIn": "koreaanse-groentepannenkoekjes",
+  "science": [
+   "Zout trekt vocht uit de kool en houdt rotbacteriën tegen. Melkzuurbacteriën, die al op de kool zitten, kunnen daar wel tegen: ze eten de suikers en maken er melkzuur en koolzuurgas van. Dat zijn de bubbels.",
+   "Hoe zuurder, hoe veiliger: onder een pH van ongeveer 4,6 kan bijna niets anders meer groeien. In de koelkast gaat het langzaam door, dus de smaak schuift elke week op, van fris en pittig naar diep en zuur. Oudere kimchi is ideaal om door het beslag van jeon te bakken."
+  ],
+  "timeline": [
+   {
+    "when": "Dag 0",
+    "title": "Zouten en inmaken",
+    "text": "Kool 2 uur in het zout, afspoelen, de pot in."
+   },
+   {
+    "when": "Dag 1–2",
+    "title": "Op het aanrecht",
+    "text": "18–22 °C. Eerste bubbels, het ruikt zurig."
+   },
+   {
+    "when": "Dag 3",
+    "title": "Koelkast in",
+    "text": "Fris, knapperig en pittig. Nu al lekker.",
+    "now": true
+   },
+   {
+    "when": "Week 2",
+    "title": "Rond en zuur",
+    "text": "Dieper van smaak, de kool wordt zachter."
+   },
+   {
+    "when": "Week 3–4",
+    "title": "Kookkimchi",
+    "text": "Zuur genoeg om mee te bakken, bijvoorbeeld in jeon. Binnen een maand op."
+   }
+  ],
+  "saltMode": "afspoelen",
+  "ingredients": [
+   {
+    "qty": 1000,
+    "unit": "g",
+    "item": "Chinese kool (een krop weegt ongeveer 1 kg)",
+    "base": true,
+    "key": "kool"
+   },
+   {
+    "qty": 40,
+    "unit": "g",
+    "item": "zeezout zonder jodium of antiklontermiddel, gewogen",
+    "salt": true,
+    "key": "zout"
+   },
+   {
+    "qty": 15,
+    "unit": "g",
+    "item": "rijstebloem"
+   },
+   {
+    "qty": 150,
+    "unit": "ml",
+    "item": "water",
+    "base": true,
+    "key": "water"
+   },
+   {
+    "qty": 25,
+    "unit": "g",
+    "item": "gochugaru (Koreaans chilipoeder)"
+   },
+   {
+    "qty": 30,
+    "unit": "ml",
+    "item": "vissaus (of sojasaus)"
+   },
+   {
+    "qty": 10,
+    "unit": "g",
+    "item": "suiker"
+   },
+   {
+    "qty": 20,
+    "unit": "g",
+    "item": "knoflook, geraspt (5 g per teen)"
+   },
+   {
+    "qty": 10,
+    "unit": "g",
+    "item": "verse gember, geraspt"
+   },
+   {
+    "qty": 100,
+    "unit": "g",
+    "item": "daikon of winterpeen, in reepjes",
+    "base": true
+   },
+   {
+    "qty": 4,
+    "unit": "",
+    "item": "lente-uien, in stukken van 3 cm"
+   }
+  ],
+  "steps": [
+   "Was een glazen pot van 1,5 liter, het deksel en een klein schoteltje of gewicht in heet sop en spoel na met heel heet water.",
+   "Snijd de kool in de lengte in vieren, haal de harde kern eruit en snijd in stukken van 4 cm. Was en laat uitlekken.",
+   "Hussel de kool met {zout} zout in een grote kom. Laat 2 uur staan en schep elk half uur om. Hij is klaar als een stuk buigt zonder te knappen.",
+   "Kook intussen rijstebloem en water al roerend 2 minuten tot een dunne pap. Laat afkoelen en roer gochugaru, vissaus, suiker, knoflook en gember erdoor.",
+   "Spoel de kool 3 keer in koud water en laat 20 minuten uitlekken. Meng met daikon, lente-ui en de pasta. Gebruik handschoenen.",
+   "Druk alles stevig in de pot tot het vocht erboven staat en leg het schoteltje of gewicht erop. Laat 5 cm ruimte tot de rand en draai het deksel er losjes op.",
+   "Laat 1 tot 2 dagen op het aanrecht staan, bij 18–22 °C. Draai het deksel elke dag even open om gas te laten ontsnappen en druk de kool aan met een schone lepel. Staat het vocht niet boven de kool, giet er dan pekel bij: 20 g zout per liter gekookt en afgekoeld water.",
+   "Zie je bubbels en ruikt het zurig, dan gaat de pot de koelkast in. Wil je zeker zijn: met een pH-strip moet het 4,6 of lager zijn. Eet de kimchi binnen een maand op."
+  ],
+  "ok": "Bubbels, gesis bij het openen, een frisse zure geur en troebel vocht. Een vlak wit, grijs of roze vliesje op het vocht (kahmgist) is onschuldig: schep het eraf en druk de kool weer onder.",
+  "bad": "Pluizige schimmel (groen, blauw, zwart, bruin of wit pluis), een slijmerige laag of een rotte geur in plaats van een zure: dan alles weggooien, niet wegscheppen, ook als het maar een plekje is. Bij twijfel weggooien.",
+  "kids": "Laat ze met handschoenen het zout door de kool hussellen en de kool in de pot drukken. Maak hun portie zonder gochugaru, met 2 g paprikapoeder voor de kleur.",
+  "sources": [
+   {
+    "label": "Oregon State University · Kimchi basics",
+    "url": "https://extension.oregonstate.edu/catalog/sp50-1007-kimchi-basics"
+   },
+   {
+    "label": "UC Davis · Troubleshooting fermented vegetables",
+    "url": "https://ucfoodsafety.ucdavis.edu/sites/g/files/dgvnsk7366/files/media/documents/Troubleshooting%20fermented%20fruits%20and%20vegetables%20FINAL.pdf"
+   },
+   {
+    "label": "NCHFP · Containers, covers and weights",
+    "url": "https://nchfp.uga.edu/how/ferment/general-information-on-fermenting/suitable-containers-covers-and-weights-for-fermenting-food/"
+   }
+  ]
+ }
+}
