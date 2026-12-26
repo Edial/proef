@@ -121,6 +121,13 @@
    "country": "AU",
    "affiliation": "blog"
   },
+  "ministry-of-curry": {
+   "name": "Ministry of Curry",
+   "site": "https://ministryofcurry.com",
+   "instagram": "ministry_of_curry",
+   "country": "US",
+   "affiliation": "blog"
+  },
   "noble-pig": {
    "name": "Noble Pig",
    "person": "Cathy Pollak",
@@ -170,12 +177,25 @@
    "country": "AU",
    "affiliation": "blog"
   },
+  "sohla-el-waylly": {
+   "name": "Sohla El-Waylly",
+   "site": "https://sohla.substack.com",
+   "instagram": "sohlae",
+   "country": "US",
+   "affiliation": "Bon Appétit (oud)"
+  },
   "the-foodie-takes-flight": {
    "name": "The Foodie Takes Flight",
    "site": "https://thefoodietakesflight.com",
    "instagram": "thefoodietakesflight",
    "country": "MY",
    "affiliation": "blog"
+  },
+  "the-modern-proper": {
+   "name": "The Modern Proper",
+   "site": "https://themodernproper.com",
+   "instagram": "themodernproper",
+   "country": "US"
   },
   "the-woks-of-life": {
    "name": "The Woks of Life",
@@ -196,6 +216,11 @@
   }
  },
  "recipes": {
+  "kabeljauwburgers-tartaarsaus": "kookmutsjes",
+  "hongaarse-champignonsoep": "the-modern-proper",
+  "kipkebab-van-de-bakplaat": "ministry-of-curry",
+  "koreaanse-groentepannenkoekjes": "the-foodie-takes-flight",
+  "chocolademelk-gebrande-suiker": "sohla-el-waylly",
   "chipotle-broodjes-kip": "kookmutsjes",
   "schnitzel-van-de-bakplaat": "carolina-gelen",
   "pho-van-kalkoenresten": "oh-snap-lets-eat",
