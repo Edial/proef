@@ -1,5 +1,9 @@
 {
  "intro": "December starts with warm bowls and an oven dish full of kimchi mac and cheese. There's a noodle soup for weeknights, potato pockets to fold together and a log of cookie dough that kids get to decorate.",
+ "mail": {
+  "subject": "🍜 15-minute noodle soup and kimchi mac and cheese 🔥",
+  "preview": "Plus potato pockets with beef, smoky aubergine ragù and Christmas swirl cookies."
+ },
  "recipes": {
   "aardappelpakketjes-gehakt": {
    "title": "Potato pockets with beef",
