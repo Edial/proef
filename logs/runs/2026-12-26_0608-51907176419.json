@@ -1,0 +1,22 @@
+{
+ "workflow": "Trends en foto's meten",
+ "uitkomst": "success",
+ "aanleiding": "push",
+ "start": "2026-12-26T06:08:32+00:00",
+ "eind": "2026-12-26T06:23:19+00:00",
+ "duur_s": 887,
+ "gepland": null,
+ "te_laat_min": null,
+ "run": "https://github.com/Edial/proef/actions/runs/51907176419",
+ "run_id": 51907176419,
+ "details": {
+  "editie": "Nº 10 (2026-52)",
+  "in_trek": "5 van 5",
+  "google": 1,
+  "instagram": 5,
+  "labels": "Stabiel+IG, Dalend+IG, Stabiel+IG, –+IG, Seizoen+IG",
+  "trendregel": "ok",
+  "live": true,
+  "concept_gepusht": "2026-12-26T06:08:28Z"
+ }
+}
