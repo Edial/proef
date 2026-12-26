@@ -1,0 +1,16 @@
+{
+ "workflow": "Nieuwsbrief",
+ "uitkomst": "success",
+ "aanleiding": "workflow_run",
+ "start": "2026-12-26T06:23:20+00:00",
+ "eind": "2026-12-26T06:24:30+00:00",
+ "duur_s": 70,
+ "gepland": null,
+ "te_laat_min": null,
+ "run": "https://github.com/Edial/proef/actions/runs/51908753736",
+ "run_id": 51908753736,
+ "details": {
+  "onderwerp": "🥢 Koreaanse groentepannenkoekjes en chocolademelk ☕",
+  "nieuwsbrief": "verstuurd naar de lijst"
+ }
+}
