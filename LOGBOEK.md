@@ -4,10 +4,11 @@ Alles wat automatisch draait, per week, nieuwste eerst. Wordt na elke run bijgew
 
 ## Week 52 · zaterdag 26 december 2026
 
-**Samenvatting:** 5 van 5 geplande runs te laat (max 7 u 38)
+**Samenvatting:** 6 van 6 geplande runs te laat (max 7 u 38)
 
 | Wanneer | Wat | Te laat | Duur | Uitkomst | Details |
 |---|---|---|---|---|---|
+| za 26-12 03:01 | [Bronnen ophalen](https://github.com/Edial/proef/actions/runs/51881055101) | 4 u 01 | 1 u 03 | ✓ gelukt | Instagram-accounts: 173/185 · nieuwe berichten: 461 · bronnen: 238 · stijgers: 60 · met Google-label: 38 |
 | vr 25-12 12:41 | [Instagram dagelijks](https://github.com/Edial/proef/actions/runs/51779475126) | 7 u 12 | 1 u 01 | ✓ gelukt | Instagram-accounts: 184/185 · nieuwe berichten: 129 · trending op Instagram: 201 · waarvan groeit: 10 · top: Kookmutsjes: • KAAS-PESTOBROODJES UIT DE PAN •; Kookmutsjes: • CHIPOTLE BROODJES MET KIP •; Jamie Oliver: Turn the sound right UP 🔊😂 |
 | do 24-12 12:47 | [Instagram dagelijks](https://github.com/Edial/proef/actions/runs/51578571635) | 7 u 18 | 52 min | ✓ gelukt | Instagram-accounts: 155/185 · nieuwe berichten: 96 · trending op Instagram: 202 · waarvan groeit: 12 · top: Kookmutsjes: • KAAS-PESTOBROODJES UIT DE PAN •; Kookmutsjes: • CHIPOTLE BROODJES MET KIP •; Jamie Oliver: Turn the sound right UP 🔊😂 |
 | wo 23-12 12:42 | [Instagram dagelijks](https://github.com/Edial/proef/actions/runs/51323594268) | 7 u 12 | 56 min | ✓ gelukt | Instagram-accounts: 169/185 · nieuwe berichten: 170 · trending op Instagram: 198 · waarvan groeit: 12 · top: Kookmutsjes: • KAAS-PESTOBROODJES UIT DE PAN •; Kookmutsjes: • CHIPOTLE BROODJES MET KIP •; Jamie Oliver: Turn the sound right UP 🔊😂 |
