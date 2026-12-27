@@ -4,10 +4,11 @@ Alles wat automatisch draait, per week, nieuwste eerst. Wordt na elke run bijgew
 
 ## Week 52 · zaterdag 26 december 2026
 
-**Samenvatting:** Nº 10 (2026-52): live om 07:23, in trek 5 van 5 (Instagram 5) · nieuwsbrief: verstuurd naar de lijst (za 07:24) · 7 van 7 geplande runs te laat (max 7 u 38)
+**Samenvatting:** Nº 10 (2026-52): live om 07:23, in trek 5 van 5 (Instagram 5) · nieuwsbrief: verstuurd naar de lijst (za 07:24) · 8 van 8 geplande runs te laat (max 7 u 38)
 
 | Wanneer | Wat | Te laat | Duur | Uitkomst | Details |
 |---|---|---|---|---|---|
+| zo 27-12 12:19 | [Instagram dagelijks](https://github.com/Edial/proef/actions/runs/52100688870) | 6 u 50 | 59 min | ✓ gelukt | Instagram-accounts: 178/185 · nieuwe berichten: 62 · trending op Instagram: 203 · waarvan groeit: 13 · top: Kookmutsjes: • KAAS-PESTOBROODJES UIT DE PAN •; Kookmutsjes: • CHIPOTLE BROODJES MET KIP •; The Banana Diaries: 4 Ingredient EXTRA Creamy French Hot Cho |
 | za 26-12 12:10 | [Instagram dagelijks](https://github.com/Edial/proef/actions/runs/51939289923) | 6 u 41 | 50 min | ✓ gelukt | Instagram-accounts: 148/185 · nieuwe berichten: 17 · trending op Instagram: 204 · waarvan groeit: 16 · top: Kookmutsjes: • KAAS-PESTOBROODJES UIT DE PAN •; Kookmutsjes: • CHIPOTLE BROODJES MET KIP •; The Banana Diaries: 4 Ingredient EXTRA Creamy French Hot Cho |
 | za 26-12 07:23 | [Nieuwsbrief](https://github.com/Edial/proef/actions/runs/51908753736) |  | 1 min | ✓ gelukt | nieuwsbrief: verstuurd naar de lijst · onderwerp: 🥢 Koreaanse groentepannenkoekjes en chocolademelk ☕ |
 | za 26-12 07:08 | [Trends en foto's meten](https://github.com/Edial/proef/actions/runs/51907176419) |  | 14 min | ✓ gelukt | Nº 10 (2026-52) · in trek: 5 van 5 · Google: 1 · Instagram: 5 · labels: Stabiel+IG, Dalend+IG, Stabiel+IG, –+IG, Seizoen+IG · trendregel: ok · live: ja · concept binnen: 07:08 |
