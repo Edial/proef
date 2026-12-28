@@ -2,6 +2,14 @@
 
 Alles wat automatisch draait, per week, nieuwste eerst. Wordt na elke run bijgewerkt door de Action *Logboek* (`scripts/runlog.py`); de losse runs staan in `logs/runs/`. Tijden in Nederlandse tijd. *Te laat* = hoeveel later dan gepland GitHub de run startte. De controle staat er alleen in als hij faalde.
 
+## Week 53 · zaterdag 2 januari 2026
+
+**Samenvatting:** 1 van 1 geplande runs te laat (max 9 u 02)
+
+| Wanneer | Wat | Te laat | Duur | Uitkomst | Details |
+|---|---|---|---|---|---|
+| ma 28-12 14:31 | [Instagram dagelijks](https://github.com/Edial/proef/actions/runs/52305498952) | 9 u 02 | 1 u 00 | ✓ gelukt | Instagram-accounts: 181/185 · nieuwe berichten: 93 · trending op Instagram: 204 · waarvan groeit: 15 · top: Kookmutsjes: • KAAS-PESTOBROODJES UIT DE PAN •; Kookmutsjes: • CHIPOTLE BROODJES MET KIP •; The Banana Diaries: 4 Ingredient EXTRA Creamy French Hot Cho |
+
 ## Week 52 · zaterdag 26 december 2026
 
 **Samenvatting:** Nº 10 (2026-52): live om 07:23, in trek 5 van 5 (Instagram 5) · nieuwsbrief: verstuurd naar de lijst (za 07:24) · 8 van 8 geplande runs te laat (max 7 u 38)
