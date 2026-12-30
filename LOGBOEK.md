@@ -4,10 +4,11 @@ Alles wat automatisch draait, per week, nieuwste eerst. Wordt na elke run bijgew
 
 ## Week 53 · zaterdag 2 januari 2026
 
-**Samenvatting:** 2 van 2 geplande runs te laat (max 9 u 02)
+**Samenvatting:** 3 van 3 geplande runs te laat (max 9 u 02)
 
 | Wanneer | Wat | Te laat | Duur | Uitkomst | Details |
 |---|---|---|---|---|---|
+| wo 30-12 13:04 | [Instagram dagelijks](https://github.com/Edial/proef/actions/runs/52746212062) | 7 u 35 | 48 min | ✓ gelukt | Instagram-accounts: 143/185 · nieuwe berichten: 78 · trending op Instagram: 197 · waarvan groeit: 17 · top: Kookmutsjes: • CHIPOTLE BROODJES MET KIP •; Kookmutsjes: • KAAS-PESTOBROODJES UIT DE PAN •; The Banana Diaries: 4 Ingredient EXTRA Creamy French Hot Cho |
 | di 29-12 13:54 | [Instagram dagelijks](https://github.com/Edial/proef/actions/runs/52524904416) | 8 u 24 | 1 u 02 | ✓ gelukt | Instagram-accounts: 184/185 · nieuwe berichten: 90 · trending op Instagram: 201 · waarvan groeit: 15 · top: Kookmutsjes: • CHIPOTLE BROODJES MET KIP •; Kookmutsjes: • KAAS-PESTOBROODJES UIT DE PAN •; The Banana Diaries: 4 Ingredient EXTRA Creamy French Hot Cho |
 | ma 28-12 14:31 | [Instagram dagelijks](https://github.com/Edial/proef/actions/runs/52305498952) | 9 u 02 | 1 u 00 | ✓ gelukt | Instagram-accounts: 181/185 · nieuwe berichten: 93 · trending op Instagram: 204 · waarvan groeit: 15 · top: Kookmutsjes: • KAAS-PESTOBROODJES UIT DE PAN •; Kookmutsjes: • CHIPOTLE BROODJES MET KIP •; The Banana Diaries: 4 Ingredient EXTRA Creamy French Hot Cho |
 
