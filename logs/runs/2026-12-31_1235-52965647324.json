@@ -1,0 +1,19 @@
+{
+ "workflow": "Instagram dagelijks",
+ "uitkomst": "success",
+ "aanleiding": "schedule",
+ "start": "2026-12-31T12:35:26+00:00",
+ "eind": "2026-12-31T13:37:18+00:00",
+ "duur_s": 3712,
+ "gepland": "2026-12-31T04:30:00+00:00",
+ "te_laat_min": 485,
+ "run": "https://github.com/Edial/proef/actions/runs/52965647324",
+ "run_id": 52965647324,
+ "details": {
+  "instagram_accounts": "184/185",
+  "berichten_nieuw": 136,
+  "trending": 201,
+  "groeit": 13,
+  "top": "Kookmutsjes: • KAAS-PESTOBROODJES UIT DE PAN •; Kookmutsjes: • CHIPOTLE BROODJES MET KIP •; The Banana Diaries: 4 Ingredient EXTRA Creamy French Hot Cho"
+ }
+}
