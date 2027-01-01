@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-31",
- "hits": 201,
- "makers": 70,
+ "generated": "2027-01-01",
+ "hits": 199,
+ "makers": 68,
  "themes": [
   {
    "label": "saus en dip",
-   "makers": 20,
-   "posts": 28,
-   "likes": 725758,
+   "makers": 17,
+   "posts": 26,
+   "likes": 681422,
    "names": [
     "Kookmutsjes",
     "The Woks of Life",
@@ -15,32 +15,10 @@
    ]
   },
   {
-   "label": "kaas",
-   "makers": 16,
-   "posts": 26,
-   "likes": 778109,
-   "names": [
-    "Kookmutsjes",
-    "The Banana Diaries",
-    "Pies and Tacos"
-   ]
-  },
-  {
-   "label": "chocolade",
-   "makers": 15,
-   "posts": 18,
-   "likes": 422037,
-   "names": [
-    "The Banana Diaries",
-    "Sohla El-Waylly",
-    "Fitwaffle"
-   ]
-  },
-  {
    "label": "cake",
-   "makers": 15,
-   "posts": 21,
-   "likes": 332407,
+   "makers": 16,
+   "posts": 22,
+   "likes": 336808,
    "names": [
     "Pies and Tacos",
     "Jeanelleats",
@@ -48,21 +26,21 @@
    ]
   },
   {
-   "label": "chili en pittig",
+   "label": "chocolade",
    "makers": 15,
-   "posts": 20,
-   "likes": 177093,
+   "posts": 19,
+   "likes": 382414,
    "names": [
-    "Bon Appétit",
-    "Feedfeed",
-    "The Scran Line"
+    "The Banana Diaries",
+    "Sohla El-Waylly",
+    "Teak & Thyme"
    ]
   },
   {
    "label": "wraps en broodjes",
    "makers": 14,
-   "posts": 27,
-   "likes": 1094584,
+   "posts": 26,
+   "likes": 1097473,
    "names": [
     "Kookmutsjes",
     "Feedfeed",
@@ -70,21 +48,43 @@
    ]
   },
   {
-   "label": "koekjes",
+   "label": "kaas",
+   "makers": 14,
+   "posts": 24,
+   "likes": 778064,
+   "names": [
+    "Kookmutsjes",
+    "The Banana Diaries",
+    "Pies and Tacos"
+   ]
+  },
+  {
+   "label": "chili en pittig",
    "makers": 13,
-   "posts": 22,
-   "likes": 258898,
+   "posts": 17,
+   "likes": 172726,
+   "names": [
+    "Bon Appétit",
+    "Feedfeed",
+    "The Scran Line"
+   ]
+  },
+  {
+   "label": "koekjes",
+   "makers": 12,
+   "posts": 21,
+   "likes": 219391,
    "names": [
     "Butternut Bakery",
-    "Fitwaffle",
-    "Teak & Thyme"
+    "Teak & Thyme",
+    "Bigger Bolder Baking"
    ]
   },
   {
    "label": "kip",
-   "makers": 12,
-   "posts": 16,
-   "likes": 1293237,
+   "makers": 10,
+   "posts": 14,
+   "likes": 1292718,
    "names": [
     "Kookmutsjes",
     "The Woks of Life",
@@ -93,20 +93,20 @@
   },
   {
    "label": "soep",
-   "makers": 11,
-   "posts": 12,
-   "likes": 231765,
+   "makers": 9,
+   "posts": 10,
+   "likes": 201563,
    "names": [
     "The Woks of Life",
-    "Mob",
-    "Food52"
+    "Food52",
+    "The Modern Proper"
    ]
   },
   {
    "label": "zalm en vis",
-   "makers": 10,
-   "posts": 14,
-   "likes": 168933,
+   "makers": 9,
+   "posts": 12,
+   "likes": 166834,
    "names": [
     "Kookmutsjes",
     "America's Test Kitchen",
@@ -114,25 +114,25 @@
    ]
   },
   {
-   "label": "rundvlees",
-   "makers": 9,
-   "posts": 10,
-   "likes": 146673,
-   "names": [
-    "Kookmutsjes",
-    "The Defined Dish",
-    "The Woks of Life"
-   ]
-  },
-  {
    "label": "ontbijt",
    "makers": 9,
    "posts": 12,
-   "likes": 113480,
+   "likes": 114448,
    "names": [
     "Kalejunkie",
     "Bon Appétit",
     "Food & Wine"
+   ]
+  },
+  {
+   "label": "rijst",
+   "makers": 9,
+   "posts": 9,
+   "likes": 31710,
+   "names": [
+    "Eric Kim",
+    "America's Test Kitchen",
+    "J. Kenji López-Alt"
    ]
   }
  ]
