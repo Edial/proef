@@ -48,6 +48,12 @@
    "site": "https://www.dinneratthezoo.com",
    "country": "US"
   },
+  "feedfeed": {
+   "name": "Feedfeed",
+   "site": "https://thefeedfeed.com",
+   "instagram": "thefeedfeed",
+   "country": "US"
+  },
   "foxes-love-lemons": {
    "name": "Foxes Love Lemons",
    "site": "https://foxeslovelemons.com",
@@ -142,6 +148,12 @@
    "country": "US",
    "affiliation": "blog"
   },
+  "okonomi-kitchen": {
+   "name": "Okonomi Kitchen",
+   "site": "https://okonomikitchen.com",
+   "instagram": "okonomikitchen",
+   "country": "CA"
+  },
   "omnivore-s-cookbook": {
    "name": "Omnivore's Cookbook",
    "person": "Maggie Zhu",
@@ -216,6 +228,11 @@
   }
  },
  "recipes": {
+  "krokante-caesarbroodjes-kip": "kookmutsjes",
+  "olijventoast-burrata": "feedfeed",
+  "dadels-geitenkaas-spek-honing": "the-modern-proper",
+  "kipsalade-cranberry-limoen": "kalejunkie",
+  "japanse-aardbeien-scoopcake": "okonomi-kitchen",
   "kabeljauwburgers-tartaarsaus": "kookmutsjes",
   "hongaarse-champignonsoep": "the-modern-proper",
   "kipkebab-van-de-bakplaat": "ministry-of-curry",
