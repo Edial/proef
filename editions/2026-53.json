@@ -1,0 +1,960 @@
+{
+  "id": "2026-53",
+  "number": 11,
+  "year": 2026,
+  "week": 53,
+  "date": "2027-01-02",
+  "intro": "Na de feestdagen kookt Instagram klein en makkelijk: een toast die in tien minuten klaar is, een kipsalade voor de hele week en hapjes voor de laatste visite. Als zoet de Japanse aardbeientaart die je niet hoeft te versieren, en in de kelderkast een potje shio koji dat twee weken zijn werk doet.",
+  "cover": {
+    "color": "kaki"
+  },
+  "mail": {
+    "subject": "🍓 Japanse aardbeientaart uit de schaal en krokante kipbroodjes",
+    "preview": "Plus een olijventoast met burrata, kipsalade met cranberry en warme dadels met geitenkaas. En: zelf shio koji maken."
+  },
+  "watch": [
+    {
+      "term": "spice bag",
+      "source": "Instagram",
+      "url": "https://www.instagram.com/p/DgtI0TAlrBv/",
+      "note": "Bon Appétit over de Ierse spice bag, 12,9× het normale bereik; alleen een artikel, geen recept met hoeveelheden"
+    },
+    {
+      "term": "seattle pigs in a blanket",
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DgySNwiBodD/",
+      "note": "The Defined Dish, 6,5× normaal; site weigert ons en het onderschrift heeft geen hoeveelheden"
+    },
+    {
+      "term": "italian hot chocolate",
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DhDWkVXAQ2-/",
+      "note": "Bigger Bolder Baking, 186× normaal; vorige week stond er al chocolademelk in"
+    },
+    {
+      "term": "chocolate cinnamon rolls",
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DhGPq46xHJi/",
+      "note": "The Banana Diaries, 5,2× normaal; site weigert ons"
+    },
+    {
+      "term": "prime rib",
+      "source": "Vicky Pham",
+      "url": "https://vickypham.com/blog/lemongrass-prime-rib-roast/",
+      "note": "Lemongrass prime rib, stijger met google=Seizoen; recept mist de bereiding van de jus"
+    }
+  ],
+  "recipes": [
+    {
+      "slug": "krokante-caesarbroodjes-kip",
+      "title": "Krokante broodjes met romige kip en Parmezaan",
+      "dek": "Zelfgebakken broodjes met een korst van panko en Parmezaan uit de pan, gevuld met kip in een saus van mayonaise, mosterd en Parmezaan: een caesar om vast te houden.",
+      "category": "Lunch",
+      "minutes": 75,
+      "servings": 10,
+      "servingsLabel": "broodjes",
+      "tags": [
+        "Kindvriendelijk",
+        "Zonder oven"
+      ],
+      "tint": "mustard",
+      "glyph": "挟",
+      "native": "",
+      "roman": "",
+      "trend": {
+        "source": "Instagram",
+        "text": "Een Nederlands recept dat na de kerst veel bekeken wordt."
+      },
+      "signal": {
+        "source": "Kookmutsjes",
+        "text": "Kookmutsjes zette de crispy sandwiches met chicken caesar op 29 december op Instagram. De reel haalde ruim 51.000 likes en reacties, ongeveer 5 keer zoveel als normaal voor het account. De broodjes en de kipvulling staan als twee recepten met grammen op hun site."
+      },
+      "source": "kookmutsjes",
+      "trendTerms": [
+        "chicken caesar sandwich",
+        "crispy chicken sandwich"
+      ],
+      "signals": [
+        {
+          "source": "Instagram",
+          "metric": "likes",
+          "value": 51031,
+          "unit": "likes+reacties",
+          "period": "2026-12-29 t/m 2027-01-02",
+          "geo": "world",
+          "url": "https://www.instagram.com/reel/DhiI1fqPYk-/",
+          "note": "5,4× het normale bereik van Kookmutsjes"
+        }
+      ],
+      "links": [
+        {
+          "label": "Kookmutsjes op Instagram · Crispy sandwiches with chicken caesar",
+          "url": "https://www.instagram.com/reel/DhiI1fqPYk-/"
+        },
+        {
+          "label": "Kookmutsjes · Krokante broodjes",
+          "url": "https://kookmutsjes.com/recept/krokante-broodjes/"
+        },
+        {
+          "label": "Kookmutsjes · Kip in romige Parmezaan-mosterdsaus",
+          "url": "https://kookmutsjes.com/recept/kip-in-romige-parmezaan-mosterdsaus/"
+        }
+      ],
+      "instagram": "https://www.instagram.com/reel/DhiI1fqPYk-/",
+      "photo": "https://kookmutsjes.com/wp-content/uploads/2026/12/krokante-broodjes-parmezaanse-kaas.jpg",
+      "photoCredit": {
+        "label": "Kookmutsjes",
+        "url": "https://kookmutsjes.com/recept/krokante-broodjes/"
+      },
+      "ingredients": [
+        {
+          "qty": 190,
+          "unit": "ml",
+          "item": "melk, lauwwarm",
+          "group": "Deeg"
+        },
+        {
+          "qty": 7,
+          "unit": "g",
+          "item": "instantgist",
+          "group": "Deeg"
+        },
+        {
+          "qty": 12,
+          "unit": "g",
+          "item": "honing",
+          "group": "Deeg"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "ei, losgeklopt",
+          "group": "Deeg"
+        },
+        {
+          "qty": 25,
+          "unit": "g",
+          "item": "ongezouten roomboter, zacht",
+          "group": "Deeg"
+        },
+        {
+          "qty": 400,
+          "unit": "g",
+          "item": "patentbloem",
+          "group": "Deeg"
+        },
+        {
+          "qty": 8,
+          "unit": "g",
+          "item": "zout",
+          "group": "Deeg"
+        },
+        {
+          "qty": 75,
+          "unit": "g",
+          "item": "panko",
+          "group": "Korst"
+        },
+        {
+          "qty": 35,
+          "unit": "g",
+          "item": "Parmezaanse kaas, geraspt",
+          "group": "Korst"
+        },
+        {
+          "qty": 0.5,
+          "unit": "g",
+          "item": "gedroogde peterselie",
+          "group": "Korst"
+        },
+        {
+          "qty": 1.5,
+          "unit": "g",
+          "item": "knoflookpoeder",
+          "group": "Korst"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "ei",
+          "group": "Korst"
+        },
+        {
+          "qty": 100,
+          "unit": "ml",
+          "item": "melk",
+          "group": "Korst"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "neutrale olie, om te bakken",
+          "group": "Korst"
+        },
+        {
+          "qty": 25,
+          "unit": "ml",
+          "item": "olijfolie",
+          "group": "Kip"
+        },
+        {
+          "qty": 700,
+          "unit": "g",
+          "item": "kipfilet, in blokjes",
+          "group": "Kip"
+        },
+        {
+          "qty": 5,
+          "unit": "g",
+          "item": "zout",
+          "group": "Kip"
+        },
+        {
+          "qty": 2,
+          "unit": "g",
+          "item": "milde cayennepeper",
+          "group": "Kip"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "zwarte peper",
+          "group": "Kip"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "item": "mayonaise",
+          "group": "Kip"
+        },
+        {
+          "qty": 50,
+          "unit": "g",
+          "item": "crème fraîche",
+          "group": "Kip"
+        },
+        {
+          "qty": 25,
+          "unit": "g",
+          "item": "mosterd",
+          "group": "Kip"
+        },
+        {
+          "qty": 25,
+          "unit": "g",
+          "item": "Parmezaanse kaas, geraspt",
+          "group": "Kip"
+        },
+        {
+          "qty": 0.5,
+          "unit": "g",
+          "item": "gedroogde peterselie",
+          "group": "Kip"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "romainesla of andere frisse groenten",
+          "group": "Kip"
+        }
+      ],
+      "mise": [
+        "Boter zacht laten worden, melk lauwwarm maken",
+        "Kipfilet in blokjes snijden",
+        "Panko, Parmezaan, peterselie en knoflookpoeder mengen"
+      ],
+      "steps": [
+        "Roer de lauwwarme melk, gist en honing door elkaar in een grote kom en laat 5 minuten staan.",
+        "Voeg het ei en de zachte boter toe, dan de bloem en het zout. Kneed 10–12 minuten tot een soepel deeg. Dek af en laat ongeveer 1 uur rijzen tot het dubbel zo groot is.",
+        "Bak intussen de kip: verhit de olijfolie in een koekenpan op middelhoog vuur en bak de blokjes met zout, cayenne en peper 6–7 minuten tot ze gaar zijn. Laat helemaal afkoelen.",
+        "Meng mayonaise, crème fraîche, mosterd, Parmezaan en peterselie tot een gladde saus en schep de koude kip erdoor. Zet koud.",
+        "Druk de lucht uit het deeg, verdeel het in 5 stukken van ongeveer 140 g en rol elk stuk op een met bloem bestoven werkblad uit tot een ovale lap. Snijd elke lap in de lengte doormidden: 10 stukken.",
+        "Klop het ei los met de 100 ml melk. Bestrijk één kant van elk stuk deeg en druk die kant stevig in het panko-mengsel. Leg ze op bakpapier en laat 30 minuten rijzen.",
+        "Verhit een laagje neutrale olie in een koekenpan op middelhoog vuur en bak de broodjes aan beide kanten goudbruin en gaar. Laat uitlekken op keukenpapier.",
+        "Snijd de broodjes open en vul ze met sla en de romige kip."
+      ],
+      "tip": "Kinderen kunnen het deeg door de panko drukken en de broodjes vullen. Laat de cayenne in hun deel van de kip weg; het bakken in de olie doet een volwassene."
+    },
+    {
+      "slug": "kipsalade-cranberry-limoen",
+      "title": "Kipsalade met cranberry en limoen, zonder mayonaise",
+      "dek": "Kip uit de koelkast met doperwten, cranberry's, selderij en koriander in een frisse dressing van Griekse yoghurt en limoen. Maak een grote kom en eet er de hele week van.",
+      "category": "Lunch",
+      "minutes": 15,
+      "servings": 5,
+      "tags": [
+        "Kindvriendelijk",
+        "Weinig werk",
+        "Zonder oven"
+      ],
+      "tint": "sky",
+      "glyph": "鶏",
+      "native": "",
+      "roman": "",
+      "trend": {
+        "source": "Instagram",
+        "text": "Wordt nu veel gemaakt voor een lichtere lunch na de feestdagen."
+      },
+      "signal": {
+        "source": "Kalejunkie",
+        "text": "Kalejunkie zette de jalapeño-cranberry-kipsalade op 19 december op Instagram. De reel haalde ruim 16.000 likes en reacties, ongeveer 5 keer zoveel als normaal voor het account. Het hele recept met hoeveelheden staat in het onderschrift."
+      },
+      "source": "kalejunkie",
+      "trendTerms": [
+        "cranberry chicken salad",
+        "chicken salad"
+      ],
+      "signals": [
+        {
+          "source": "Instagram",
+          "metric": "likes",
+          "value": 16381,
+          "unit": "likes+reacties",
+          "period": "2026-12-19 t/m 2027-01-02",
+          "geo": "world",
+          "url": "https://www.instagram.com/reel/DhIoASVhYS6/",
+          "note": "5,0× het normale bereik van Kalejunkie"
+        }
+      ],
+      "links": [
+        {
+          "label": "Kalejunkie op Instagram · Jalapeño cranberry chicken salad",
+          "url": "https://www.instagram.com/reel/DhIoASVhYS6/"
+        }
+      ],
+      "instagram": "https://www.instagram.com/reel/DhIoASVhYS6/",
+      "photoCredit": {
+        "label": "Kalejunkie",
+        "url": "https://www.instagram.com/reel/DhIoASVhYS6/"
+      },
+      "ingredients": [
+        {
+          "qty": 560,
+          "unit": "g",
+          "item": "gare kip, uit elkaar getrokken (bijv. van een kip van de poelier)",
+          "group": "Salade"
+        },
+        {
+          "qty": 105,
+          "unit": "g",
+          "item": "diepvriesdoperwten, ontdooid",
+          "group": "Salade"
+        },
+        {
+          "qty": 60,
+          "unit": "g",
+          "item": "gedroogde cranberry's",
+          "group": "Salade"
+        },
+        {
+          "qty": 60,
+          "unit": "g",
+          "item": "bleekselderij, fijngesneden",
+          "group": "Salade"
+        },
+        {
+          "qty": 50,
+          "unit": "g",
+          "item": "rode ui, fijngesneden",
+          "group": "Salade"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "jalapeño of groene peper, zonder zaadjes, fijngesneden",
+          "group": "Salade"
+        },
+        {
+          "qty": 10,
+          "unit": "g",
+          "item": "koriander, gehakt",
+          "group": "Salade"
+        },
+        {
+          "qty": 180,
+          "unit": "g",
+          "item": "magere Griekse yoghurt",
+          "group": "Dressing"
+        },
+        {
+          "qty": 30,
+          "unit": "ml",
+          "item": "olijfolie",
+          "group": "Dressing"
+        },
+        {
+          "qty": 30,
+          "unit": "ml",
+          "item": "limoensap",
+          "group": "Dressing"
+        },
+        {
+          "qty": 7,
+          "unit": "g",
+          "item": "honing",
+          "group": "Dressing"
+        },
+        {
+          "qty": 2,
+          "unit": "g",
+          "item": "zout",
+          "group": "Dressing"
+        },
+        {
+          "qty": 0.5,
+          "unit": "g",
+          "item": "zwarte peper",
+          "group": "Dressing"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "crackers met zaden of wraps, om te serveren",
+          "group": "Erbij"
+        }
+      ],
+      "mise": [
+        "Doperwten laten ontdooien",
+        "Selderij, rode ui en peper fijnsnijden, koriander hakken",
+        "Kip van het bot trekken en in stukjes plukken"
+      ],
+      "steps": [
+        "Doe kip, doperwten, cranberry's, selderij, rode ui, peper en koriander in een grote kom.",
+        "Klop in een andere kom yoghurt, olijfolie, limoensap, honing, zout en peper tot een gladde, romige dressing.",
+        "Schep de dressing door de salade tot alles bedekt is. Proef en breng op smaak.",
+        "Zet minstens 30 minuten in de koelkast zodat de smaken samenkomen. Eet met crackers, in een wrap of zo uit de kom. Afgedekt blijft hij 3 dagen goed in de koelkast."
+      ],
+      "tip": "Kinderen kunnen de kip plukken en de dressing kloppen. Schep hun deel op voordat de peper erdoor gaat, of laat hem helemaal weg."
+    },
+    {
+      "slug": "olijventoast-burrata",
+      "title": "Toast met geplette olijven en burrata",
+      "dek": "Geroosterd zuurdesembrood ingewreven met knoflook, romige burrata erop en een grove salsa van geplette groene olijven, citroen, pijnboompitten en basilicum.",
+      "category": "Lunch",
+      "minutes": 10,
+      "servings": 2,
+      "tags": [
+        "Weinig werk",
+        "Vegetarisch",
+        "Zonder oven"
+      ],
+      "tint": "sage",
+      "glyph": "焼",
+      "native": "",
+      "roman": "",
+      "trend": {
+        "source": "Instagram",
+        "text": "Een snelle lunch die rond de kerst veel bekeken werd."
+      },
+      "signal": {
+        "source": "Feedfeed",
+        "text": "Feedfeed zette de smashed olive toast van Lisa Thompson op 25 december op Instagram. De reel haalde bijna 35.000 likes en reacties, ongeveer 25 keer zoveel als normaal voor het account. Het recept met hoeveelheden staat in het onderschrift."
+      },
+      "source": "feedfeed",
+      "trendTerms": [
+        "olive toast",
+        "burrata toast"
+      ],
+      "signals": [
+        {
+          "source": "Instagram",
+          "metric": "likes",
+          "value": 34725,
+          "unit": "likes+reacties",
+          "period": "2026-12-25 t/m 2027-01-02",
+          "geo": "world",
+          "url": "https://www.instagram.com/reel/DhYQ_fqh7bb/",
+          "note": "24,9× het normale bereik van Feedfeed"
+        }
+      ],
+      "links": [
+        {
+          "label": "Feedfeed op Instagram · Smashed olive toast with burrata",
+          "url": "https://www.instagram.com/reel/DhYQ_fqh7bb/"
+        }
+      ],
+      "instagram": "https://www.instagram.com/reel/DhYQ_fqh7bb/",
+      "photoCredit": {
+        "label": "Feedfeed · Lisa Thompson",
+        "url": "https://www.instagram.com/reel/DhYQ_fqh7bb/"
+      },
+      "ingredients": [
+        {
+          "qty": 170,
+          "unit": "g",
+          "item": "groene olijven zonder pit (liefst castelvetrano), uitgelekt",
+          "group": "Olijven"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "citroen, rasp en sap",
+          "group": "Olijven"
+        },
+        {
+          "qty": 30,
+          "unit": "ml",
+          "item": "olijfolie, plus extra om te besprenkelen",
+          "group": "Olijven"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "snufje chilivlokken",
+          "group": "Olijven"
+        },
+        {
+          "qty": 35,
+          "unit": "g",
+          "item": "pijnboompitten, geroosterd",
+          "group": "Olijven"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "handje verse basilicum, gescheurd",
+          "group": "Olijven"
+        },
+        {
+          "qty": 2,
+          "unit": "",
+          "item": "sneden zuurdesembrood, geroosterd",
+          "group": "Toast"
+        },
+        {
+          "qty": 1,
+          "unit": "",
+          "item": "teen knoflook, gepeld",
+          "group": "Toast"
+        },
+        {
+          "qty": 225,
+          "unit": "g",
+          "item": "burrata (2 kleine bollen)",
+          "group": "Toast"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "zeezoutvlokken",
+          "group": "Toast"
+        }
+      ],
+      "mise": [
+        "Pijnboompitten droog roosteren in een pan",
+        "Citroen raspen en uitpersen",
+        "Brood roosteren, burrata uit de koelkast halen"
+      ],
+      "steps": [
+        "Laat de olijven uitlekken, doe ze in een kom en plet ze grof met de onderkant van een glas of een stamper.",
+        "Schep citroenrasp, citroensap, olijfolie, chilivlokken, basilicum en pijnboompitten erdoor.",
+        "Wrijf de geroosterde sneden brood in met de knoflookteen.",
+        "Verdeel de burrata over het brood en schep het olijvenmengsel erover. Maak af met een scheut olijfolie, nog wat chilivlokken, basilicum en een paar zoutvlokken. Eet meteen."
+      ],
+      "tip": "Kinderen mogen de olijven pletten: dat is het leukste stuk. Laat de chilivlokken weg op hun toast; wie olijven nog niet lust, krijgt burrata met tomaat."
+    },
+    {
+      "slug": "dadels-geitenkaas-spek-honing",
+      "title": "Warme dadels met geitenkaas, spek en pittige honing",
+      "dek": "Medjool-dadels gevuld met geitenkaas en krokant spek, tien minuten in de oven en overgoten met honing met tijm en chilivlokken. Zoet, zout en in een half uur op tafel.",
+      "category": "Hapje",
+      "minutes": 35,
+      "servings": 24,
+      "servingsLabel": "dadels",
+      "tags": [
+        "Kindvriendelijk",
+        "Weinig werk"
+      ],
+      "tint": "persimmon",
+      "glyph": "棗",
+      "native": "",
+      "roman": "",
+      "trend": {
+        "source": "Instagram",
+        "text": "Een hapje dat je vooruit maakt, veel bewaard deze maand."
+      },
+      "signal": {
+        "source": "The Modern Proper",
+        "text": "The Modern Proper zette de gevulde dadels met gekruide honing op 9 december op Instagram. De reel haalde ruim 15.000 likes en reacties, ongeveer 13 keer zoveel als normaal voor het account. Het recept staat met hoeveelheden op hun site."
+      },
+      "source": "the-modern-proper",
+      "trendTerms": [
+        "stuffed dates",
+        "goat cheese stuffed dates"
+      ],
+      "signals": [
+        {
+          "source": "Instagram",
+          "metric": "likes",
+          "value": 15245,
+          "unit": "likes+reacties",
+          "period": "2026-12-09 t/m 2027-01-02",
+          "geo": "world",
+          "url": "https://www.instagram.com/reel/DgvcDpsTU6_/",
+          "note": "12,9× het normale bereik van The Modern Proper"
+        }
+      ],
+      "links": [
+        {
+          "label": "The Modern Proper op Instagram · Goat cheese stuffed dates",
+          "url": "https://www.instagram.com/reel/DgvcDpsTU6_/"
+        },
+        {
+          "label": "The Modern Proper · Goat Cheese Stuffed Dates with Spiced Honey",
+          "url": "https://themodernproper.com/goat-cheese-stuffed-dates-with-spiced-honey"
+        }
+      ],
+      "instagram": "https://www.instagram.com/reel/DgvcDpsTU6_/",
+      "photo": "https://images.themodernproper.com/production/posts/2025/StuffedDates_6.jpg?w=1200&h=630&q=82&fm=jpg&fit=crop&dm=1765932384&s=8a6d2e5d8beefa91a306e9ea917cbbed",
+      "photoCredit": {
+        "label": "The Modern Proper",
+        "url": "https://themodernproper.com/goat-cheese-stuffed-dates-with-spiced-honey"
+      },
+      "ingredients": [
+        {
+          "qty": 150,
+          "unit": "g",
+          "item": "dik gesneden ontbijtspek (6 plakken), in stukjes",
+          "group": "Dadels"
+        },
+        {
+          "qty": 170,
+          "unit": "g",
+          "item": "zachte geitenkaas, op kamertemperatuur",
+          "group": "Dadels"
+        },
+        {
+          "qty": 24,
+          "unit": "",
+          "item": "medjool-dadels, ontpit en aan één kant ingesneden",
+          "group": "Dadels"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "versgemalen zwarte peper",
+          "group": "Dadels"
+        },
+        {
+          "qty": null,
+          "unit": "",
+          "item": "zeezoutvlokken",
+          "group": "Dadels"
+        },
+        {
+          "qty": 85,
+          "unit": "g",
+          "item": "honing",
+          "group": "Gekruide honing"
+        },
+        {
+          "qty": 3,
+          "unit": "",
+          "item": "takjes verse tijm",
+          "group": "Gekruide honing"
+        },
+        {
+          "qty": 1,
+          "unit": "g",
+          "item": "chilivlokken",
+          "group": "Gekruide honing"
+        }
+      ],
+      "mise": [
+        "Oven op 190 °C; bakplaat met bakpapier",
+        "Geitenkaas op kamertemperatuur laten komen",
+        "Dadels ontpitten en aan één kant insnijden"
+      ],
+      "steps": [
+        "Bak het spek in een koekenpan op middelhoog vuur in ongeveer 6 minuten krokant. Laat uitlekken op keukenpapier en verkruimel fijn als het wat is afgekoeld.",
+        "Prak spek en geitenkaas door elkaar. Vul elke dadel met ongeveer een theelepel van het mengsel.",
+        "Leg de dadels op de bakplaat en bak 8–10 minuten, tot ze warm zijn en de kaas zacht wordt.",
+        "Verwarm intussen honing, tijm en chilivlokken op laag vuur 3–4 minuten tot het geurt. Haal de tijm eruit.",
+        "Leg de warme dadels op een schaal, besprenkel ruim met de honing en bestrooi met peper en zoutvlokken. Meteen opdienen."
+      ],
+      "tip": "Kinderen kunnen de dadels vullen met een theelepeltje. Houd voor hen een beetje honing apart zonder chilivlokken."
+    },
+    {
+      "slug": "japanse-aardbeien-scoopcake",
+      "title": "Japanse aardbeientaart uit de schaal",
+      "dek": "De Japanse kersttaart zonder gedoe met versieren: luchtige chiffoncake, aardbeien en licht geklopte slagroom in laagjes in een ovenschaal, en je schept hem er met een lepel uit.",
+      "category": "Gebak",
+      "minutes": 65,
+      "servings": 8,
+      "tags": [
+        "Aziatisch",
+        "Kindvriendelijk"
+      ],
+      "tint": "blush",
+      "glyph": "苺",
+      "native": "いちごのスコップケーキ",
+      "roman": "ichigo no sukoppu kēki",
+      "trend": {
+        "source": "Instagram",
+        "text": "Groeit nog elke week, ook na de kerst."
+      },
+      "signal": {
+        "source": "Okonomi Kitchen",
+        "text": "Okonomi Kitchen zette de strawberry shortcake scoop cake op 23 december op Instagram. De reel staat op ruim 36.000 likes en reacties en kwam er in een week bijna 23.000 bij. Het hele recept, in grammen, staat op hun site."
+      },
+      "source": "okonomi-kitchen",
+      "trendTerms": [
+        "strawberry shortcake",
+        "japanese strawberry shortcake"
+      ],
+      "signals": [
+        {
+          "source": "Instagram",
+          "metric": "likes",
+          "value": 36852,
+          "unit": "likes+reacties",
+          "period": "2026-12-23 t/m 2027-01-02",
+          "geo": "world",
+          "url": "https://www.instagram.com/reel/DhRT1XoBXsX/",
+          "note": "groeit +22.814 per week"
+        }
+      ],
+      "links": [
+        {
+          "label": "Okonomi Kitchen op Instagram · Strawberry shortcake scoop cake",
+          "url": "https://www.instagram.com/reel/DhRT1XoBXsX/"
+        },
+        {
+          "label": "Okonomi Kitchen · Strawberry Shortcake Scoop Cake",
+          "url": "https://www.okonomikitchen.com/strawberry-shortcake-scoop-cake/"
+        }
+      ],
+      "instagram": "https://www.instagram.com/reel/DhRT1XoBXsX/",
+      "photo": "https://www.okonomikitchen.com/wp-content/uploads/2026/12/starberry-shortcake-scoop-cake-japanese-shortcake-2.jpg",
+      "photoCredit": {
+        "label": "Okonomi Kitchen",
+        "url": "https://www.okonomikitchen.com/strawberry-shortcake-scoop-cake/"
+      },
+      "ingredients": [
+        {
+          "qty": 70,
+          "unit": "g",
+          "item": "eidooiers (van 4 grote eieren)",
+          "group": "Chiffoncake"
+        },
+        {
+          "qty": 130,
+          "unit": "g",
+          "item": "eiwit (van dezelfde 4 eieren)",
+          "group": "Chiffoncake"
+        },
+        {
+          "qty": 24,
+          "unit": "g",
+          "item": "kristalsuiker, voor de dooiers",
+          "group": "Chiffoncake"
+        },
+        {
+          "qty": 50,
+          "unit": "g",
+          "item": "kristalsuiker, voor het eiwit",
+          "group": "Chiffoncake"
+        },
+        {
+          "qty": 2.5,
+          "unit": "g",
+          "item": "zout",
+          "group": "Chiffoncake"
+        },
+        {
+          "qty": 40,
+          "unit": "g",
+          "item": "neutrale olie",
+          "group": "Chiffoncake"
+        },
+        {
+          "qty": 60,
+          "unit": "g",
+          "item": "volle melk, verwarmd tot 60 °C",
+          "group": "Chiffoncake"
+        },
+        {
+          "qty": 72,
+          "unit": "g",
+          "item": "zeeuwse bloem of patentbloem, gezeefd",
+          "group": "Chiffoncake"
+        },
+        {
+          "qty": 2.5,
+          "unit": "g",
+          "item": "vanille-extract",
+          "group": "Chiffoncake"
+        },
+        {
+          "qty": 50,
+          "unit": "g",
+          "item": "water",
+          "group": "Suikersiroop"
+        },
+        {
+          "qty": 25,
+          "unit": "g",
+          "item": "kristalsuiker",
+          "group": "Suikersiroop"
+        },
+        {
+          "qty": 450,
+          "unit": "g",
+          "item": "slagroom (35–40 % vet), koud",
+          "group": "Room en fruit"
+        },
+        {
+          "qty": 35,
+          "unit": "g",
+          "item": "poedersuiker",
+          "group": "Room en fruit"
+        },
+        {
+          "qty": 2.5,
+          "unit": "g",
+          "item": "vanillepasta",
+          "group": "Room en fruit"
+        },
+        {
+          "qty": 1000,
+          "unit": "g",
+          "item": "verse aardbeien",
+          "group": "Room en fruit"
+        }
+      ],
+      "mise": [
+        "Oven op 160 °C hetelucht (175 °C boven- en onderwarmte)",
+        "Bakplaat van 33 × 25 cm met bakpapier; ovenschaal van 22 × 18 cm",
+        "Eieren splitsen en alles afwegen, ook de eieren"
+      ],
+      "steps": [
+        "Klop de dooiers met 24 g suiker en het zout licht en luchtig. Klop de warme melk, olie en vanille-extract erdoor, zeef de bloem erboven en klop tot er geen klontjes meer zijn.",
+        "Klop het eiwit in een schone kom schuimig, voeg 50 g suiker toe en klop op middelhoge snelheid tot zachte pieken waarvan het puntje omkrult. Klop nog 1–2 minuten op lage snelheid voor een glanzend, fijn schuim.",
+        "Spatel het eiwit in twee keer door het dooiermengsel, eerst met een garde, dan met een spatel, tot het beslag glad is en in een lint van de spatel valt.",
+        "Stort het beslag op de bakplaat, strijk glad en tik de plaat een paar keer op het aanrecht. Bak 12–14 minuten tot de cake net gaar en lichtgoud is. Laat 5 minuten in de vorm afkoelen, leg hem op een rooster, dek af met folie en laat helemaal afkoelen.",
+        "Breng water en 25 g suiker aan de kook tot de suiker is opgelost en laat de siroop afkoelen.",
+        "Was de aardbeien en dep ze goed droog. Snijd de helft in plakjes van een halve centimeter; de rest bewaar je voor bovenop.",
+        "Klop slagroom, poedersuiker en vanillepasta tot zachte, lobbige room. Niet te stijf: hij hoeft niet te staan.",
+        "Keer de cake om, trek het bakpapier eraf en snijd hem in stukken die in de schaal passen: twee hele lagen en een derde laag van de restjes.",
+        "Bestrijk een laag cake met siroop, leg hem met die kant naar beneden in de schaal en bestrijk ook de bovenkant. Smeer er een dun laagje room op, dan plakjes aardbei en weer een dun laagje room. Herhaal met de tweede laag.",
+        "Leg de laatste laag erop, bestrijk met siroop en smeer de rest van de room erover in golven. Leg vlak voor het serveren de bewaarde aardbeien erop. Een nacht in de koelkast maakt hem nog beter."
+      ],
+      "tip": "Kinderen kunnen de aardbeien in plakjes snijden met een botermes en de lagen in de schaal leggen. Het eiwit kloppen doet de mixer."
+    }
+  ],
+  "ferment": {
+    "number": 11,
+    "slug": "shio-koji",
+    "title": "Shio koji",
+    "glyph": "麹",
+    "native": "塩麹",
+    "roman": "shio kōji, ‘zoute koji’",
+    "lede": "Rijstkoji met zout en water, twee weken op het aanrecht en elke dag even roeren. Daarna gebruik je het als zout dat ook malser maakt: smeer er de kip voor de caesarbroodjes mee in en hij blijft sappig.",
+    "teaser": "Tien minuten werk, twee weken roeren.",
+    "yield": "ca. 500 g (1 pot van 750 ml)",
+    "facts": [
+      {
+        "label": "Pot",
+        "value": "750 ml, glas, met deksel"
+      },
+      {
+        "label": "Werk",
+        "value": "10 min + elke dag even roeren"
+      },
+      {
+        "label": "Aanrecht",
+        "value": "2 weken in de winter, 18–22 °C"
+      },
+      {
+        "label": "Klaar",
+        "value": "als het dik is en zoetig ruikt"
+      },
+      {
+        "label": "Bewaren",
+        "value": "koelkast, binnen 6 maanden op"
+      },
+      {
+        "label": "Niveau",
+        "value": "Beginner"
+      }
+    ],
+    "usedIn": "krokante-caesarbroodjes-kip",
+    "science": [
+      "Koji is gestoomde rijst waarop de schimmel Aspergillus oryzae is gegroeid. Die schimmel maakt enzymen die zetmeel in suikers knippen en eiwit in smaakstoffen. In het zoute water gaan die enzymen door, ook al leeft de schimmel zelf niet meer verder: daarom wordt het mengsel in twee weken zoetig, dik en vol van smaak.",
+      "Het zout is hier het veiligheidsslot: 60 g op 200 g koji is 30 % van het gewicht van de koji. In zo'n zoute omgeving komt bijna niets anders tot groei. Daarom weeg je het zout altijd en neem je nooit minder dan de bron aangeeft.",
+      "Dezelfde enzymen werken ook in vlees en vis: een laagje shio koji maakt kip malser en laat hem mooier bruinen. Reken 2 delen shio koji waar je 1 deel zout zou gebruiken."
+    ],
+    "timeline": [
+      {
+        "when": "Dag 0",
+        "title": "Mengen",
+        "text": "Koji fijnwrijven, zout erdoor, water erop, de pot in.",
+        "now": true
+      },
+      {
+        "when": "Dag 1–7",
+        "title": "Elke dag roeren",
+        "text": "18–22 °C. Elke dag het deksel eraf, roeren, zo nodig een scheutje water erbij.",
+        "now": false
+      },
+      {
+        "when": "Dag 8–14",
+        "title": "Dik en zoetig",
+        "text": "De korrels worden zacht, de geur wordt zoet en de zoute smaak zachter.",
+        "now": false
+      },
+      {
+        "when": "Daarna",
+        "title": "Koelkast",
+        "text": "Deksel erop en in de koelkast. Binnen 6 maanden op.",
+        "now": false
+      }
+    ],
+    "saltMode": "koji",
+    "ingredients": [
+      {
+        "qty": 200,
+        "unit": "g",
+        "item": "rijstkoji, gedroogd (toko of webwinkel)",
+        "base": true,
+        "key": "koji"
+      },
+      {
+        "qty": 60,
+        "unit": "g",
+        "item": "zeezout zonder jodium of antiklontermiddel, gewogen",
+        "salt": true,
+        "key": "zout"
+      },
+      {
+        "qty": 250,
+        "unit": "ml",
+        "item": "water, plus een scheutje om bij te vullen",
+        "key": "water"
+      }
+    ],
+    "steps": [
+      "Was een glazen pot van 750 ml en het deksel in heet sop en spoel na met heel heet water. Laat aan de lucht drogen.",
+      "Doe {koji} g rijstkoji in een grote kom en wrijf de korrels stevig tussen je handen los tot ze apart liggen en licht zoet gaan ruiken.",
+      "Weeg {zout} g zout af, strooi het over de koji en meng goed.",
+      "Giet {water} ml water erbij en kneed het nog even door. De koji moet helemaal onder het water staan; voeg anders een scheutje water toe.",
+      "Schep het mengsel in de pot. Laat minstens 5 cm ruimte tot de rand en leg het deksel er losjes op, zodat er lucht bij kan en eventueel gas weg kan.",
+      "Zet de pot op het aanrecht op 18–22 °C, uit de zon. Open hem elke dag, roer door en controleer of alles onder het vocht staat. Wordt het te droog en stijf, roer dan een scheutje water erdoor.",
+      "Na ongeveer 2 weken (in de zomer 1 week) is het dik, ruikt het zoetig en smaakt het minder scherp zout. Doe het deksel erop en zet de pot in de koelkast. Schep er altijd uit met een schone lepel.",
+      "Een pH-strip is hier niet de veiligheidstoets zoals bij gefermenteerde groente: het hoge zoutgehalte doet dat werk. Twijfel je over wat je ziet of ruikt, gooi het dan weg."
+    ],
+    "ok": "Een zoete, wat alcoholische of fruitige geur, een dikke pap met zachte korrels en een smaak die van scherp zout naar rond en zoetig gaat. Wat vocht bovenop en een lichtere of wat gelige kleur horen erbij.",
+    "bad": "Pluizige schimmel (groen, blauw, zwart, bruin of wit pluis) op het oppervlak, een slijmerige laag of een rotte geur in plaats van een zoete: dan alles weggooien, niet wegscheppen. Bij twijfel weggooien.",
+    "kids": "Laat ze de koji tussen hun handen losrijven: dat ruikt naar zoete rijst. Het dagelijks roeren is een mooi klusje voor twee weken; proeven doe je pas als het klaar is, en dan maar een likje, want het is erg zout.",
+    "sources": [
+      {
+        "label": "Just One Cookbook · How to Make Shio Koji",
+        "url": "https://www.justonecookbook.com/how-to-make-shio-koji/"
+      },
+      {
+        "label": "UC Davis · Troubleshooting fermented fruits and vegetables",
+        "url": "https://ucfoodsafety.ucdavis.edu/sites/g/files/dgvnsk7366/files/media/documents/Troubleshooting%20fermented%20fruits%20and%20vegetables%20FINAL.pdf"
+      }
+    ]
+  }
+}

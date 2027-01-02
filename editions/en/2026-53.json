@@ -1,0 +1,507 @@
+{
+  "intro": "After the holidays Instagram is cooking small and easy: a toast that's ready in ten minutes, a chicken salad for the whole week and nibbles for the last visitors. For something sweet, the Japanese strawberry cake you don't have to decorate, and in the cupboard a jar of shio koji that does its work over two weeks.",
+  "recipes": {
+    "krokante-caesarbroodjes-kip": {
+      "title": "Crispy rolls with creamy chicken and Parmesan",
+      "dek": "Homemade rolls with a panko and Parmesan crust, fried in the pan and filled with chicken in a mayonnaise, mustard and Parmesan sauce: a caesar you can hold.",
+      "trend": {
+        "text": "A Dutch recipe watched a lot since Christmas."
+      },
+      "signal": {
+        "text": "Kookmutsjes posted the crispy sandwiches with chicken caesar on Instagram on 29 December. The reel got more than 51,000 likes and comments, about 5 times the account's usual reach. The rolls and the chicken filling are on their site as two recipes, in grams."
+      },
+      "ingredients": [
+        {
+          "item": "milk, lukewarm",
+          "group": "Dough"
+        },
+        {
+          "item": "instant yeast",
+          "group": "Dough"
+        },
+        {
+          "item": "honey",
+          "group": "Dough"
+        },
+        {
+          "item": "egg, beaten",
+          "group": "Dough"
+        },
+        {
+          "item": "unsalted butter, soft",
+          "group": "Dough"
+        },
+        {
+          "item": "plain flour",
+          "group": "Dough"
+        },
+        {
+          "item": "salt",
+          "group": "Dough"
+        },
+        {
+          "item": "panko",
+          "group": "Crust"
+        },
+        {
+          "item": "Parmesan, grated",
+          "group": "Crust"
+        },
+        {
+          "item": "dried parsley",
+          "group": "Crust"
+        },
+        {
+          "item": "garlic powder",
+          "group": "Crust"
+        },
+        {
+          "item": "egg",
+          "group": "Crust"
+        },
+        {
+          "item": "milk",
+          "group": "Crust"
+        },
+        {
+          "item": "neutral oil, for frying",
+          "group": "Crust"
+        },
+        {
+          "item": "olive oil",
+          "group": "Chicken"
+        },
+        {
+          "item": "chicken breast, diced",
+          "group": "Chicken"
+        },
+        {
+          "item": "salt",
+          "group": "Chicken"
+        },
+        {
+          "item": "mild cayenne pepper",
+          "group": "Chicken"
+        },
+        {
+          "item": "black pepper",
+          "group": "Chicken"
+        },
+        {
+          "item": "mayonnaise",
+          "group": "Chicken"
+        },
+        {
+          "item": "crème fraîche",
+          "group": "Chicken"
+        },
+        {
+          "item": "mustard",
+          "group": "Chicken"
+        },
+        {
+          "item": "Parmesan, grated",
+          "group": "Chicken"
+        },
+        {
+          "item": "dried parsley",
+          "group": "Chicken"
+        },
+        {
+          "item": "romaine or other fresh salad",
+          "group": "Chicken"
+        }
+      ],
+      "mise": [
+        "Soften the butter, warm the milk",
+        "Dice the chicken breast",
+        "Mix panko, Parmesan, parsley and garlic powder"
+      ],
+      "steps": [
+        "Stir the lukewarm milk, yeast and honey together in a large bowl and leave for 5 minutes.",
+        "Add the egg and soft butter, then the flour and salt. Knead for 10–12 minutes to a smooth dough. Cover and leave to rise for about 1 hour, until doubled.",
+        "Meanwhile cook the chicken: heat the olive oil in a frying pan over medium heat and fry the pieces with salt, cayenne and pepper for 6–7 minutes until cooked through. Leave to cool completely.",
+        "Mix mayonnaise, crème fraîche, mustard, Parmesan and parsley into a smooth sauce and fold in the cold chicken. Chill.",
+        "Knock back the dough, divide into 5 pieces of about 140 g and roll each on a floured surface into an oval. Cut each in half lengthways: 10 pieces.",
+        "Beat the egg with the 100 ml milk. Brush one side of each piece and press that side firmly into the panko mix. Place on baking paper and leave to rise for 30 minutes.",
+        "Heat a layer of neutral oil in a frying pan over medium heat and fry the rolls on both sides until golden and cooked through. Drain on kitchen paper.",
+        "Split the rolls and fill with salad and the creamy chicken."
+      ],
+      "tip": "Children can press the dough into the panko and fill the rolls. Leave the cayenne out of their share of the chicken; an adult does the frying."
+    },
+    "kipsalade-cranberry-limoen": {
+      "title": "Chicken salad with cranberry and lime, no mayo",
+      "dek": "Leftover chicken with peas, cranberries, celery and coriander in a fresh Greek yoghurt and lime dressing. Make a big bowl and eat from it all week.",
+      "trend": {
+        "text": "Made a lot now for a lighter lunch after the holidays."
+      },
+      "signal": {
+        "text": "Kalejunkie posted the jalapeño cranberry chicken salad on Instagram on 19 December. The reel got more than 16,000 likes and comments, about 5 times the account's usual reach. The full recipe with quantities is in the caption."
+      },
+      "ingredients": [
+        {
+          "item": "cooked chicken, shredded (e.g. a roast chicken)",
+          "group": "Salad"
+        },
+        {
+          "item": "frozen peas, thawed",
+          "group": "Salad"
+        },
+        {
+          "item": "dried cranberries",
+          "group": "Salad"
+        },
+        {
+          "item": "celery, finely diced",
+          "group": "Salad"
+        },
+        {
+          "item": "red onion, finely diced",
+          "group": "Salad"
+        },
+        {
+          "item": "jalapeño or green chilli, deseeded, finely diced",
+          "group": "Salad"
+        },
+        {
+          "item": "coriander, chopped",
+          "group": "Salad"
+        },
+        {
+          "item": "fat-free Greek yoghurt",
+          "group": "Dressing"
+        },
+        {
+          "item": "olive oil",
+          "group": "Dressing"
+        },
+        {
+          "item": "lime juice",
+          "group": "Dressing"
+        },
+        {
+          "item": "honey",
+          "group": "Dressing"
+        },
+        {
+          "item": "salt",
+          "group": "Dressing"
+        },
+        {
+          "item": "black pepper",
+          "group": "Dressing"
+        },
+        {
+          "item": "seeded crackers or wraps, to serve",
+          "group": "To serve"
+        }
+      ],
+      "mise": [
+        "Thaw the peas",
+        "Finely dice celery, red onion and chilli; chop the coriander",
+        "Pull the chicken off the bone and shred it"
+      ],
+      "steps": [
+        "Put chicken, peas, cranberries, celery, red onion, chilli and coriander in a large bowl.",
+        "In another bowl whisk yoghurt, olive oil, lime juice, honey, salt and pepper into a smooth, creamy dressing.",
+        "Toss the dressing through the salad until everything is coated. Taste and adjust.",
+        "Chill for at least 30 minutes so the flavours come together. Eat with crackers, in a wrap or straight from the bowl. Covered, it keeps for 3 days in the fridge."
+      ],
+      "tip": "Children can shred the chicken and whisk the dressing. Scoop out their portion before the chilli goes in, or leave it out altogether."
+    },
+    "olijventoast-burrata": {
+      "title": "Smashed olive toast with burrata",
+      "dek": "Toasted sourdough rubbed with garlic, creamy burrata on top and a rough salsa of smashed green olives, lemon, pine nuts and basil.",
+      "trend": {
+        "text": "A quick lunch watched a lot around Christmas."
+      },
+      "signal": {
+        "text": "Feedfeed posted Lisa Thompson's smashed olive toast on Instagram on 25 December. The reel got almost 35,000 likes and comments, about 25 times the account's usual reach. The recipe with quantities is in the caption."
+      },
+      "ingredients": [
+        {
+          "item": "pitted green olives (ideally Castelvetrano), drained",
+          "group": "Olives"
+        },
+        {
+          "item": "lemon, zest and juice",
+          "group": "Olives"
+        },
+        {
+          "item": "olive oil, plus extra to drizzle",
+          "group": "Olives"
+        },
+        {
+          "item": "pinch of chilli flakes",
+          "group": "Olives"
+        },
+        {
+          "item": "pine nuts, toasted",
+          "group": "Olives"
+        },
+        {
+          "item": "handful of fresh basil, torn",
+          "group": "Olives"
+        },
+        {
+          "item": "slices of sourdough, toasted",
+          "group": "Toast"
+        },
+        {
+          "item": "garlic clove, peeled",
+          "group": "Toast"
+        },
+        {
+          "item": "burrata (2 small balls)",
+          "group": "Toast"
+        },
+        {
+          "item": "flaky sea salt",
+          "group": "Toast"
+        }
+      ],
+      "mise": [
+        "Dry-toast the pine nuts in a pan",
+        "Zest and juice the lemon",
+        "Toast the bread, take the burrata out of the fridge"
+      ],
+      "steps": [
+        "Drain the olives, put them in a bowl and smash roughly with the bottom of a glass or a masher.",
+        "Stir in lemon zest, lemon juice, olive oil, chilli flakes, basil and pine nuts.",
+        "Rub the toasted bread with the garlic clove.",
+        "Spread the burrata over the bread and spoon the olive mixture on top. Finish with a drizzle of olive oil, a few more chilli flakes, basil and some salt flakes. Eat straight away."
+      ],
+      "tip": "Let the children smash the olives: that's the best part. Leave the chilli off their toast; anyone who doesn't like olives yet gets burrata with tomato."
+    },
+    "dadels-geitenkaas-spek-honing": {
+      "title": "Warm dates with goat's cheese, bacon and spiced honey",
+      "dek": "Medjool dates stuffed with goat's cheese and crisp bacon, ten minutes in the oven and drizzled with honey, thyme and chilli flakes. Sweet, salty and on the table in half an hour.",
+      "trend": {
+        "text": "A make-ahead nibble, saved a lot this month."
+      },
+      "signal": {
+        "text": "The Modern Proper posted the stuffed dates with spiced honey on Instagram on 9 December. The reel got more than 15,000 likes and comments, about 13 times the account's usual reach. The recipe with quantities is on their site."
+      },
+      "ingredients": [
+        {
+          "item": "thick-cut streaky bacon (6 rashers), chopped",
+          "group": "Dates"
+        },
+        {
+          "item": "soft goat's cheese, at room temperature",
+          "group": "Dates"
+        },
+        {
+          "item": "Medjool dates, pitted and slit along one side",
+          "group": "Dates"
+        },
+        {
+          "item": "freshly ground black pepper",
+          "group": "Dates"
+        },
+        {
+          "item": "flaky sea salt",
+          "group": "Dates"
+        },
+        {
+          "item": "honey",
+          "group": "Spiced honey"
+        },
+        {
+          "item": "sprigs of fresh thyme",
+          "group": "Spiced honey"
+        },
+        {
+          "item": "chilli flakes",
+          "group": "Spiced honey"
+        }
+      ],
+      "mise": [
+        "Oven to 190 °C; line a baking tray",
+        "Bring the goat's cheese to room temperature",
+        "Pit the dates and slit them along one side"
+      ],
+      "steps": [
+        "Fry the bacon in a frying pan over medium heat for about 6 minutes until crisp. Drain on kitchen paper and crumble finely once cool enough.",
+        "Mash bacon and goat's cheese together. Fill each date with about a teaspoon of the mixture.",
+        "Put the dates on the tray and bake for 8–10 minutes, until warm and the cheese softens.",
+        "Meanwhile warm honey, thyme and chilli flakes over low heat for 3–4 minutes until fragrant. Remove the thyme.",
+        "Arrange the warm dates on a platter, drizzle generously with the honey and sprinkle with pepper and salt flakes. Serve straight away."
+      ],
+      "tip": "Children can fill the dates with a teaspoon. Keep a little honey aside for them without chilli."
+    },
+    "japanse-aardbeien-scoopcake": {
+      "title": "Japanese strawberry scoop cake",
+      "dek": "Japan's Christmas cake without the fuss of decorating: airy chiffon, strawberries and softly whipped cream layered in a dish, and you scoop it out with a spoon.",
+      "trend": {
+        "text": "Still growing every week, even after Christmas."
+      },
+      "signal": {
+        "text": "Okonomi Kitchen posted the strawberry shortcake scoop cake on Instagram on 23 December. The reel is at more than 36,000 likes and comments and gained almost 23,000 in a week. The full recipe, in grams, is on their site."
+      },
+      "ingredients": [
+        {
+          "item": "egg yolks (from 4 large eggs)",
+          "group": "Chiffon cake"
+        },
+        {
+          "item": "egg whites (from the same 4 eggs)",
+          "group": "Chiffon cake"
+        },
+        {
+          "item": "caster sugar, for the yolks",
+          "group": "Chiffon cake"
+        },
+        {
+          "item": "caster sugar, for the whites",
+          "group": "Chiffon cake"
+        },
+        {
+          "item": "salt",
+          "group": "Chiffon cake"
+        },
+        {
+          "item": "neutral oil",
+          "group": "Chiffon cake"
+        },
+        {
+          "item": "whole milk, warmed to 60 °C",
+          "group": "Chiffon cake"
+        },
+        {
+          "item": "cake flour or plain flour, sifted",
+          "group": "Chiffon cake"
+        },
+        {
+          "item": "vanilla extract",
+          "group": "Chiffon cake"
+        },
+        {
+          "item": "water",
+          "group": "Sugar syrup"
+        },
+        {
+          "item": "caster sugar",
+          "group": "Sugar syrup"
+        },
+        {
+          "item": "double cream (35–40% fat), cold",
+          "group": "Cream and fruit"
+        },
+        {
+          "item": "icing sugar",
+          "group": "Cream and fruit"
+        },
+        {
+          "item": "vanilla bean paste",
+          "group": "Cream and fruit"
+        },
+        {
+          "item": "fresh strawberries",
+          "group": "Cream and fruit"
+        }
+      ],
+      "mise": [
+        "Oven to 160 °C fan (175 °C conventional)",
+        "33 × 25 cm baking tray lined with paper; 22 × 18 cm dish",
+        "Separate the eggs and weigh everything, eggs included"
+      ],
+      "steps": [
+        "Whisk the yolks with 24 g sugar and the salt until pale and fluffy. Whisk in the warm milk, oil and vanilla, sift in the flour and whisk until there are no lumps.",
+        "Whisk the whites in a clean bowl until foamy, add 50 g sugar and whisk on medium-high to soft peaks with a curling tip. Whisk 1–2 minutes more on low for a glossy, fine foam.",
+        "Fold the whites into the yolk mixture in two goes, first with a whisk, then a spatula, until the batter is smooth and falls in a ribbon.",
+        "Pour the batter onto the tray, spread level and tap the tray on the worktop a few times. Bake 12–14 minutes until just set and lightly golden. Cool 5 minutes in the tin, move to a rack, cover with cling film and cool completely.",
+        "Bring the water and 25 g sugar to the boil until the sugar dissolves and leave the syrup to cool.",
+        "Wash the strawberries and pat them dry. Slice half into 5 mm slices; keep the rest for the top.",
+        "Whip cream, icing sugar and vanilla paste to soft, floppy peaks. Not too stiff: it doesn't need to stand.",
+        "Turn the cake out, peel off the paper and cut it into pieces that fit the dish: two full layers and a third layer from the scraps.",
+        "Brush a layer of cake with syrup, lay it syrup-side down in the dish and brush the top too. Spread a thin layer of cream, then strawberry slices and another thin layer of cream. Repeat with the second layer.",
+        "Add the last layer, brush with syrup and swirl the rest of the cream over the top. Add the reserved strawberries just before serving. A night in the fridge makes it even better."
+      ],
+      "tip": "Children can slice the strawberries with a butter knife and lay the layers in the dish. The mixer whisks the whites."
+    }
+  },
+  "ferment": {
+    "title": "Shio koji",
+    "lede": "Rice koji with salt and water, two weeks on the worktop with a quick stir every day. Then use it as a salt that also tenderises: rub the chicken for the caesar rolls with it and it stays juicy.",
+    "teaser": "Ten minutes' work, two weeks of stirring.",
+    "yield": "about 500 g (one 750 ml jar)",
+    "facts": [
+      {
+        "label": "Jar",
+        "value": "750 ml, glass, with lid"
+      },
+      {
+        "label": "Work",
+        "value": "10 min + a quick stir every day"
+      },
+      {
+        "label": "Worktop",
+        "value": "2 weeks in winter, 18–22 °C"
+      },
+      {
+        "label": "Ready",
+        "value": "when thick and sweet-smelling"
+      },
+      {
+        "label": "Keeps",
+        "value": "fridge, use within 6 months"
+      },
+      {
+        "label": "Level",
+        "value": "Beginner"
+      }
+    ],
+    "science": [
+      "Koji is steamed rice on which the mould Aspergillus oryzae has grown. That mould makes enzymes that cut starch into sugars and protein into flavour. In the salty water those enzymes keep working, even though the mould itself no longer grows: that's why the mixture turns sweetish, thick and full of flavour in two weeks.",
+      "The salt is the safety lock here: 60 g on 200 g koji is 30% of the weight of the koji. In such a salty environment almost nothing else can grow. So always weigh the salt and never use less than the source gives.",
+      "The same enzymes work in meat and fish too: a thin coat of shio koji makes chicken more tender and helps it brown. Use 2 parts shio koji where you would use 1 part salt."
+    ],
+    "timeline": [
+      {
+        "when": "Day 0",
+        "title": "Mixing",
+        "text": "Rub the koji apart, mix in the salt, add water, into the jar."
+      },
+      {
+        "when": "Day 1–7",
+        "title": "Stir every day",
+        "text": "18–22 °C. Open the lid every day, stir, add a splash of water if needed."
+      },
+      {
+        "when": "Day 8–14",
+        "title": "Thick and sweetish",
+        "text": "The grains soften, the smell turns sweet and the salty taste mellows."
+      },
+      {
+        "when": "Afterwards",
+        "title": "Fridge",
+        "text": "Lid on and into the fridge. Use within 6 months."
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "dried rice koji (Asian supermarket or online)"
+      },
+      {
+        "item": "sea salt without iodine or anti-caking agent, weighed"
+      },
+      {
+        "item": "water, plus a splash to top up"
+      }
+    ],
+    "steps": [
+      "Wash a 750 ml glass jar and lid in hot soapy water and rinse with very hot water. Leave to air-dry.",
+      "Put {koji} g rice koji in a large bowl and rub the grains firmly between your hands until they separate and smell slightly sweet.",
+      "Weigh {zout} g salt, sprinkle it over the koji and mix well.",
+      "Pour in {water} ml water and knead briefly. The koji must be fully under the water; add a splash more if not.",
+      "Spoon the mixture into the jar. Leave at least 5 cm of space to the rim and rest the lid loosely on top, so air can get in and any gas can escape.",
+      "Keep the jar on the worktop at 18–22 °C, out of the sun. Open it every day, stir and check everything is under the liquid. If it gets dry and stiff, stir in a splash of water.",
+      "After about 2 weeks (1 week in summer) it is thick, smells sweetish and tastes less sharply salty. Put the lid on and move the jar to the fridge. Always use a clean spoon.",
+      "A pH strip isn't the safety test here as it is with fermented vegetables: the high salt does that job. If you're unsure about what you see or smell, throw it away."
+    ],
+    "ok": "A sweet, slightly boozy or fruity smell, a thick porridge with soft grains and a taste that moves from sharp salt to round and sweetish. Some liquid on top and a paler or slightly yellow colour are normal.",
+    "bad": "Fuzzy mould (green, blue, black, brown or white fuzz) on the surface, a slimy layer or a rotten smell instead of a sweet one: throw it all away, don't scoop it off. When in doubt, throw it out.",
+    "kids": "Let them rub the koji apart between their hands: it smells of sweet rice. The daily stir is a nice two-week job; tasting waits until it's ready, and then just a lick, because it's very salty."
+  }
+}
