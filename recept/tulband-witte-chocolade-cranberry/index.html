@@ -938,6 +938,16 @@ footer { margin-top: 96px; }
     if (a.name === "data-en") el.innerHTML = a.value;
     else if (a.name.startsWith("data-en-")) el.setAttribute(a.name.slice(8), a.value);
   }
+  // Engelse nieuwsbrief: een eigen lijst in Laposta. Vul list (lijst-id) en field (de name van het e-mailveld in het
+  // aanmeldformulier van die lijst, Laposta → lijst → Formulieren → HTML-code) in; leeg = Engelse lezers komen op de Nederlandse lijst.
+  const LAPOSTA_EN = { list: "", field: "" };
+  if (EN && LAPOSTA_EN.list && LAPOSTA_EN.field) for (const f of document.querySelectorAll(".signup-form")) {
+    f.elements.l.value = LAPOSTA_EN.list;
+    f.querySelector('input[type="email"]:not(.signup-trap)').name = LAPOSTA_EN.field;
+    f.elements.next.value = f.elements.next.value.replace("?aangemeld=1", "?aangemeld=1&lang=en");
+    for (const el of document.querySelectorAll(".signup-dek")) el.textContent = el.textContent.replace(" The newsletter is in Dutch for now.", "");
+    const k = document.querySelector("#signup-pop .kicker"); if (k) k.textContent = "Free newsletter";
+  }
   // Land (voor het seizoen): eerder gekozen, anders de tijdzone, anders de regio van de browsertaal
   const TZ_LAND = { "Europe/Amsterdam": "NL", "Europe/Brussels": "BE", "Europe/Luxembourg": "LU", "Europe/London": "GB", "Europe/Belfast": "GB", "Europe/Dublin": "IE",
     "Europe/Berlin": "DE", "Europe/Busingen": "DE", "Europe/Paris": "FR", "Europe/Copenhagen": "DK", "Pacific/Auckland": "NZ", "Africa/Johannesburg": "ZA",

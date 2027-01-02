@@ -347,6 +347,11 @@ def check_english(ed, eid):
     if not isinstance(en, dict):
         err(where, "moet een object zijn")
         return
+    m = en.get("mail")
+    if m is not None and (not isinstance(m.get("subject"), str) or not 10 <= len(m["subject"]) <= 70 or len(m.get("preview") or "") > 120):
+        err(where, "mail.subject moet tekst zijn van 10 tot 70 tekens, mail.preview hooguit 120")
+    elif m is None and ed.get("mail"):
+        warn(where, "mail ontbreekt: de Engelse nieuwsbrief krijgt dan een standaard-onderwerpregel")
     by_slug = {r.get("slug"): r for r in ed.get("recipes", [])}
     pairs = [(f"recept {slug}", by_slug.get(slug), tr) for slug, tr in (en.get("recipes") or {}).items()]
     if en.get("ferment"):
