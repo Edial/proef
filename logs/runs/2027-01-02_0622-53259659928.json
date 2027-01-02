@@ -1,0 +1,16 @@
+{
+ "workflow": "Nieuwsbrief",
+ "uitkomst": "success",
+ "aanleiding": "workflow_run",
+ "start": "2027-01-02T06:22:47+00:00",
+ "eind": "2027-01-02T06:28:35+00:00",
+ "duur_s": 348,
+ "gepland": null,
+ "te_laat_min": null,
+ "run": "https://github.com/Edial/proef/actions/runs/53259659928",
+ "run_id": 53259659928,
+ "details": {
+  "onderwerp": "🍓 Japanse aardbeientaart uit de schaal en krokante kipbroodjes",
+  "nieuwsbrief": "verstuurd naar de lijst"
+ }
+}
