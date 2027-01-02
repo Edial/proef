@@ -4,10 +4,11 @@ Alles wat automatisch draait, per week, nieuwste eerst. Wordt na elke run bijgew
 
 ## Week 53 · zaterdag 2 januari 2026
 
-**Samenvatting:** 5 van 5 geplande runs te laat (max 9 u 02)
+**Samenvatting:** 6 van 6 geplande runs te laat (max 9 u 02)
 
 | Wanneer | Wat | Te laat | Duur | Uitkomst | Details |
 |---|---|---|---|---|---|
+| za 02-01 03:24 | [Bronnen ophalen](https://github.com/Edial/proef/actions/runs/53235503392) | 4 u 25 | 1 u 06 | ✓ gelukt | Instagram-accounts: 184/185 · nieuwe berichten: 454 · bronnen: 238 · stijgers: 60 · met Google-label: 39 |
 | vr 01-01 14:01 | [Instagram dagelijks](https://github.com/Edial/proef/actions/runs/53142100844) | 8 u 32 | 49 min | ✓ gelukt | Instagram-accounts: 146/185 · nieuwe berichten: 98 · trending op Instagram: 199 · waarvan groeit: 14 · top: Kookmutsjes: • KAAS-PESTOBROODJES UIT DE PAN •; Kookmutsjes: • CHIPOTLE BROODJES MET KIP •; The Banana Diaries: 4 Ingredient EXTRA Creamy French Hot Cho |
 | do 31-12 13:35 | [Instagram dagelijks](https://github.com/Edial/proef/actions/runs/52965647324) | 8 u 05 | 1 u 01 | ✓ gelukt | Instagram-accounts: 184/185 · nieuwe berichten: 136 · trending op Instagram: 201 · waarvan groeit: 13 · top: Kookmutsjes: • KAAS-PESTOBROODJES UIT DE PAN •; Kookmutsjes: • CHIPOTLE BROODJES MET KIP •; The Banana Diaries: 4 Ingredient EXTRA Creamy French Hot Cho |
 | wo 30-12 13:04 | [Instagram dagelijks](https://github.com/Edial/proef/actions/runs/52746212062) | 7 u 35 | 48 min | ✓ gelukt | Instagram-accounts: 143/185 · nieuwe berichten: 78 · trending op Instagram: 197 · waarvan groeit: 17 · top: Kookmutsjes: • CHIPOTLE BROODJES MET KIP •; Kookmutsjes: • KAAS-PESTOBROODJES UIT DE PAN •; The Banana Diaries: 4 Ingredient EXTRA Creamy French Hot Cho |
